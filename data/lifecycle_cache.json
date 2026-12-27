@@ -3,8 +3,8 @@
     "tv": "TPEX:8272",
     "code": "8272",
     "name": "全景軟體",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股",
       "創新高",
@@ -33,8 +33,8 @@
     "tv": "TWSE:7765",
     "code": "7765",
     "name": "中華資安",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股",
       "創新高",
@@ -63,8 +63,8 @@
     "tv": "TPEX:4174",
     "code": "4174",
     "name": "浩鼎",
-    "sector": "醫療科技",
-    "industry": "製藥",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
     "tags": [
       "強勢股",
       "創新高",
@@ -95,8 +95,8 @@
     "tv": "TPEX:5490",
     "code": "5490",
     "name": "同亨",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -121,8 +121,8 @@
     "tv": "TPEX:6690",
     "code": "6690",
     "name": "安碁資訊",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股",
       "創新高",
@@ -151,8 +151,8 @@
     "tv": "TPEX:6245",
     "code": "6245",
     "name": "立端",
-    "sector": "配銷通路",
-    "industry": "電子元件通路",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
       "強勢股"
     ],
@@ -177,8 +177,8 @@
     "tv": "TPEX:8234",
     "code": "8234",
     "name": "新漢",
-    "sector": "電子科技",
-    "industry": "電腦週邊硬體",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股",
       "創新高",
@@ -207,8 +207,8 @@
     "tv": "TPEX:7714",
     "code": "7714",
     "name": "創泓科技",
-    "sector": "配銷通路",
-    "industry": "電子元件通路",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
       "強勢股",
       "創新高",
@@ -237,8 +237,8 @@
     "tv": "TPEX:3529",
     "code": "3529",
     "name": "力旺",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -263,8 +263,8 @@
     "tv": "TPEX:6231",
     "code": "6231",
     "name": "系微",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股",
       "三線開花"
@@ -291,8 +291,8 @@
     "tv": "TWSE:6614",
     "code": "6614",
     "name": "資拓宏宇",
-    "sector": "資訊服務",
-    "industry": "數據處理服務",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
     "tags": [
       "強勢股"
     ],
@@ -317,8 +317,8 @@
     "tv": "TWSE:4576",
     "code": "4576",
     "name": "大銀微系統",
-    "sector": "電子科技",
-    "industry": "電子設備儀器",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Equipment/Instruments",
     "tags": [
       "強勢股"
     ],
@@ -343,8 +343,8 @@
     "tv": "TWSE:6416",
     "code": "6416",
     "name": "瑞祺電通",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股",
       "創新高",
@@ -373,8 +373,8 @@
     "tv": "TPEX:7767",
     "code": "7767",
     "name": "仁大資訊",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -399,8 +399,8 @@
     "tv": "TWSE:6166",
     "code": "6166",
     "name": "凌華",
-    "sector": "電子科技",
-    "industry": "電子設備儀器",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Equipment/Instruments",
     "tags": [
       "強勢股"
     ],
@@ -425,7 +425,7 @@
     "tv": "TWSE:3704",
     "code": "3704",
     "name": "合勤控",
-    "sector": "電子科技",
+    "sector": "Electronic Technology",
     "industry": "Computer Communications",
     "tags": [
       "強勢股"
@@ -451,8 +451,8 @@
     "tv": "TPEX:6752",
     "code": "6752",
     "name": "叡揚",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股",
       "創新高",
@@ -481,8 +481,8 @@
     "tv": "TWSE:3596",
     "code": "3596",
     "name": "智易",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "強勢股",
       "創新高",
@@ -511,8 +511,8 @@
     "tv": "TWSE:3051",
     "code": "3051",
     "name": "力特",
-    "sector": "生產製造",
-    "industry": "電子電工產品",
+    "sector": "Producer Manufacturing",
+    "industry": "Electrical Products",
     "tags": [
       "強勢股"
     ],
@@ -537,8 +537,8 @@
     "tv": "TWSE:5388",
     "code": "5388",
     "name": "中磊",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "強勢股",
       "創新高",
@@ -569,8 +569,8 @@
     "tv": "TWSE:4540",
     "code": "4540",
     "name": "全球傳動",
-    "sector": "生產製造",
-    "industry": "電子電工產品",
+    "sector": "Producer Manufacturing",
+    "industry": "Electrical Products",
     "tags": [
       "強勢股"
     ],
@@ -595,8 +595,8 @@
     "tv": "TPEX:6423",
     "code": "6423",
     "name": "億而得",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股",
       "三線開花"
@@ -623,8 +623,8 @@
     "tv": "TPEX:7547",
     "code": "7547",
     "name": "碩網",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股",
       "三線開花"
@@ -651,8 +651,8 @@
     "tv": "TWSE:2471",
     "code": "2471",
     "name": "資通",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -677,8 +677,8 @@
     "tv": "TPEX:3685",
     "code": "3685",
     "name": "元創精密",
-    "sector": "生產製造",
-    "industry": "汽車零組件",
+    "sector": "Producer Manufacturing",
+    "industry": "Auto Parts: OEM",
     "tags": [
       "強勢股"
     ],
@@ -703,8 +703,8 @@
     "tv": "TWSE:2316",
     "code": "2316",
     "name": "楠梓電",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -729,8 +729,8 @@
     "tv": "TPEX:6922",
     "code": "6922",
     "name": "宸曜",
-    "sector": "電子科技",
-    "industry": "電腦週邊硬體",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股",
       "創新高",
@@ -761,8 +761,8 @@
     "tv": "TWSE:6285",
     "code": "6285",
     "name": "啟碁",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "強勢股"
     ],
@@ -787,8 +787,8 @@
     "tv": "TPEX:3558",
     "code": "3558",
     "name": "神準",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "強勢股"
     ],
@@ -813,7 +813,7 @@
     "tv": "TWSE:3029",
     "code": "3029",
     "name": "零壹",
-    "sector": "電子科技",
+    "sector": "Electronic Technology",
     "industry": "Computer Communications",
     "tags": [
       "強勢股"
@@ -839,8 +839,8 @@
     "tv": "TPEX:5353",
     "code": "5353",
     "name": "台林",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "強勢股",
       "量大強漲"
@@ -867,8 +867,8 @@
     "tv": "TPEX:6263",
     "code": "6263",
     "name": "普萊德",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股"
     ],
@@ -893,8 +893,8 @@
     "tv": "TPEX:7717",
     "code": "7717",
     "name": "萊德光電-KY",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -919,8 +919,8 @@
     "tv": "TPEX:3147",
     "code": "3147",
     "name": "大綜",
-    "sector": "配銷通路",
-    "industry": "電子元件通路",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
       "強勢股"
     ],
@@ -945,8 +945,8 @@
     "tv": "TWSE:2395",
     "code": "2395",
     "name": "研華",
-    "sector": "電子科技",
-    "industry": "電腦週邊硬體",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股"
     ],
@@ -971,7 +971,7 @@
     "tv": "TWSE:6183",
     "code": "6183",
     "name": "關貿",
-    "sector": "資訊服務",
+    "sector": "Technology Services",
     "industry": "Internet Software/Services",
     "tags": [
       "強勢股"
@@ -997,8 +997,8 @@
     "tv": "TWSE:2049",
     "code": "2049",
     "name": "上銀",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -1023,8 +1023,8 @@
     "tv": "TWSE:2464",
     "code": "2464",
     "name": "盟立",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -1049,8 +1049,8 @@
     "tv": "TPEX:6870",
     "code": "6870",
     "name": "騰雲",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -1075,8 +1075,8 @@
     "tv": "TPEX:8050",
     "code": "8050",
     "name": "廣積",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -1101,8 +1101,8 @@
     "tv": "TPEX:4147",
     "code": "4147",
     "name": "中裕",
-    "sector": "醫療科技",
-    "industry": "生物科技",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
     "tags": [
       "強勢股"
     ],
@@ -1127,8 +1127,8 @@
     "tv": "TWSE:3022",
     "code": "3022",
     "name": "威強電",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -1153,8 +1153,8 @@
     "tv": "TWSE:6214",
     "code": "6214",
     "name": "精誠",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股",
       "創新高",
@@ -1183,8 +1183,8 @@
     "tv": "TWSE:6526",
     "code": "6526",
     "name": "達發",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股",
       "創新高",
@@ -1213,7 +1213,7 @@
     "tv": "TWSE:2548",
     "code": "2548",
     "name": "華固",
-    "sector": "耐用消費品",
+    "sector": "Consumer Durables",
     "industry": "Homebuilding",
     "tags": [
       "強勢股",
@@ -1241,8 +1241,8 @@
     "tv": "TPEX:3594",
     "code": "3594",
     "name": "磐儀",
-    "sector": "電子科技",
-    "industry": "電腦週邊硬體",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股"
     ],
@@ -1267,8 +1267,8 @@
     "tv": "TPEX:6697",
     "code": "6697",
     "name": "東捷資訊",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -1293,8 +1293,8 @@
     "tv": "TWSE:2254",
     "code": "2254",
     "name": "巨鎧精密-創",
-    "sector": "生產製造",
-    "industry": "汽車零組件",
+    "sector": "Producer Manufacturing",
+    "industry": "Auto Parts: OEM",
     "tags": [
       "強勢股",
       "創新高",
@@ -1323,8 +1323,8 @@
     "tv": "TWSE:1477",
     "code": "1477",
     "name": "聚陽",
-    "sector": "非耐用消費品",
-    "industry": "製鞋成衣",
+    "sector": "Consumer Non-Durables",
+    "industry": "Apparel/Footwear",
     "tags": [
       "強勢股"
     ],
@@ -1349,8 +1349,8 @@
     "tv": "TPEX:6221",
     "code": "6221",
     "name": "晉泰",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -1375,8 +1375,8 @@
     "tv": "TWSE:4571",
     "code": "4571",
     "name": "鈞興-KY",
-    "sector": "生產製造",
-    "industry": "工業機械",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
     "tags": [
       "強勢股"
     ],
@@ -1401,8 +1401,8 @@
     "tv": "TPEX:6811",
     "code": "6811",
     "name": "宏碁資訊",
-    "sector": "資訊服務",
-    "industry": "數據處理服務",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
     "tags": [
       "強勢股"
     ],
@@ -1427,8 +1427,8 @@
     "tv": "TWSE:2332",
     "code": "2332",
     "name": "友訊",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -1453,8 +1453,8 @@
     "tv": "TWSE:5203",
     "code": "5203",
     "name": "訊連",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股"
     ],
@@ -1479,8 +1479,8 @@
     "tv": "TWSE:4566",
     "code": "4566",
     "name": "時碩工業",
-    "sector": "生產製造",
-    "industry": "汽車零組件",
+    "sector": "Producer Manufacturing",
+    "industry": "Auto Parts: OEM",
     "tags": [
       "強勢股"
     ],
@@ -1505,8 +1505,8 @@
     "tv": "TPEX:4561",
     "code": "4561",
     "name": "健椿",
-    "sector": "生產製造",
-    "industry": "工業機械",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
     "tags": [
       "強勢股"
     ],
@@ -1531,8 +1531,8 @@
     "tv": "TWSE:3653",
     "code": "3653",
     "name": "健策",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -1557,8 +1557,8 @@
     "tv": "TWSE:3036",
     "code": "3036",
     "name": "文曄",
-    "sector": "配銷通路",
-    "industry": "電子元件通路",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
       "強勢股"
     ],
@@ -1583,8 +1583,8 @@
     "tv": "TWSE:3005",
     "code": "3005",
     "name": "神基",
-    "sector": "電子科技",
-    "industry": "電腦週邊硬體",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股"
     ],
@@ -1609,8 +1609,8 @@
     "tv": "TWSE:6782",
     "code": "6782",
     "name": "視陽",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -1635,8 +1635,8 @@
     "tv": "TWSE:6446",
     "code": "6446",
     "name": "藥華藥",
-    "sector": "醫療科技",
-    "industry": "製藥",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
     "tags": [
       "強勢股",
       "三線開花"
@@ -1663,8 +1663,8 @@
     "tv": "TPEX:3105",
     "code": "3105",
     "name": "穩懋",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -1689,8 +1689,8 @@
     "tv": "TPEX:6150",
     "code": "6150",
     "name": "撼訊",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -1715,7 +1715,7 @@
     "tv": "TWSE:7799",
     "code": "7799",
     "name": "禾榮科",
-    "sector": "商業服務",
+    "sector": "Commercial Services",
     "industry": "Miscellaneous Commercial Services",
     "tags": [
       "強勢股"
@@ -1741,8 +1741,8 @@
     "tv": "TPEX:6140",
     "code": "6140",
     "name": "訊達電腦",
-    "sector": "配銷通路",
-    "industry": "電子元件通路",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
       "強勢股"
     ],
@@ -1767,7 +1767,7 @@
     "tv": "TWSE:9939",
     "code": "9939",
     "name": "宏全",
-    "sector": "加工工業",
+    "sector": "Process Industries",
     "industry": "Containers/Packaging",
     "tags": [
       "強勢股"
@@ -1793,8 +1793,8 @@
     "tv": "TWSE:3715",
     "code": "3715",
     "name": "定穎投控",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -1819,8 +1819,8 @@
     "tv": "TWSE:2451",
     "code": "2451",
     "name": "創見",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
@@ -1845,7 +1845,7 @@
     "tv": "TWSE:4916",
     "code": "4916",
     "name": "事欣科",
-    "sector": "電子科技",
+    "sector": "Electronic Technology",
     "industry": "Electronic Production Equipment",
     "tags": [
       "強勢股"
@@ -1871,8 +1871,8 @@
     "tv": "TWSE:3443",
     "code": "3443",
     "name": "創意",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -1897,8 +1897,8 @@
     "tv": "TWSE:2379",
     "code": "2379",
     "name": "瑞昱",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -1923,7 +1923,7 @@
     "tv": "TWSE:2597",
     "code": "2597",
     "name": "潤弘",
-    "sector": "工業服務",
+    "sector": "Industrial Services",
     "industry": "Engineering & Construction",
     "tags": [
       "強勢股"
@@ -1949,8 +1949,8 @@
     "tv": "TWSE:2480",
     "code": "2480",
     "name": "敦陽科",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -1975,7 +1975,7 @@
     "tv": "TPEX:3491",
     "code": "3491",
     "name": "昇達科",
-    "sector": "電子科技",
+    "sector": "Electronic Technology",
     "industry": "Electronic Production Equipment",
     "tags": [
       "強勢股"
@@ -2001,8 +2001,8 @@
     "tv": "TWSE:6112",
     "code": "6112",
     "name": "邁達特",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -2027,8 +2027,8 @@
     "tv": "TPEX:6199",
     "code": "6199",
     "name": "天品",
-    "sector": "電子科技",
-    "industry": "電腦週邊設備",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股",
       "創新高",
@@ -2057,8 +2057,8 @@
     "tv": "TWSE:6533",
     "code": "6533",
     "name": "晶心科",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -2083,7 +2083,7 @@
     "tv": "TWSE:2851",
     "code": "2851",
     "name": "中再保",
-    "sector": "金融業",
+    "sector": "Finance",
     "industry": "Multi-Line Insurance",
     "tags": [
       "強勢股"
@@ -2109,8 +2109,8 @@
     "tv": "TWSE:2453",
     "code": "2453",
     "name": "凌群",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -2135,8 +2135,8 @@
     "tv": "TPEX:3227",
     "code": "3227",
     "name": "原相",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -2161,8 +2161,8 @@
     "tv": "TWSE:2006",
     "code": "2006",
     "name": "東和鋼鐵",
-    "sector": "非能源礦產",
-    "industry": "鋼鐵工業",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
     "tags": [
       "強勢股"
     ],
@@ -2187,8 +2187,8 @@
     "tv": "TPEX:6751",
     "code": "6751",
     "name": "智聯服務",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -2213,7 +2213,7 @@
     "tv": "TWSE:1229",
     "code": "1229",
     "name": "聯華",
-    "sector": "加工工業",
+    "sector": "Process Industries",
     "industry": "Agricultural Commodities/Milling",
     "tags": [
       "強勢股"
@@ -2239,8 +2239,8 @@
     "tv": "TWSE:3661",
     "code": "3661",
     "name": "世芯-KY",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -2265,8 +2265,8 @@
     "tv": "TWSE:3023",
     "code": "3023",
     "name": "信邦",
-    "sector": "配銷通路",
-    "industry": "電子元件通路",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
       "強勢股",
       "三線開花"
@@ -2293,7 +2293,7 @@
     "tv": "TPEX:8099",
     "code": "8099",
     "name": "大世科",
-    "sector": "商業服務",
+    "sector": "Commercial Services",
     "industry": "Miscellaneous Commercial Services",
     "tags": [
       "強勢股"
@@ -2319,7 +2319,7 @@
     "tv": "TWSE:2412",
     "code": "2412",
     "name": "中華電",
-    "sector": "通訊傳播",
+    "sector": "Communications",
     "industry": "Major Telecommunications",
     "tags": [
       "強勢股"
@@ -2345,7 +2345,7 @@
     "tv": "TWSE:9933",
     "code": "9933",
     "name": "中鼎",
-    "sector": "工業服務",
+    "sector": "Industrial Services",
     "industry": "Engineering & Construction",
     "tags": [
       "強勢股"
@@ -2371,8 +2371,8 @@
     "tv": "TWSE:2609",
     "code": "2609",
     "name": "陽明",
-    "sector": "運輸業",
-    "industry": "航運海運",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
     "tags": [
       "強勢股"
     ],
@@ -2397,7 +2397,7 @@
     "tv": "TWSE:00632R",
     "code": "00632R",
     "name": "元大台灣50反1",
-    "sector": "其他綜合",
+    "sector": "Miscellaneous",
     "industry": "Investment Trusts/Mutual Funds",
     "tags": [
       "強勢股"
@@ -2423,8 +2423,8 @@
     "tv": "TWSE:2603",
     "code": "2603",
     "name": "長榮",
-    "sector": "運輸業",
-    "industry": "航運海運",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
     "tags": [
       "強勢股"
     ],
@@ -2449,8 +2449,8 @@
     "tv": "TWSE:1476",
     "code": "1476",
     "name": "儒鴻",
-    "sector": "非耐用消費品",
-    "industry": "製鞋成衣",
+    "sector": "Consumer Non-Durables",
+    "industry": "Apparel/Footwear",
     "tags": [
       "強勢股"
     ],
@@ -2475,7 +2475,7 @@
     "tv": "TWSE:1216",
     "code": "1216",
     "name": "統一",
-    "sector": "零售業",
+    "sector": "Retail Trade",
     "industry": "Food Retail",
     "tags": [
       "強勢股"
@@ -2501,8 +2501,8 @@
     "tv": "TPEX:3293",
     "code": "3293",
     "name": "鈊象",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "強勢股"
     ],
@@ -2527,7 +2527,7 @@
     "tv": "TWSE:3045",
     "code": "3045",
     "name": "台灣大",
-    "sector": "通訊傳播",
+    "sector": "Communications",
     "industry": "Wireless Telecommunications",
     "tags": [
       "強勢股"
@@ -2553,8 +2553,8 @@
     "tv": "TWSE:6108",
     "code": "6108",
     "name": "競國",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -2579,8 +2579,8 @@
     "tv": "TWSE:2027",
     "code": "2027",
     "name": "大成鋼",
-    "sector": "非能源礦產",
-    "industry": "鋼鐵工業",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
     "tags": [
       "強勢股"
     ],
@@ -2605,8 +2605,8 @@
     "tv": "TWSE:2615",
     "code": "2615",
     "name": "萬海",
-    "sector": "運輸業",
-    "industry": "航運海運",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
     "tags": [
       "強勢股"
     ],
@@ -2631,8 +2631,8 @@
     "tv": "TWSE:2474",
     "code": "2474",
     "name": "可成",
-    "sector": "生產製造",
-    "industry": "工業機械",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
     "tags": [
       "強勢股"
     ],
@@ -2657,8 +2657,8 @@
     "tv": "TWSE:2355",
     "code": "2355",
     "name": "敬鵬",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
@@ -2683,7 +2683,7 @@
     "tv": "TWSE:2618",
     "code": "2618",
     "name": "長榮航",
-    "sector": "運輸業",
+    "sector": "Transportation",
     "industry": "Airlines",
     "tags": [
       "強勢股"
@@ -2709,8 +2709,8 @@
     "tv": "TWSE:5876",
     "code": "5876",
     "name": "上海商銀",
-    "sector": "金融業",
-    "industry": "商業銀行",
+    "sector": "Finance",
+    "industry": "Regional Banks",
     "tags": [
       "強勢股"
     ],
@@ -2735,7 +2735,7 @@
     "tv": "TWSE:2468",
     "code": "2468",
     "name": "華經",
-    "sector": "商業服務",
+    "sector": "Commercial Services",
     "industry": "Miscellaneous Commercial Services",
     "tags": [
       "強勢股"
@@ -2761,8 +2761,8 @@
     "tv": "TPEX:6925",
     "code": "6925",
     "name": "意藍",
-    "sector": "資訊服務",
-    "industry": "數據處理服務",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
     "tags": [
       "強勢股"
     ],
@@ -2787,8 +2787,8 @@
     "tv": "TPEX:2221",
     "code": "2221",
     "name": "大甲",
-    "sector": "非能源礦產",
-    "industry": "鋼鐵工業",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
     "tags": [
       "強勢股"
     ],
@@ -2813,8 +2813,8 @@
     "tv": "TPEX:6148",
     "code": "6148",
     "name": "驊宏資",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "強勢股"
     ],
@@ -2839,8 +2839,8 @@
     "tv": "TWSE:2466",
     "code": "2466",
     "name": "冠西電",
-    "sector": "電子科技",
-    "industry": "半導體",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
@@ -2865,8 +2865,8 @@
     "tv": "TPEX:7943",
     "code": "7943",
     "name": "鴻璟科技",
-    "sector": "資訊服務",
-    "industry": "套裝軟體",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
     "tags": [
       "創新高",
       "三線開花"
@@ -2893,8 +2893,8 @@
     "tv": "TPEX:7841",
     "code": "7841",
     "name": "經貿聯網",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "創新高",
       "三線開花"
@@ -2921,8 +2921,8 @@
     "tv": "TWSE:4155",
     "code": "4155",
     "name": "訊映",
-    "sector": "醫療科技",
-    "industry": "醫療特殊材料/器材",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
     "tags": [
       "創新高",
       "三線開花"
@@ -2949,8 +2949,8 @@
     "tv": "TPEX:4105",
     "code": "4105",
     "name": "東洋",
-    "sector": "醫療科技",
-    "industry": "製藥",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
     "tags": [
       "創新高",
       "三線開花"
@@ -2977,8 +2977,8 @@
     "tv": "TPEX:6565",
     "code": "6565",
     "name": "物聯",
-    "sector": "資訊服務",
-    "industry": "資訊技術服務",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
       "三線開花",
       "量大強漲"
@@ -3005,7 +3005,7 @@
     "tv": "TPEX:7819",
     "code": "7819",
     "name": "精誠金融",
-    "sector": "商業服務",
+    "sector": "Commercial Services",
     "industry": "Miscellaneous Commercial Services",
     "tags": [
       "三線開花"
@@ -3031,8 +3031,8 @@
     "tv": "TPEX:6910",
     "code": "6910",
     "name": "德鴻",
-    "sector": "資訊服務",
-    "industry": "數據處理服務",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
     "tags": [
       "三線開花"
     ],
@@ -3057,8 +3057,8 @@
     "tv": "TPEX:6588",
     "code": "6588",
     "name": "東典光電",
-    "sector": "電子科技",
-    "industry": "電子零組件",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
     "tags": [
       "量大強漲"
     ],
@@ -3083,7 +3083,7 @@
     "tv": "TWSE:4178",
     "code": "4178",
     "name": "永笙-KY",
-    "sector": "醫療保健服務",
+    "sector": "Health Services",
     "industry": "Medical/Nursing Services",
     "tags": [
       "量大強漲"
@@ -3109,8 +3109,8 @@
     "tv": "TWSE:3447",
     "code": "3447",
     "name": "展達",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "量大強漲"
     ],
@@ -3135,8 +3135,8 @@
     "tv": "TPEX:6470",
     "code": "6470",
     "name": "宇智",
-    "sector": "電子科技",
-    "industry": "電信通信設備",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "量大強漲"
     ],
@@ -3161,8 +3161,8 @@
     "tv": "TWSE:9802",
     "code": "9802",
     "name": "鈺齊-KY",
-    "sector": "非耐用消費品",
-    "industry": "製鞋成衣",
+    "sector": "Consumer Non-Durables",
+    "industry": "Apparel/Footwear",
     "tags": [
       "量大強漲"
     ],
@@ -3187,8 +3187,8 @@
     "tv": "TWSE:1325",
     "code": "1325",
     "name": "恆大",
-    "sector": "非耐用消費品",
-    "industry": "製鞋成衣",
+    "sector": "Consumer Non-Durables",
+    "industry": "Apparel/Footwear",
     "tags": [
       "量大強漲"
     ],
@@ -3213,8 +3213,8 @@
     "tv": "TWSE:9103",
     "code": "9103",
     "name": "美德醫療-DR",
-    "sector": "醫療科技",
-    "industry": "醫療特殊材料/器材",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
     "tags": [
       "量大強漲"
     ],
@@ -3239,7 +3239,7 @@
     "tv": "TWSE:9919",
     "code": "9919",
     "name": "康那香",
-    "sector": "加工工業",
+    "sector": "Process Industries",
     "industry": "Pulp & Paper",
     "tags": [
       "量大強漲"

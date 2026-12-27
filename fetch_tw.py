@@ -200,7 +200,6 @@ def sync_docs_history():
             valid_fnames.add(fname)
             shutil.copy2(f, os.path.join(docs_hist_dir, fname))
 
-    # 同步清理 docs/history/ 內超過上限的舊檔
     for existing_f in glob.glob(os.path.join(docs_hist_dir, "*.json")):
         if os.path.basename(existing_f) not in valid_fnames:
             try:
@@ -214,7 +213,7 @@ def sync_docs_history():
 
 def update_master_lifecycle(data_date, results, prev_cache, archive_list):
     """
-    合併 4 大策略並執行生命週期狀態機：
+    合併 4 大策略並執行生命週期狀態機（內建同日重複執行鎖）：
     - 全新 (NEW, 橘色 #ff9900)：首次進榜或中斷後重新進榜
     - 新增 (NEW_TAG, 青色 #00ffff)：維持期內出現新策略標籤（量大強漲每次可觸發，其餘本輪限一次）
     - 維持 N 天 (MAINTAIN, 白色)
@@ -258,27 +257,38 @@ def update_master_lifecycle(data_date, results, prev_cache, archive_list):
             status_text = "全新"
         else:
             is_same_day = (prev.get("lastActiveDate") == data_date)
-            maintain_days = prev.get("maintainDays", 1) if is_same_day else (prev.get("maintainDays", 1) + 1)
-            start_date = prev.get("startDate") or data_date
-            entry_price = prev.get("entryPrice") or today_item["close"]
-            initial_tags = prev.get("initialTags") or ", ".join(today_item["tags"])
-
-            non_repeatable_seen = {t for t in prev.get("cycleSeenTags", []) if t != "量大強漲"}
-            brand_new_tags = []
-            for t in today_item["tags"]:
-                if t == "量大強漲":
-                    brand_new_tags.append(t)
-                elif t not in non_repeatable_seen:
-                    brand_new_tags.append(t)
-                    non_repeatable_seen.add(t)
-
-            cycle_seen_tags = sorted(non_repeatable_seen.union(today_item["tags"]))
-            if brand_new_tags:
-                raw_status = "NEW_TAG"
-                status_text = "新增"
+            if is_same_day:
+                # 同一交易日重複執行：完全保留前一次狀態，不重複觸發「新增」或把「全新」覆蓋為「維持」
+                maintain_days = prev.get("maintainDays", 1)
+                start_date = prev.get("startDate") or data_date
+                entry_price = prev.get("entryPrice") or today_item["close"]
+                initial_tags = prev.get("initialTags") or ", ".join(today_item["tags"])
+                cycle_seen_tags = prev.get("cycleSeenTags", list(today_item["tags"]))
+                brand_new_tags = prev.get("brandNewTags", [])
+                raw_status = prev.get("rawStatus", "NEW")
+                status_text = prev.get("statusText", "全新")
             else:
-                raw_status = "MAINTAIN"
-                status_text = f"維持 {maintain_days} 天"
+                maintain_days = prev.get("maintainDays", 1) + 1
+                start_date = prev.get("startDate") or data_date
+                entry_price = prev.get("entryPrice") or today_item["close"]
+                initial_tags = prev.get("initialTags") or ", ".join(today_item["tags"])
+
+                non_repeatable_seen = {t for t in prev.get("cycleSeenTags", []) if t != "量大強漲"}
+                brand_new_tags = []
+                for t in today_item["tags"]:
+                    if t == "量大強漲":
+                        brand_new_tags.append(t)
+                    elif t not in non_repeatable_seen:
+                        brand_new_tags.append(t)
+                        non_repeatable_seen.add(t)
+
+                cycle_seen_tags = sorted(non_repeatable_seen.union(today_item["tags"]))
+                if brand_new_tags:
+                    raw_status = "NEW_TAG"
+                    status_text = "新增"
+                else:
+                    raw_status = "MAINTAIN"
+                    status_text = f"維持 {maintain_days} 天"
 
         rec = {
             "tv": tv,

@@ -2,7 +2,6 @@ name: Daily Taiwan Stock Fetch
 
 on:
   schedule:
-    # 每天台灣時間 16:30（UTC 08:30）週一至週五自動執行
     - cron: '30 8 * * 1-5'
   workflow_dispatch:
     inputs:
@@ -11,6 +10,9 @@ on:
         required: false
         type: boolean
         default: true
+
+permissions:
+  contents: write
 
 jobs:
   fetch-data:
@@ -24,7 +26,17 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 執行台股資料抓取測試
+      - name: 執行台股資料抓取並產生網頁
         env:
           FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
         run: python fetch_tw.py
+
+      - name: 自動儲存並更新網頁 (docs/index.html)
+        run: |
+          if [ -f "docs/index.html" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/index.html
+            git commit -m "chore: auto update TW stock web page" || echo "No changes to commit"
+            git push
+          fi

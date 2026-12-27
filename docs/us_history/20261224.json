@@ -1,6 +1,6 @@
 {
   "date": "20261224",
-  "updatedAt": "2026-12-27 19:17",
+  "updatedAt": "2026-12-27 19:39",
   "benchmarks": {
     "LARGE": 5.27,
     "SMALL": 1.53
@@ -5186,38 +5186,6 @@
       "initialTags": "強勢股"
     },
     {
-      "fullTicker": "NASDAQ:CHYM",
-      "code": "CHYM",
-      "name": "Chime Financial, Inc.",
-      "sector": "Technology Services",
-      "industry": "Packaged Software",
-      "marketCapB": 12.83,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [
-        "強勢股"
-      ],
-      "perf1M": 7.51,
-      "rs1M": 2.24,
-      "close": 34.01,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 34.01,
-      "initialTags": "強勢股"
-    },
-    {
       "fullTicker": "NYSE:MSI",
       "code": "MSI",
       "name": "Motorola Solutions, Inc.",
@@ -5247,6 +5215,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 568.7,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NASDAQ:CHYM",
+      "code": "CHYM",
+      "name": "Chime Financial, Inc.",
+      "sector": "Technology Services",
+      "industry": "Packaged Software",
+      "marketCapB": 12.83,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": 7.51,
+      "rs1M": 2.24,
+      "close": 34.01,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 34.01,
       "initialTags": "強勢股"
     },
     {
@@ -7482,38 +7482,6 @@
       "initialTags": "強勢股"
     },
     {
-      "fullTicker": "NYSE:A",
-      "code": "A",
-      "name": "Agilent Technologies, Inc.",
-      "sector": "Health Technology",
-      "industry": "Medical Specialties",
-      "marketCapB": 52.18,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [
-        "強勢股"
-      ],
-      "perf1M": -0.86,
-      "rs1M": -6.13,
-      "close": 185.35,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 185.35,
-      "initialTags": "強勢股"
-    },
-    {
       "fullTicker": "NYSE:BDX",
       "code": "BDX",
       "name": "Becton, Dickinson and Company",
@@ -7543,6 +7511,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 212.41,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NYSE:A",
+      "code": "A",
+      "name": "Agilent Technologies, Inc.",
+      "sector": "Health Technology",
+      "industry": "Medical Specialties",
+      "marketCapB": 52.18,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": -0.86,
+      "rs1M": -6.13,
+      "close": 185.35,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 185.35,
       "initialTags": "強勢股"
     },
     {

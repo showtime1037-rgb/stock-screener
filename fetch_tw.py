@@ -9,8 +9,13 @@ from zoneinfo import ZoneInfo
 
 TW_TZ = ZoneInfo("Asia/Taipei")
 FORCE_RUN = os.environ.get("FORCE_RUN", "false").lower() == "true"
+
+DATA_DIR = "data"
 HISTORY_DIR = "data/history"
+CACHE_PATH = "data/lifecycle_cache.json"
+ARCHIVE_PATH = "data/lifecycle_archive.json"
 MAX_HISTORY_DAYS = 60
+MAX_BREAK_DAYS_LIMIT = 20
 
 TRANSLATION_MAP = {
     "Electronic Technology": "電子科技", "Technology Services": "資訊服務",
@@ -24,6 +29,7 @@ TRANSLATION_MAP = {
     "Industrial Services": "工業服務", "Energy Minerals": "能源礦產",
     "Miscellaneous": "其他綜合", "Semiconductors": "半導體",
     "Electronic Components": "電子零組件", "Computer Processing Hardware": "電腦週邊硬體",
+    "Computer Peripherals": "電腦週邊設備", "Electronics Distributors": "電子元件通路",
     "Electronic Equipment/Instruments": "電子設備儀器", "Telecommunications Equipment": "電信通信設備",
     "Electrical Products": "電子電工產品", "Industrial Machinery": "工業機械",
     "Auto Parts: OEM": "汽車零組件", "Motor Vehicles": "汽車車輛",
@@ -134,8 +140,21 @@ def parse_roc_date(roc_str):
         return f"{int(s[:3]) + 1911}{s[3:]}"
     return s
 
+def load_json_file(path, default):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as fp:
+                return json.load(fp)
+        except Exception as e:
+            print(f"⚠️ 讀取 {path} 失敗：{e}")
+    return default
+
+def save_json_file(path, obj):
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8") as fp:
+        json.dump(obj, fp, ensure_ascii=False, indent=2)
+
 def load_historical_sets(current_date_str):
-    """讀取前 20 個交易日快照，回傳各策略過去出現過的代碼集合"""
     os.makedirs(HISTORY_DIR, exist_ok=True)
     files = sorted(glob.glob(os.path.join(HISTORY_DIR, "*.json")), reverse=True)
     past_files = []
@@ -147,16 +166,12 @@ def load_historical_sets(current_date_str):
 
     hist_sets = {k: set() for k in STRATEGY_META.keys()}
     for f in past_files:
-        try:
-            with open(f, "r", encoding="utf-8") as fp:
-                snap = json.load(fp)
-                strategies = snap.get("strategies", {})
-                for k in STRATEGY_META.keys():
-                    for item in strategies.get(k, []):
-                        hist_sets[k].add(item["tv"])
-                        hist_sets[k].add(item["code"])
-        except Exception as e:
-            print(f"⚠️ 讀取歷史檔 {f} 失敗：{e}")
+        snap = load_json_file(f, {})
+        strategies = snap.get("strategies", {})
+        for k in STRATEGY_META.keys():
+            for item in strategies.get(k, []):
+                hist_sets[k].add(item["tv"])
+                hist_sets[k].add(item["code"])
     return hist_sets, len(past_files)
 
 def prune_old_history():
@@ -165,11 +180,166 @@ def prune_old_history():
         for old_f in files[MAX_HISTORY_DAYS:]:
             try:
                 os.remove(old_f)
-                print(f"🧹 已清理超過 {MAX_HISTORY_DAYS} 天舊快照：{old_f}")
             except Exception:
                 pass
 
-def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str):
+def update_master_lifecycle(data_date, results, prev_cache, archive_list):
+    """
+    合併 4 大策略並執行生命週期狀態機：
+    - 全新 (NEW, 橘色 #ff9900)：首次進榜或中斷後重新進榜
+    - 新增 (NEW_TAG, 青色 #00ffff)：維持期內出現新策略標籤（量大強漲每次可觸發，其餘本輪限一次）
+    - 維持 N 天 (MAINTAIN, 白色)
+    - 中斷 N 天 (BREAK, 淡灰 #f3f3f3)：超過 MAX_BREAK_DAYS_LIMIT (20) 天歸檔至 archive_list
+    """
+    today_hit_map = {}
+    for key, meta in STRATEGY_META.items():
+        tag_name = meta["title"]
+        for item in results.get(key, []):
+            tv = item["tv"]
+            if tv not in today_hit_map:
+                today_hit_map[tv] = {
+                    "tv": tv,
+                    "code": item["code"],
+                    "name": item["name"],
+                    "sector": item["sector"],
+                    "industry": item["industry"],
+                    "tags": [tag_name],
+                    "perf1M": item["perf1M"],
+                    "rs1M": item["rs1M"],
+                    "close": item.get("close", 0.0)
+                }
+            else:
+                if tag_name not in today_hit_map[tv]["tags"]:
+                    today_hit_map[tv]["tags"].append(tag_name)
+
+    master_list = []
+    next_cache = {}
+    archived_today = 0
+
+    # 1. 處理今日命中的標的
+    for tv, today_item in today_hit_map.items():
+        prev = prev_cache.get(tv)
+        if not prev or not prev.get("inCycle", False):
+            # 全新進榜 (橘色)
+            maintain_days = 1
+            start_date = data_date
+            entry_price = today_item["close"]
+            initial_tags = ", ".join(today_item["tags"])
+            cycle_seen_tags = list(today_item["tags"])
+            brand_new_tags = []
+            raw_status = "NEW"
+            status_text = "全新"
+        else:
+            # 持續在榜 (若同一天重複強制執行，不重複累加維持天數)
+            is_same_day = (prev.get("lastActiveDate") == data_date)
+            maintain_days = prev.get("maintainDays", 1) if is_same_day else (prev.get("maintainDays", 1) + 1)
+            start_date = prev.get("startDate") or data_date
+            entry_price = prev.get("entryPrice") or today_item["close"]
+            initial_tags = prev.get("initialTags") or ", ".join(today_item["tags"])
+
+            # 「量大強漲」允許在榜期間每次命中皆觸發新增；其餘 3 個標籤同一維持期內僅觸發一次
+            non_repeatable_seen = {t for t in prev.get("cycleSeenTags", []) if t != "量大強漲"}
+            brand_new_tags = []
+            for t in today_item["tags"]:
+                if t == "量大強漲":
+                    brand_new_tags.append(t)
+                elif t not in non_repeatable_seen:
+                    brand_new_tags.append(t)
+                    non_repeatable_seen.add(t)
+
+            cycle_seen_tags = sorted(non_repeatable_seen.union(today_item["tags"]))
+            if brand_new_tags:
+                raw_status = "NEW_TAG"
+                status_text = "新增"
+            else:
+                raw_status = "MAINTAIN"
+                status_text = f"維持 {maintain_days} 天"
+
+        rec = {
+            "tv": tv,
+            "code": today_item["code"],
+            "name": today_item["name"],
+            "sector": today_item["sector"],
+            "industry": today_item["industry"],
+            "tags": today_item["tags"],
+            "brandNewTags": brand_new_tags,
+            "perf1M": today_item["perf1M"],
+            "rs1M": today_item["rs1M"],
+            "close": today_item["close"],
+            "statusText": status_text,
+            "rawStatus": raw_status,
+            "maintainDays": maintain_days,
+            "breakDays": 0,
+            "inCycle": True,
+            "cycleSeenTags": cycle_seen_tags,
+            "startDate": start_date,
+            "lastActiveDate": data_date,
+            "entryPrice": entry_price,
+            "initialTags": initial_tags
+        }
+        master_list.append(rec)
+        next_cache[tv] = rec
+
+    # 2. 處理今日未命中但存在於快取中的標的（中斷 / 超過20天歸檔）
+    for tv, prev in prev_cache.items():
+        if tv in today_hit_map:
+            continue
+        is_same_day = (prev.get("lastProcessedDate") == data_date)
+        if prev.get("inCycle", False):
+            break_days = 1
+        else:
+            break_days = prev.get("breakDays", 1) if is_same_day else (prev.get("breakDays", 1) + 1)
+
+        if break_days > MAX_BREAK_DAYS_LIMIT:
+            archive_list.append({
+                "tv": tv,
+                "code": prev.get("code"),
+                "name": prev.get("name"),
+                "sector": prev.get("sector", "-"),
+                "industry": prev.get("industry", "-"),
+                "startDate": prev.get("startDate", ""),
+                "lastActiveDate": prev.get("lastActiveDate", ""),
+                "archiveDate": data_date,
+                "maintainDays": prev.get("maintainDays", 0),
+                "entryPrice": prev.get("entryPrice", 0),
+                "lastPrice": prev.get("close", 0),
+                "initialTags": prev.get("initialTags", "")
+            })
+            archived_today += 1
+        else:
+            broken_rec = {
+                "tv": tv,
+                "code": prev.get("code"),
+                "name": prev.get("name"),
+                "sector": prev.get("sector", "-"),
+                "industry": prev.get("industry", "-"),
+                "tags": [],
+                "brandNewTags": [],
+                "perf1M": prev.get("perf1M", 0.0),
+                "rs1M": prev.get("rs1M", 0.0),
+                "close": prev.get("close", 0.0),
+                "statusText": f"中斷 {break_days} 天",
+                "rawStatus": "BREAK",
+                "maintainDays": prev.get("maintainDays", 0),
+                "breakDays": break_days,
+                "inCycle": False,
+                "cycleSeenTags": prev.get("cycleSeenTags", []),
+                "startDate": prev.get("startDate", ""),
+                "lastActiveDate": prev.get("lastActiveDate", ""),
+                "lastProcessedDate": data_date,
+                "entryPrice": prev.get("entryPrice", 0.0),
+                "initialTags": prev.get("initialTags", "")
+            }
+            master_list.append(broken_rec)
+            next_cache[tv] = broken_rec
+
+    # 排序：全新 > 新增 > 維持 > 中斷，同狀態依 RS 降序
+    order_map = {"NEW": 0, "NEW_TAG": 1, "MAINTAIN": 2, "BREAK": 3}
+    master_list.sort(key=lambda x: (order_map.get(x["rawStatus"], 9), -x["rs1M"], -x["perf1M"]))
+    print(f"📊 總戰情更新完成：活躍/中斷共 {len(master_list)} 檔，今日歸檔 {archived_today} 檔。")
+    return master_list, next_cache, archive_list
+
+def generate_html(data_date, index_perf_1m, master_list, results, hist_count, update_time_str):
     os.makedirs("docs", exist_ok=True)
     payload_json = json.dumps({
         "date": data_date,
@@ -177,6 +347,7 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
         "histCount": hist_count,
         "updateTime": update_time_str,
         "meta": {k: {"title": v["title"], "desc": v["desc"], "hasTurnover": v["hasTurnover"]} for k, v in STRATEGY_META.items()},
+        "master": master_list,
         "strategies": results
     }, ensure_ascii=False)
 
@@ -185,15 +356,12 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台股 4 合 1 選股戰情室 | {data_date}</title>
+  <title>台股多策略總戰情 | {data_date}</title>
   <style>
     :root {{
       --bg: #f4f6f9;
       --card: #ffffff;
       --primary: #1a73e8;
-      --primary-hover: #1557b0;
-      --warn: #f9ab00;
-      --warn-bg: #fff8e1;
       --text: #202124;
       --muted: #5f6368;
       --border: #dadce0;
@@ -206,29 +374,21 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
       margin: 0;
       padding: 20px;
     }}
-    .container {{ max-width: 1180px; margin: 0 auto; }}
+    .container {{ max-width: 1240px; margin: 0 auto; }}
     .header {{
       background: var(--card);
-      padding: 20px 24px;
+      padding: 18px 24px;
       border-radius: 12px;
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
       margin-bottom: 14px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
     }}
     .header h1 {{ margin: 0 0 6px 0; font-size: 22px; }}
     .meta {{ color: var(--muted); font-size: 13px; }}
-    .tabs {{
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 14px;
-    }}
+    .legend {{ margin-top: 8px; font-size: 12.5px; color: #444; display: flex; flex-wrap: wrap; gap: 12px; }}
+    .dot {{ display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: middle; margin-right: 4px; border: 1px solid #ccc; }}
+    .tabs {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }}
     .tab-btn {{
-      padding: 10px 18px;
+      padding: 10px 16px;
       border: 1px solid var(--border);
       border-radius: 8px;
       background: var(--card);
@@ -236,13 +396,8 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
       font-weight: 600;
       cursor: pointer;
       color: var(--text);
-      transition: all 0.15s;
     }}
-    .tab-btn.active {{
-      background: var(--primary);
-      color: #fff;
-      border-color: var(--primary);
-    }}
+    .tab-btn.active {{ background: var(--primary); color: #fff; border-color: var(--primary); }}
     .toolbar {{
       background: var(--card);
       padding: 14px 18px;
@@ -274,14 +429,10 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
       color: white;
       background: var(--primary);
     }}
-    .btn:hover {{ background: var(--primary-hover); }}
-    .btn-new {{ background: #e37400; }}
-    .btn-new:hover {{ background: #b06000; }}
-    .strategy-desc {{
-      font-size: 13px;
-      color: var(--muted);
-      margin: 0 0 8px 4px;
-    }}
+    .btn-orange {{ background: #e65100; }}
+    .btn-cyan {{ background: #00838f; }}
+    .btn-gray {{ background: #5f6368; }}
+    .strategy-desc {{ font-size: 13px; color: var(--muted); margin: 0 0 8px 4px; }}
     .table-wrap {{
       background: var(--card);
       border-radius: 12px;
@@ -291,21 +442,25 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
     table {{ width: 100%; border-collapse: collapse; font-size: 13.5px; }}
     th, td {{ padding: 10px 12px; border-bottom: 1px solid #eceff1; text-align: center; white-space: nowrap; }}
     th {{ background: #202124; color: white; position: sticky; top: 0; font-weight: 600; }}
-    tr.is-new {{ background: #ffffcc; }}
-    tr:hover {{ background: #f1f3f4; }}
-    tr.is-new:hover {{ background: #fff3a1; }}
+    tr.row-NEW {{ background: #ff990033; }}
+    tr.row-NEW_TAG {{ background: #00ffff33; }}
+    tr.row-BREAK {{ background: #f3f3f3; color: #777; }}
+    tr.row-is-new {{ background: #ffffcc; }}
+    tr:hover {{ filter: brightness(0.96); }}
+    .status-pill {{
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 99px;
+      font-size: 12px;
+      font-weight: 700;
+    }}
+    .pill-NEW {{ background: #ff9900; color: #fff; }}
+    .pill-NEW_TAG {{ background: #00ffff; color: #000; }}
+    .pill-MAINTAIN {{ background: #e8eaed; color: #333; }}
+    .pill-BREAK {{ background: #dadce0; color: #666; }}
+    .tag-new {{ color: #d93025; font-weight: 700; }}
     .pos {{ color: #d93025; font-weight: 600; }}
     .neg {{ color: #188038; font-weight: 600; }}
-    .badge-new {{
-      display: inline-block;
-      background: #f9ab00;
-      color: #202124;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 4px;
-      margin-left: 4px;
-    }}
     .toast {{
       position: fixed;
       bottom: 24px;
@@ -324,14 +479,17 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
 <body>
   <div class="container">
     <div class="header">
-      <div>
-        <h1>📈 台股 4 合 1 選股戰情室</h1>
-        <div class="meta">
-          官方資料日期：<strong>{data_date}</strong> ｜
-          加權指數近 1 月：<strong>{index_perf_1m:+.2f}%</strong> ｜
-          比對歷史：<strong>{hist_count}</strong> 個交易日 ｜
-          更新時間：{update_time_str}
-        </div>
+      <h1>📈 台股多策略總戰情與 4 合 1 選股室</h1>
+      <div class="meta">
+        官方資料日期：<strong>{data_date}</strong> ｜
+        加權指數近 1 月：<strong>{index_perf_1m:+.2f}%</strong> ｜
+        系統更新：{update_time_str}
+      </div>
+      <div class="legend">
+        <span><i class="dot" style="background:#ff9900;"></i>全新（進榜首日）</span>
+        <span><i class="dot" style="background:#00ffff;"></i>新增（量大強漲每次可觸發，其餘維持期首見，紅字粗體）</span>
+        <span><i class="dot" style="background:#ffffff;"></i>維持 N 天</span>
+        <span><i class="dot" style="background:#f3f3f3;"></i>中斷 N 天（滿 20 天歸檔）</span>
       </div>
     </div>
 
@@ -339,16 +497,16 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
 
     <div class="toolbar">
       <div class="toolbar-left">
-        <input type="text" id="searchInput" placeholder="搜尋代號、名稱或產業..." oninput="renderTable()" />
-        <label style="font-size:13px; cursor:pointer; display:flex; align-items:center; gap:4px;">
-          <input type="checkbox" id="onlyNewCheck" onchange="renderTable()" /> 只看新進榜
-        </label>
+        <input type="text" id="searchInput" placeholder="搜尋代號、名稱、產業或標籤..." oninput="renderTable()" />
+        <select id="statusFilter" onchange="renderTable()">
+          <option value="ALL">全部狀態</option>
+          <option value="NEW">僅全新 (橘色)</option>
+          <option value="HIGHLIGHTS">全新 + 新增 (橘+青)</option>
+          <option value="ACTIVE">全部在榜 (含維持)</option>
+          <option value="BREAK">僅中斷</option>
+        </select>
       </div>
-      <div class="toolbar-right">
-        <button class="btn btn-new" onclick="copyTickers(true, true)">⭐ 複製新進榜 (TV)</button>
-        <button class="btn" onclick="copyTickers(false, true)">📋 複製全部 (TV)</button>
-        <button class="btn" style="background:#5f6368;" onclick="copyTickers(false, false)">🔢 純數字</button>
-      </div>
+      <div class="toolbar-right" id="copyButtons"></div>
     </div>
 
     <div class="strategy-desc" id="strategyDesc"></div>
@@ -364,8 +522,8 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
 
   <script>
     const DATA = {payload_json};
-    const KEYS = ["STRONG", "NEW_HIGH", "TRIPLE_LINE", "HIGH_VOL"];
-    let activeKey = "STRONG";
+    const SUB_KEYS = ["STRONG", "NEW_HIGH", "TRIPLE_LINE", "HIGH_VOL"];
+    let activeTab = "MASTER";
     let currentFiltered = [];
 
     function showToast(msg) {{
@@ -376,79 +534,150 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
     }}
 
     function renderTabs() {{
-      const tabsEl = document.getElementById("tabs");
-      tabsEl.innerHTML = KEYS.map(k => {{
+      const mList = DATA.master || [];
+      const newCnt = mList.filter(x => x.rawStatus === "NEW").length;
+      const addCnt = mList.filter(x => x.rawStatus === "NEW_TAG").length;
+      let html = `<button class="tab-btn ${{activeTab === 'MASTER' ? 'active' : ''}}" onclick="switchTab('MASTER')">
+        🔥 多策略總戰情 · ${{mList.length}} (全新${{newCnt}}/新增${{addCnt}})
+      </button>`;
+      html += SUB_KEYS.map(k => {{
         const list = DATA.strategies[k] || [];
-        const newCount = list.filter(x => x.isNew).length;
-        const badge = newCount > 0 ? ` (新${{newCount}})` : "";
-        return `<button class="tab-btn ${{k === activeKey ? 'active' : ''}}" onclick="switchTab('${{k}}')">
-          ${{DATA.meta[k].title}} · ${{list.length}}${{badge}}
+        return `<button class="tab-btn ${{activeTab === k ? 'active' : ''}}" onclick="switchTab('${{k}}')">
+          ${{DATA.meta[k].title}} · ${{list.length}}
         </button>`;
       }}).join("");
+      document.getElementById("tabs").innerHTML = html;
     }}
 
-    function switchTab(k) {{
-      activeKey = k;
+    function switchTab(t) {{
+      activeTab = t;
       renderTabs();
+      renderControls();
       renderTable();
     }}
 
-    function renderTable() {{
-      const meta = DATA.meta[activeKey];
-      const list = DATA.strategies[activeKey] || [];
-      const q = document.getElementById("searchInput").value.trim().toUpperCase();
-      const onlyNew = document.getElementById("onlyNewCheck").checked;
-
-      currentFiltered = list.filter(s => {{
-        if (onlyNew && !s.isNew) return false;
-        if (q && !s.code.includes(q) && !s.name.toUpperCase().includes(q) && !s.industry.includes(q) && !s.sector.includes(q)) return false;
-        return true;
-      }});
-
-      document.getElementById("strategyDesc").innerText = `${{meta.desc}} ｜ 顯示 ${{currentFiltered.length}} 檔（黃底代表前 ${{DATA.histCount}} 個交易日未出現的新進榜標的）`;
-
-      document.getElementById("thead").innerHTML = `<tr>
-        <th>完整代碼</th><th>名稱</th><th>部門</th><th>產業</th>
-        <th>近1月漲跌%</th><th>近1月 RS</th>
-        ${{meta.hasTurnover ? "<th>成交金額(億)</th>" : ""}}
-      </tr>`;
-
-      document.getElementById("tbody").innerHTML = currentFiltered.map(s => {{
-        const pCls = s.perf1M > 0 ? "pos" : (s.perf1M < 0 ? "neg" : "");
-        const rCls = s.rs1M > 0 ? "pos" : (s.rs1M < 0 ? "neg" : "");
-        return `<tr class="${{s.isNew ? 'is-new' : ''}}">
-          <td><strong>${{s.tv}}</strong>${{s.isNew ? '<span class="badge-new">新</span>' : ''}}</td>
-          <td>${{s.name}}</td>
-          <td>${{s.sector}}</td>
-          <td>${{s.industry}}</td>
-          <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
-          <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
-          ${{meta.hasTurnover ? `<td>${{s.turnoverYi.toFixed(2)}}</td>` : ""}}
-        </tr>`;
-      }}).join("");
+    function renderControls() {{
+      const statusSel = document.getElementById("statusFilter");
+      const btnBox = document.getElementById("copyButtons");
+      if (activeTab === "MASTER") {{
+        statusSel.style.display = "inline-block";
+        btnBox.innerHTML = `
+          <button class="btn btn-orange" onclick="copyMaster('NEW')">🟧 複製全新</button>
+          <button class="btn btn-cyan" onclick="copyMaster('HIGHLIGHTS')">🟦 複製全新+新增</button>
+          <button class="btn" onclick="copyMaster('ACTIVE')">📋 複製在榜全部</button>
+        `;
+      }} else {{
+        statusSel.style.display = "none";
+        btnBox.innerHTML = `
+          <button class="btn btn-orange" onclick="copySub(true)">⭐ 複製新進榜 (TV)</button>
+          <button class="btn" onclick="copySub(false)">📋 複製全部 (TV)</button>
+          <button class="btn btn-gray" onclick="copySub(false, false)">🔢 純數字</button>
+        `;
+      }}
     }}
 
-    function copyTickers(onlyNew, withPrefix) {{
-      const target = onlyNew ? currentFiltered.filter(s => s.isNew) : currentFiltered;
-      if (target.length === 0) {{
-        showToast(onlyNew ? "目前沒有新進榜標的！" : "目前沒有符合條件的標的！");
-        return;
+    function renderTable() {{
+      const q = document.getElementById("searchInput").value.trim().toUpperCase();
+      const thead = document.getElementById("thead");
+      const tbody = document.getElementById("tbody");
+
+      if (activeTab === "MASTER") {{
+        const stFilter = document.getElementById("statusFilter").value;
+        currentFiltered = (DATA.master || []).filter(s => {{
+          if (stFilter === "NEW" && s.rawStatus !== "NEW") return false;
+          if (stFilter === "HIGHLIGHTS" && s.rawStatus !== "NEW" && s.rawStatus !== "NEW_TAG") return false;
+          if (stFilter === "ACTIVE" && s.rawStatus === "BREAK") return false;
+          if (stFilter === "BREAK" && s.rawStatus !== "BREAK") return false;
+          if (q) {{
+            const tagStr = (s.tags || []).join(" ");
+            if (!s.code.includes(q) && !s.name.toUpperCase().includes(q) && !s.industry.includes(q) && !s.sector.includes(q) && !tagStr.includes(q)) return false;
+          }}
+          return true;
+        }});
+
+        document.getElementById("strategyDesc").innerText = `總戰情顯示 ${{currentFiltered.length}} 檔｜進榜股價鎖定首次進榜收盤價`;
+        thead.innerHTML = `<tr>
+          <th>狀態</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th>
+          <th>部門</th><th>產業</th><th>進榜日</th><th>進榜價</th><th>近1月漲跌%</th><th>近1月 RS</th>
+        </tr>`;
+
+        tbody.innerHTML = currentFiltered.map(s => {{
+          const tagsHtml = (s.tags || []).map(t => {{
+            const isBrandNew = (s.brandNewTags || []).includes(t);
+            return isBrandNew ? `<span class="tag-new">${{t}}</span>` : t;
+          }}).join("、") || "-";
+          const pCls = s.perf1M > 0 ? "pos" : (s.perf1M < 0 ? "neg" : "");
+          const rCls = s.rs1M > 0 ? "pos" : (s.rs1M < 0 ? "neg" : "");
+          return `<tr class="row-${{s.rawStatus}}">
+            <td><span class="status-pill pill-${{s.rawStatus}}">${{s.statusText}}</span></td>
+            <td><strong>${{s.tv}}</strong></td>
+            <td>${{s.name}}</td>
+            <td>${{tagsHtml}}</td>
+            <td>${{s.sector}}</td>
+            <td>${{s.industry}}</td>
+            <td>${{s.startDate || '-'}}</td>
+            <td>${{s.entryPrice ? Number(s.entryPrice).toFixed(2) : '-'}}</td>
+            <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
+            <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
+          </tr>`;
+        }}).join("");
+      }} else {{
+        const meta = DATA.meta[activeTab];
+        currentFiltered = (DATA.strategies[activeTab] || []).filter(s => {{
+          if (!q) return true;
+          return s.code.includes(q) || s.name.toUpperCase().includes(q) || s.industry.includes(q) || s.sector.includes(q);
+        }});
+        document.getElementById("strategyDesc").innerText = `${{meta.desc}} ｜ 顯示 ${{currentFiltered.length}} 檔（黃底為前 ${{DATA.histCount}} 交易日未出現的新進榜標的）`;
+        thead.innerHTML = `<tr>
+          <th>完整代碼</th><th>名稱</th><th>部門</th><th>產業</th>
+          <th>近1月漲跌%</th><th>近1月 RS</th>${{meta.hasTurnover ? "<th>成交金額(億)</th>" : ""}}
+        </tr>`;
+        tbody.innerHTML = currentFiltered.map(s => {{
+          const pCls = s.perf1M > 0 ? "pos" : (s.perf1M < 0 ? "neg" : "");
+          const rCls = s.rs1M > 0 ? "pos" : (s.rs1M < 0 ? "neg" : "");
+          return `<tr class="${{s.isNew ? 'row-is-new' : ''}}">
+            <td><strong>${{s.tv}}</strong></td>
+            <td>${{s.name}}</td>
+            <td>${{s.sector}}</td>
+            <td>${{s.industry}}</td>
+            <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
+            <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
+            ${{meta.hasTurnover ? `<td>${{s.turnoverYi.toFixed(2)}}</td>` : ""}}
+          </tr>`;
+        }}).join("");
       }}
-      const text = target.map(s => withPrefix ? s.tv : s.code).join(",");
-      navigator.clipboard.writeText(text).then(() => {{
-        showToast(`✅ 已複製 ${{target.length}} 檔（${{DATA.meta[activeKey].title}}）！可直接貼入 TradingView。`);
-      }}).catch(() => {{
+    }}
+
+    function copyText(text, msg) {{
+      navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => {{
         const ta = document.createElement("textarea");
         ta.value = text;
         document.body.appendChild(ta);
         ta.select();
         document.execCommand("copy");
         document.body.removeChild(ta);
-        showToast(`✅ 已複製 ${{target.length}} 檔代號！`);
+        showToast(msg);
       }});
     }}
 
+    function copyMaster(mode) {{
+      let target = [];
+      if (mode === "NEW") target = currentFiltered.filter(s => s.rawStatus === "NEW");
+      else if (mode === "HIGHLIGHTS") target = currentFiltered.filter(s => s.rawStatus === "NEW" || s.rawStatus === "NEW_TAG");
+      else target = currentFiltered.filter(s => s.rawStatus !== "BREAK");
+
+      if (!target.length) {{ showToast("目前篩選條件下沒有符合的標的！"); return; }}
+      copyText(target.map(s => s.tv).join(","), `✅ 已複製 ${{target.length}} 檔 TradingView 代號！`);
+    }}
+
+    function copySub(onlyNew, withPrefix = true) {{
+      const target = onlyNew ? currentFiltered.filter(s => s.isNew) : currentFiltered;
+      if (!target.length) {{ showToast("沒有符合條件的標的！"); return; }}
+      copyText(target.map(s => withPrefix ? s.tv : s.code).join(","), `✅ 已複製 ${{target.length}} 檔代號！`);
+    }}
+
     renderTabs();
+    renderControls();
     renderTable();
   </script>
 </body>
@@ -456,30 +685,28 @@ def generate_html(data_date, index_perf_1m, results, hist_count, update_time_str
 """
     with open("docs/index.html", "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"✅ 已更新靜態網頁 docs/index.html")
+    print("✅ 已更新靜態網頁 docs/index.html")
 
 def main():
     now_tw = datetime.datetime.now(TW_TZ)
     today_str = now_tw.strftime("%Y%m%d")
     update_time_str = now_tw.strftime("%Y-%m-%d %H:%M")
-    print(f"=== 開始執行台股 4 合 1 選股引擎 ({today_str} {now_tw.strftime('%H:%M:%S')}) | 強制測試={FORCE_RUN} ===")
+    print(f"=== 開始執行台股多策略總戰情 ({today_str} {now_tw.strftime('%H:%M:%S')}) | 強制測試={FORCE_RUN} ===")
 
     if now_tw.weekday() >= 5 and not FORCE_RUN:
         print(f"今日 ({today_str}) 為週末，跳過執行。")
         return
 
-    # 1. 透過證交所官方 OpenAPI 確認最新交易日期（徹底杜絕猜測休市）
     twse_raw = fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
     data_date = parse_roc_date(twse_raw[0].get("Date", "")) if twse_raw else "UNKNOWN"
     print(f"證交所官方最新資料日期：{data_date}（系統今日：{today_str}）")
 
     if not FORCE_RUN and data_date != today_str:
-        print(f"今日 ({today_str}) 台股休市或尚未結算，安全跳過不寫入。")
+        print(f"今日 ({today_str}) 台股休市或尚未結算，安全跳過。")
         return
 
     endpoint = "https://scanner.tradingview.com/taiwan/scan"
 
-    # 2. 抓取加權指數 (TWSE:IX0001) 近 1 個月表現作為 RS 基準
     index_perf_1m = 0.0
     try:
         res_idx = fetch_json(endpoint, {
@@ -492,15 +719,11 @@ def main():
     except Exception as e:
         print(f"⚠️ 取得加權指數失敗，預設 0.0%：{e}")
 
-    # 3. 讀取前 20 個交易日歷史快照建立新進榜比對
     hist_sets, hist_count = load_historical_sets(data_date)
-    print(f"已載入過去 {hist_count} 個交易日歷史快照用於新進榜比對。")
 
-    # 4. 依序抓取 4 大策略（單一腳本循序執行＋間隔 2 秒避免 429 限流）
     results = {}
     for key, meta in STRATEGY_META.items():
         time.sleep(2)
-        print(f"正在抓取策略 [{meta['title']}] ...")
         payload = {
             "filter": meta["filters"],
             "options": {"lang": "zh_TW"},
@@ -511,6 +734,7 @@ def main():
         }
         res = fetch_json(endpoint, payload)
         raw_items = res.get("data") or []
+        close_idx = len(meta["columns"]) - 1
 
         parsed_list = []
         for item in raw_items:
@@ -523,6 +747,7 @@ def main():
             exchange = str(d[5] or "TWSE").strip().upper()
             full_ticker = str(item.get("s", "")).strip() if ":" in str(item.get("s", "")) else f"{exchange}:{pure_code}"
             turnover_yi = round(float(d[6] or 0.0) / 100000000, 2) if meta["hasTurnover"] else 0.0
+            close_price = float(d[close_idx] or 0.0)
             rs_1m = round(perf_1m - index_perf_1m, 2)
             is_new = (hist_count > 0) and (full_ticker not in hist_sets[key]) and (pure_code not in hist_sets[key])
 
@@ -535,27 +760,28 @@ def main():
                 "perf1M": round(perf_1m, 2),
                 "rs1M": rs_1m,
                 "turnoverYi": turnover_yi,
+                "close": close_price,
                 "isNew": is_new
             })
 
-        # 複合排序：新進榜優先 > RS 降序 > 近1月漲跌降序
         parsed_list.sort(key=lambda x: (0 if x["isNew"] else 1, -x["rs1M"], -x["perf1M"]))
         results[key] = parsed_list
-        print(f"  -> [{meta['title']}] 共取得 {len(parsed_list)} 檔標的。")
+        print(f"  -> [{meta['title']}] 共 {len(parsed_list)} 檔")
 
-    # 5. 儲存今日歷史快照並修剪超過 60 天檔案
-    os.makedirs(HISTORY_DIR, exist_ok=True)
-    snap_path = os.path.join(HISTORY_DIR, f"{data_date}.json")
-    with open(snap_path, "w", encoding="utf-8") as fp:
-        json.dump({
-            "date": data_date,
-            "indexPerf1M": index_perf_1m,
-            "strategies": results
-        }, fp, ensure_ascii=False, indent=2)
+    prev_cache = load_json_file(CACHE_PATH, {})
+    archive_list = load_json_file(ARCHIVE_PATH, [])
+    master_list, next_cache, next_archive = update_master_lifecycle(data_date, results, prev_cache, archive_list)
+
+    save_json_file(CACHE_PATH, next_cache)
+    save_json_file(ARCHIVE_PATH, next_archive)
+    save_json_file(os.path.join(HISTORY_DIR, f"{data_date}.json"), {
+        "date": data_date,
+        "indexPerf1M": index_perf_1m,
+        "master": master_list,
+        "strategies": results
+    })
     prune_old_history()
-
-    # 6. 產出網頁
-    generate_html(data_date, index_perf_1m, results, hist_count, update_time_str)
+    generate_html(data_date, index_perf_1m, master_list, results, hist_count, update_time_str)
 
 if __name__ == "__main__":
     main()

@@ -2,19 +2,28 @@ import datetime
 import json
 import os
 import sys
+import time
 import urllib.request
 from zoneinfo import ZoneInfo
 
 TW_TZ = ZoneInfo("Asia/Taipei")
 FORCE_RUN = os.environ.get("FORCE_RUN", "false").lower() == "true"
 
-def fetch_json(url):
+def fetch_json(url, retries=3, timeout=60):
     req = urllib.request.Request(
         url,
         headers={"User-Agent": "Mozilla/5.0"}
     )
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    last_err = None
+    for attempt in range(1, retries + 1):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except Exception as e:
+            last_err = e
+            print(f"⚠️ 抓取 {url} 第 {attempt} 次失敗 ({e})，等待 {attempt * 5} 秒後重試...")
+            time.sleep(attempt * 5)
+    raise last_err
 
 def parse_roc_date(roc_str):
     s = str(roc_str).strip()
@@ -305,7 +314,6 @@ def main():
         print("❌ 有效檔數異常偏低，觸發完整性熔斷！")
         sys.exit(1)
 
-    # 預設依成交張數由大到小排序
     stocks.sort(key=lambda s: s["vol_lots"], reverse=True)
     generate_html(twse_date, stocks, update_time_str)
 

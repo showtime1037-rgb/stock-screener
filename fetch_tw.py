@@ -2,6 +2,7 @@ import datetime
 import glob
 import json
 import os
+import shutil
 import sys
 import time
 import urllib.request
@@ -14,7 +15,7 @@ DATA_DIR = "data"
 HISTORY_DIR = "data/history"
 CACHE_PATH = "data/lifecycle_cache.json"
 ARCHIVE_PATH = "data/lifecycle_archive.json"
-MAX_HISTORY_DAYS = 250
+MAX_HISTORY_DAYS = 250  # 保留約 1 年交易日歷史快照
 MAX_BREAK_DAYS_LIMIT = 20
 
 TRANSLATION_MAP = {
@@ -180,22 +181,33 @@ def prune_old_history():
         for old_f in files[MAX_HISTORY_DAYS:]:
             try:
                 os.remove(old_f)
+                print(f"🧹 已清理超過 {MAX_HISTORY_DAYS} 天舊快照：{old_f}")
             except Exception:
                 pass
-                
+
 def sync_docs_history():
     """將最近 250 個交易日的快照複製到 docs/history/ 並產生 docs/dates.json 索引"""
-    import shutil
     docs_hist_dir = "docs/history"
     os.makedirs(docs_hist_dir, exist_ok=True)
     files = sorted(glob.glob(os.path.join(HISTORY_DIR, "*.json")), reverse=True)[:MAX_HISTORY_DAYS]
     dates = []
+    valid_fnames = set()
     for f in files:
         fname = os.path.basename(f)
         date_str = fname.replace(".json", "")
         if date_str.isdigit() and len(date_str) == 8:
             dates.append(date_str)
+            valid_fnames.add(fname)
             shutil.copy2(f, os.path.join(docs_hist_dir, fname))
+
+    # 同步清理 docs/history/ 內超過上限的舊檔
+    for existing_f in glob.glob(os.path.join(docs_hist_dir, "*.json")):
+        if os.path.basename(existing_f) not in valid_fnames:
+            try:
+                os.remove(existing_f)
+            except Exception:
+                pass
+
     with open("docs/dates.json", "w", encoding="utf-8") as fp:
         json.dump(dates, fp, ensure_ascii=False)
     print(f"📅 已同步 {len(dates)} 天的歷史快照至 docs/history/ 供網頁切換。")
@@ -233,11 +245,9 @@ def update_master_lifecycle(data_date, results, prev_cache, archive_list):
     next_cache = {}
     archived_today = 0
 
-    # 1. 處理今日命中的標的
     for tv, today_item in today_hit_map.items():
         prev = prev_cache.get(tv)
         if not prev or not prev.get("inCycle", False):
-            # 全新進榜 (橘色)
             maintain_days = 1
             start_date = data_date
             entry_price = today_item["close"]
@@ -247,14 +257,12 @@ def update_master_lifecycle(data_date, results, prev_cache, archive_list):
             raw_status = "NEW"
             status_text = "全新"
         else:
-            # 持續在榜 (若同一天重複強制執行，不重複累加維持天數)
             is_same_day = (prev.get("lastActiveDate") == data_date)
             maintain_days = prev.get("maintainDays", 1) if is_same_day else (prev.get("maintainDays", 1) + 1)
             start_date = prev.get("startDate") or data_date
             entry_price = prev.get("entryPrice") or today_item["close"]
             initial_tags = prev.get("initialTags") or ", ".join(today_item["tags"])
 
-            # 「量大強漲」允許在榜期間每次命中皆觸發新增；其餘 3 個標籤同一維持期內僅觸發一次
             non_repeatable_seen = {t for t in prev.get("cycleSeenTags", []) if t != "量大強漲"}
             brand_new_tags = []
             for t in today_item["tags"]:
@@ -297,7 +305,6 @@ def update_master_lifecycle(data_date, results, prev_cache, archive_list):
         master_list.append(rec)
         next_cache[tv] = rec
 
-    # 2. 處理今日未命中但存在於快取中的標的（中斷 / 超過20天歸檔）
     for tv, prev in prev_cache.items():
         if tv in today_hit_map:
             continue
@@ -350,7 +357,6 @@ def update_master_lifecycle(data_date, results, prev_cache, archive_list):
             master_list.append(broken_rec)
             next_cache[tv] = broken_rec
 
-    # 排序：全新 > 新增 > 維持 > 中斷，同狀態依 RS 降序
     order_map = {"NEW": 0, "NEW_TAG": 1, "MAINTAIN": 2, "BREAK": 3}
     master_list.sort(key=lambda x: (order_map.get(x["rawStatus"], 9), -x["rs1M"], -x["perf1M"]))
     print(f"📊 總戰情更新完成：活躍/中斷共 {len(master_list)} 檔，今日歸檔 {archived_today} 檔。")
@@ -399,7 +405,31 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       box-shadow: 0 2px 8px rgba(0,0,0,0.06);
       margin-bottom: 14px;
     }}
-    .header h1 {{ margin: 0 0 6px 0; font-size: 22px; }}
+    .header-top {{
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }}
+    .header h1 {{ margin: 0; font-size: 22px; }}
+    .date-picker {{
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      color: var(--muted);
+    }}
+    .date-picker select {{
+      padding: 6px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--text);
+      background: #fff;
+    }}
     .meta {{ color: var(--muted); font-size: 13px; }}
     .legend {{ margin-top: 8px; font-size: 12.5px; color: #444; display: flex; flex-wrap: wrap; gap: 12px; }}
     .dot {{ display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: middle; margin-right: 4px; border: 1px solid #ccc; }}
@@ -496,10 +526,19 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 <body>
   <div class="container">
     <div class="header">
-      <h1>📈 台股多策略總戰情與 4 合 1 選股室</h1>
-      <div class="meta">
+      <div class="header-top">
+        <h1>📈 台股多策略總戰情與 4 合 1 選股室</h1>
+        <div class="date-picker">
+          <span>📅 交易日期：</span>
+          <select id="dateSelect" onchange="loadHistoryDate(this.value)">
+            <option value="{data_date}">{data_date}（最新）</option>
+          </select>
+        </div>
+      </div>
+      <div class="meta" id="metaLine">
         官方資料日期：<strong>{data_date}</strong> ｜
         加權指數近 1 月：<strong>{index_perf_1m:+.2f}%</strong> ｜
+        歷史上限：<strong>{MAX_HISTORY_DAYS}</strong> 交易日 ｜
         系統更新：{update_time_str}
       </div>
       <div class="legend">
@@ -548,6 +587,13 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       t.innerText = msg;
       t.style.display = "block";
       setTimeout(() => t.style.display = "none", 2600);
+    }}
+
+    function updateMetaLine() {{
+      const idx = Number(DATA.indexPerf1M || 0);
+      const sign = idx >= 0 ? "+" : "";
+      document.getElementById("metaLine").innerHTML =
+        `官方資料日期：<strong>${{DATA.date}}</strong> ｜ 加權指數近 1 月：<strong>${{sign}}${{idx.toFixed(2)}}%</strong> ｜ 歷史上限：<strong>{MAX_HISTORY_DAYS}</strong> 交易日 ｜ 系統更新：${{DATA.updateTime}}`;
     }}
 
     function renderTabs() {{
@@ -693,9 +739,42 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       copyText(target.map(s => withPrefix ? s.tv : s.code).join(","), `✅ 已複製 ${{target.length}} 檔代號！`);
     }}
 
+    async function initDateMenu() {{
+      try {{
+        const resp = await fetch("dates.json?t=" + Date.now());
+        if (!resp.ok) return;
+        const dates = await resp.json();
+        const sel = document.getElementById("dateSelect");
+        sel.innerHTML = dates.map((d, idx) =>
+          `<option value="${{d}}">${{d}}${{idx === 0 ? "（最新）" : ""}}</option>`
+        ).join("");
+        sel.value = DATA.date;
+      }} catch (e) {{}}
+    }}
+
+    async function loadHistoryDate(dateStr) {{
+      try {{
+        const resp = await fetch(`history/${{dateStr}}.json?t=` + Date.now());
+        if (!resp.ok) {{ showToast("讀取該日期資料失敗！"); return; }}
+        const snap = await resp.json();
+        DATA.date = snap.date;
+        DATA.indexPerf1M = snap.indexPerf1M || 0;
+        DATA.master = snap.master || [];
+        DATA.strategies = snap.strategies || {{}};
+        updateMetaLine();
+        renderTabs();
+        renderControls();
+        renderTable();
+        showToast(`已切換至 ${{snap.date}} 歷史快照`);
+      }} catch (e) {{
+        showToast("載入歷史資料發生錯誤！");
+      }}
+    }}
+
     renderTabs();
     renderControls();
     renderTable();
+    initDateMenu();
   </script>
 </body>
 </html>

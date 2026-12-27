@@ -1,0 +1,5823 @@
+{
+  "NYSE:AMRZ": {
+    "fullTicker": "NYSE:AMRZ",
+    "code": "AMRZ",
+    "name": "Amrize Ltd",
+    "sector": "Non-Energy Minerals",
+    "industry": "Construction Materials",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 12.37,
+    "rs1M": 7.1,
+    "close": 45.77,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 45.77,
+    "initialTags": "三線開花"
+  },
+  "NYSE:RYAN": {
+    "fullTicker": "NYSE:RYAN",
+    "code": "RYAN",
+    "name": "Ryan Specialty Holdings, Inc.",
+    "sector": "Finance",
+    "industry": "Insurance Brokers/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -0.95,
+    "rs1M": -6.22,
+    "close": 46.91,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 46.91,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:NAVN": {
+    "fullTicker": "NASDAQ:NAVN",
+    "code": "NAVN",
+    "name": "Navan, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 25.19,
+    "rs1M": 19.92,
+    "close": 32.7,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 32.7,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:MRNA": {
+    "fullTicker": "NASDAQ:MRNA",
+    "code": "MRNA",
+    "name": "Moderna, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 17.66,
+    "rs1M": 12.39,
+    "close": 250.86,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 250.86,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:RLAY": {
+    "fullTicker": "NASDAQ:RLAY",
+    "code": "RLAY",
+    "name": "Relay Therapeutics, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 49.39,
+    "rs1M": 44.12,
+    "close": 25.74,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 25.74,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:CSCO": {
+    "fullTicker": "NASDAQ:CSCO",
+    "code": "CSCO",
+    "name": "Cisco Systems, Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 39.22,
+    "rs1M": 33.95,
+    "close": 133.23,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 133.23,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:ANF": {
+    "fullTicker": "NYSE:ANF",
+    "code": "ANF",
+    "name": "Abercrombie & Fitch Company",
+    "sector": "Retail Trade",
+    "industry": "Apparel/Footwear Retail",
+    "tags": [
+      "強勢股",
+      "創新高"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "perf1M": 17.31,
+    "rs1M": 12.04,
+    "close": 186.39,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 186.39,
+    "initialTags": "強勢股, 創新高"
+  },
+  "NYSE:IOT": {
+    "fullTicker": "NYSE:IOT",
+    "code": "IOT",
+    "name": "Samsara Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 14.07,
+    "rs1M": 8.8,
+    "close": 43.14,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 43.14,
+    "initialTags": "強勢股"
+  },
+  "NYSE:GRMN": {
+    "fullTicker": "NYSE:GRMN",
+    "code": "GRMN",
+    "name": "Garmin Ltd.",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 3.56,
+    "rs1M": -1.71,
+    "close": 285.71,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 285.71,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:NDAQ": {
+    "fullTicker": "NASDAQ:NDAQ",
+    "code": "NDAQ",
+    "name": "Nasdaq, Inc.",
+    "sector": "Finance",
+    "industry": "Investment Banks/Brokers",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.1,
+    "rs1M": 3.83,
+    "close": 115.11,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 115.11,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ROIV": {
+    "fullTicker": "NASDAQ:ROIV",
+    "code": "ROIV",
+    "name": "Roivant Sciences Ltd.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 8.4,
+    "rs1M": 3.13,
+    "close": 43.62,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 43.62,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BB": {
+    "fullTicker": "NYSE:BB",
+    "code": "BB",
+    "name": "BlackBerry Limited",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 58.88,
+    "rs1M": 53.61,
+    "close": 13.06,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 13.06,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:WMG": {
+    "fullTicker": "NASDAQ:WMG",
+    "code": "WMG",
+    "name": "Warner Music Group Corp.",
+    "sector": "Commercial Services",
+    "industry": "Commercial Printing/Forms",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 5.71,
+    "rs1M": 0.44,
+    "close": 34.46,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 34.46,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NYSE:LNG": {
+    "fullTicker": "NYSE:LNG",
+    "code": "LNG",
+    "name": "Cheniere Energy, Inc.",
+    "sector": "Industrial Services",
+    "industry": "Oil & Gas Pipelines",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 6.1,
+    "rs1M": 0.83,
+    "close": 314.6,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 314.6,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BOX": {
+    "fullTicker": "NYSE:BOX",
+    "code": "BOX",
+    "name": "Box, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.94,
+    "rs1M": -4.33,
+    "close": 46.01,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 46.01,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:NTAP": {
+    "fullTicker": "NASDAQ:NTAP",
+    "code": "NTAP",
+    "name": "NetApp, Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 23.23,
+    "rs1M": 17.96,
+    "close": 206.18,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 206.18,
+    "initialTags": "強勢股"
+  },
+  "NYSE:CLF": {
+    "fullTicker": "NYSE:CLF",
+    "code": "CLF",
+    "name": "Cleveland-Cliffs Inc.",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 25.92,
+    "rs1M": 20.65,
+    "close": 13.65,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 13.65,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ANT": {
+    "fullTicker": "NASDAQ:ANT",
+    "code": "ANT",
+    "name": "Anthropic, PBC Class A",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "創新高"
+    ],
+    "brandNewTags": [
+      "創新高"
+    ],
+    "perf1M": 88.31,
+    "rs1M": 83.04,
+    "close": 157.05,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 157.05,
+    "initialTags": "創新高"
+  },
+  "NYSE:VLTO": {
+    "fullTicker": "NYSE:VLTO",
+    "code": "VLTO",
+    "name": "Veralto Corp",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.26,
+    "rs1M": -5.01,
+    "close": 117.65,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 117.65,
+    "initialTags": "強勢股"
+  },
+  "NYSE:DT": {
+    "fullTicker": "NYSE:DT",
+    "code": "DT",
+    "name": "Dynatrace, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 16.04,
+    "rs1M": 10.77,
+    "close": 52.82,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 52.82,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:KOD": {
+    "fullTicker": "NASDAQ:KOD",
+    "code": "KOD",
+    "name": "Kodiak Sciences Inc",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.54,
+    "rs1M": 2.27,
+    "close": 114.09,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 114.09,
+    "initialTags": "強勢股"
+  },
+  "NYSE:MAIN": {
+    "fullTicker": "NYSE:MAIN",
+    "code": "MAIN",
+    "name": "Main Street Capital Corporation",
+    "sector": "Finance",
+    "industry": "Financial Conglomerates",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 6.3,
+    "rs1M": 1.03,
+    "close": 59.56,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 59.56,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:OKTA": {
+    "fullTicker": "NASDAQ:OKTA",
+    "code": "OKTA",
+    "name": "Okta, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 12.98,
+    "rs1M": 7.71,
+    "close": 230.47,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 230.47,
+    "initialTags": "強勢股"
+  },
+  "NYSE:TRGP": {
+    "fullTicker": "NYSE:TRGP",
+    "code": "TRGP",
+    "name": "Targa Resources, Inc.",
+    "sector": "Utilities",
+    "industry": "Gas Distributors",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 14.19,
+    "rs1M": 8.92,
+    "close": 316.52,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 316.52,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:DGX": {
+    "fullTicker": "NYSE:DGX",
+    "code": "DGX",
+    "name": "Quest Diagnostics Incorporated",
+    "sector": "Health Services",
+    "industry": "Services to the Health Industry",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 3.26,
+    "rs1M": -2.01,
+    "close": 271.21,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 271.21,
+    "initialTags": "強勢股"
+  },
+  "NYSE:PCOR": {
+    "fullTicker": "NYSE:PCOR",
+    "code": "PCOR",
+    "name": "Procore Technologies, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.13,
+    "rs1M": -3.14,
+    "close": 74.92,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 74.92,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:EXLS": {
+    "fullTicker": "NASDAQ:EXLS",
+    "code": "EXLS",
+    "name": "ExlService Holdings, Inc.",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.8,
+    "rs1M": -0.47,
+    "close": 45.45,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 45.45,
+    "initialTags": "強勢股"
+  },
+  "NYSE:ZETA": {
+    "fullTicker": "NYSE:ZETA",
+    "code": "ZETA",
+    "name": "Zeta Global Holdings Corp.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 17.03,
+    "rs1M": 11.76,
+    "close": 37.25,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 37.25,
+    "initialTags": "強勢股"
+  },
+  "NYSE:EXPD": {
+    "fullTicker": "NYSE:EXPD",
+    "code": "EXPD",
+    "name": "Expeditors International of Washington, Inc.",
+    "sector": "Transportation",
+    "industry": "Air Freight/Couriers",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.15,
+    "rs1M": -1.12,
+    "close": 202.91,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 202.91,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:CRWD": {
+    "fullTicker": "NASDAQ:CRWD",
+    "code": "CRWD",
+    "name": "CrowdStrike Holdings, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 23.33,
+    "rs1M": 18.06,
+    "close": 259.64,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 259.64,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ICLR": {
+    "fullTicker": "NASDAQ:ICLR",
+    "code": "ICLR",
+    "name": "ICON plc",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.73,
+    "rs1M": 4.46,
+    "close": 215.32,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 215.32,
+    "initialTags": "強勢股"
+  },
+  "NYSE:JBS": {
+    "fullTicker": "NYSE:JBS",
+    "code": "JBS",
+    "name": "JBS N.V.",
+    "sector": "Consumer Non-Durables",
+    "industry": "Food: Meat/Fish/Dairy",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 16.79,
+    "rs1M": 11.52,
+    "close": 13.84,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 13.84,
+    "initialTags": "三線開花"
+  },
+  "NYSE:SPGI": {
+    "fullTicker": "NYSE:SPGI",
+    "code": "SPGI",
+    "name": "S&P Global Inc.",
+    "sector": "Commercial Services",
+    "industry": "Financial Publishing/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.25,
+    "rs1M": -1.02,
+    "close": 470.15,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 470.15,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:OPCH": {
+    "fullTicker": "NASDAQ:OPCH",
+    "code": "OPCH",
+    "name": "Option Care Health, Inc.",
+    "sector": "Health Services",
+    "industry": "Medical/Nursing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -0.22,
+    "rs1M": -5.49,
+    "close": 31.53,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 31.53,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:GEHC": {
+    "fullTicker": "NASDAQ:GEHC",
+    "code": "GEHC",
+    "name": "GE HealthCare Technologies Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -1.35,
+    "rs1M": -6.62,
+    "close": 79.63,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 79.63,
+    "initialTags": "強勢股"
+  },
+  "NYSE:NYT": {
+    "fullTicker": "NYSE:NYT",
+    "code": "NYT",
+    "name": "New York Times Company (The)",
+    "sector": "Consumer Services",
+    "industry": "Publishing: Newspapers",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 16.11,
+    "rs1M": 10.84,
+    "close": 79.12,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 79.12,
+    "initialTags": "三線開花"
+  },
+  "NYSE:SNOW": {
+    "fullTicker": "NYSE:SNOW",
+    "code": "SNOW",
+    "name": "Snowflake Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.95,
+    "rs1M": 4.68,
+    "close": 298.45,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 298.45,
+    "initialTags": "強勢股"
+  },
+  "NYSE:CPAY": {
+    "fullTicker": "NYSE:CPAY",
+    "code": "CPAY",
+    "name": "Corpay, Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.66,
+    "rs1M": 2.39,
+    "close": 470.85,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 470.85,
+    "initialTags": "強勢股"
+  },
+  "NYSE:V": {
+    "fullTicker": "NYSE:V",
+    "code": "V",
+    "name": "Visa Inc.",
+    "sector": "Finance",
+    "industry": "Finance/Rental/Leasing",
+    "tags": [
+      "強勢股",
+      "創新高"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "perf1M": 9.39,
+    "rs1M": 4.12,
+    "close": 447.41,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 447.41,
+    "initialTags": "強勢股, 創新高"
+  },
+  "NYSE:MA": {
+    "fullTicker": "NYSE:MA",
+    "code": "MA",
+    "name": "Mastercard Incorporated",
+    "sector": "Finance",
+    "industry": "Finance/Rental/Leasing",
+    "tags": [
+      "強勢股",
+      "創新高"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "perf1M": 7.94,
+    "rs1M": 2.67,
+    "close": 685.49,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 685.49,
+    "initialTags": "強勢股, 創新高"
+  },
+  "NASDAQ:REGN": {
+    "fullTicker": "NASDAQ:REGN",
+    "code": "REGN",
+    "name": "Regeneron Pharmaceuticals, Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 10.47,
+    "rs1M": 5.2,
+    "close": 1049.51,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 1049.51,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:PANW": {
+    "fullTicker": "NASDAQ:PANW",
+    "code": "PANW",
+    "name": "Palo Alto Networks, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 43.54,
+    "rs1M": 38.27,
+    "close": 500.95,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 500.95,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:ADT": {
+    "fullTicker": "NYSE:ADT",
+    "code": "ADT",
+    "name": "ADT Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 1.01,
+    "rs1M": -4.26,
+    "close": 10.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 10.0,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:LOAR": {
+    "fullTicker": "NYSE:LOAR",
+    "code": "LOAR",
+    "name": "Loar Holdings Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 26.98,
+    "rs1M": 21.71,
+    "close": 80.1,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 80.1,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:RELY": {
+    "fullTicker": "NASDAQ:RELY",
+    "code": "RELY",
+    "name": "Remitly Global, Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 27.51,
+    "rs1M": 22.24,
+    "close": 27.39,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 27.39,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:PCTY": {
+    "fullTicker": "NASDAQ:PCTY",
+    "code": "PCTY",
+    "name": "Paylocity Holding Corporation",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.67,
+    "rs1M": -2.6,
+    "close": 179.19,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 179.19,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:KYMR": {
+    "fullTicker": "NASDAQ:KYMR",
+    "code": "KYMR",
+    "name": "Kymera Therapeutics, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -4.52,
+    "rs1M": -9.79,
+    "close": 153.23,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 153.23,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ABNB": {
+    "fullTicker": "NASDAQ:ABNB",
+    "code": "ABNB",
+    "name": "Airbnb, Inc.",
+    "sector": "Consumer Services",
+    "industry": "Hotels/Resorts/Cruise lines",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 6.5,
+    "rs1M": 1.23,
+    "close": 184.62,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 184.62,
+    "initialTags": "強勢股"
+  },
+  "NYSE:ADC": {
+    "fullTicker": "NYSE:ADC",
+    "code": "ADC",
+    "name": "Agree Realty Corporation",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 4.24,
+    "rs1M": -1.03,
+    "close": 74.06,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 74.06,
+    "initialTags": "三線開花"
+  },
+  "NYSE:TMO": {
+    "fullTicker": "NYSE:TMO",
+    "code": "TMO",
+    "name": "Thermo Fisher Scientific Inc",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 5.81,
+    "rs1M": 0.54,
+    "close": 728.27,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 728.27,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:NRG": {
+    "fullTicker": "NYSE:NRG",
+    "code": "NRG",
+    "name": "NRG Energy, Inc.",
+    "sector": "Utilities",
+    "industry": "Electric Utilities",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 14.28,
+    "rs1M": 9.01,
+    "close": 109.45,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 109.45,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:CDW": {
+    "fullTicker": "NASDAQ:CDW",
+    "code": "CDW",
+    "name": "CDW Corporation",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 10.66,
+    "rs1M": 5.39,
+    "close": 188.06,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 188.06,
+    "initialTags": "強勢股"
+  },
+  "NYSE:TKO": {
+    "fullTicker": "NYSE:TKO",
+    "code": "TKO",
+    "name": "TKO Group Holdings, Inc.",
+    "sector": "Consumer Services",
+    "industry": "Movies/Entertainment",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 23.34,
+    "rs1M": 18.07,
+    "close": 227.05,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 227.05,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:TFX": {
+    "fullTicker": "NYSE:TFX",
+    "code": "TFX",
+    "name": "Teleflex Incorporated",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 1.16,
+    "rs1M": -4.11,
+    "close": 164.58,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 164.58,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:FOX": {
+    "fullTicker": "NASDAQ:FOX",
+    "code": "FOX",
+    "name": "Fox Corporation",
+    "sector": "Consumer Services",
+    "industry": "Broadcasting",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 15.36,
+    "rs1M": 10.09,
+    "close": 66.17,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 66.17,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NYSE:PBA": {
+    "fullTicker": "NYSE:PBA",
+    "code": "PBA",
+    "name": "Pembina Pipeline Corp.",
+    "sector": "Industrial Services",
+    "industry": "Oil & Gas Pipelines",
+    "tags": [
+      "創新高"
+    ],
+    "brandNewTags": [
+      "創新高"
+    ],
+    "perf1M": 10.22,
+    "rs1M": 4.95,
+    "close": 52.54,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 52.54,
+    "initialTags": "創新高"
+  },
+  "NYSE:LYV": {
+    "fullTicker": "NYSE:LYV",
+    "code": "LYV",
+    "name": "Live Nation Entertainment, Inc.",
+    "sector": "Consumer Services",
+    "industry": "Movies/Entertainment",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 9.36,
+    "rs1M": 4.09,
+    "close": 197.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 197.5,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:CR": {
+    "fullTicker": "NYSE:CR",
+    "code": "CR",
+    "name": "Crane Company",
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 8.92,
+    "rs1M": 3.65,
+    "close": 232.79,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 232.79,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:AMT": {
+    "fullTicker": "NYSE:AMT",
+    "code": "AMT",
+    "name": "American Tower Corporation (REIT)",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 14.17,
+    "rs1M": 8.9,
+    "close": 204.29,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 204.29,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:BAX": {
+    "fullTicker": "NYSE:BAX",
+    "code": "BAX",
+    "name": "Baxter International Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.46,
+    "rs1M": -4.81,
+    "close": 26.43,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 26.43,
+    "initialTags": "強勢股"
+  },
+  "NYSE:FRO": {
+    "fullTicker": "NYSE:FRO",
+    "code": "FRO",
+    "name": "Frontline Plc",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 8.48,
+    "rs1M": 3.21,
+    "close": 51.32,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 51.32,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BCO": {
+    "fullTicker": "NYSE:BCO",
+    "code": "BCO",
+    "name": "Brinks Company (The)",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 11.24,
+    "rs1M": 5.97,
+    "close": 130.87,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 130.87,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NYSE:AMH": {
+    "fullTicker": "NYSE:AMH",
+    "code": "AMH",
+    "name": "American Homes 4 Rent",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 7.03,
+    "rs1M": 1.76,
+    "close": 34.26,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 34.26,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:ADP": {
+    "fullTicker": "NASDAQ:ADP",
+    "code": "ADP",
+    "name": "Automatic Data Processing, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.89,
+    "rs1M": -0.38,
+    "close": 317.59,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 317.59,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BIP": {
+    "fullTicker": "NYSE:BIP",
+    "code": "BIP",
+    "name": "Brookfield Infrastructure Partners Inc.",
+    "sector": "Utilities",
+    "industry": "Alternative Power Generation",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 13.33,
+    "rs1M": 8.06,
+    "close": 50.94,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 50.94,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:CRL": {
+    "fullTicker": "NYSE:CRL",
+    "code": "CRL",
+    "name": "Charles River Laboratories International, Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 8.37,
+    "rs1M": 3.1,
+    "close": 360.28,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 360.28,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:LFST": {
+    "fullTicker": "NASDAQ:LFST",
+    "code": "LFST",
+    "name": "LifeStance Health Group, Inc.",
+    "sector": "Health Services",
+    "industry": "Medical/Nursing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.84,
+    "rs1M": -2.43,
+    "close": 14.85,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 14.85,
+    "initialTags": "強勢股"
+  },
+  "NYSE:WTRG": {
+    "fullTicker": "NYSE:WTRG",
+    "code": "WTRG",
+    "name": "Essential Utilities, Inc.",
+    "sector": "Utilities",
+    "industry": "Water Utilities",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.06,
+    "rs1M": -0.21,
+    "close": 46.74,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 46.74,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:AMGN": {
+    "fullTicker": "NASDAQ:AMGN",
+    "code": "AMGN",
+    "name": "Amgen Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.35,
+    "rs1M": 0.08,
+    "close": 476.44,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 476.44,
+    "initialTags": "強勢股"
+  },
+  "NYSE:DIS": {
+    "fullTicker": "NYSE:DIS",
+    "code": "DIS",
+    "name": "Walt Disney Company (The)",
+    "sector": "Consumer Services",
+    "industry": "Movies/Entertainment",
+    "tags": [
+      "強勢股",
+      "創新高"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "perf1M": 13.79,
+    "rs1M": 8.52,
+    "close": 136.27,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 136.27,
+    "initialTags": "強勢股, 創新高"
+  },
+  "NYSE:P": {
+    "fullTicker": "NYSE:P",
+    "code": "P",
+    "name": "Everpure, Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 44.69,
+    "rs1M": 39.42,
+    "close": 140.69,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 140.69,
+    "initialTags": "強勢股"
+  },
+  "NYSE:PEN": {
+    "fullTicker": "NYSE:PEN",
+    "code": "PEN",
+    "name": "Penumbra, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 2.32,
+    "rs1M": -2.95,
+    "close": 327.23,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 327.23,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:GH": {
+    "fullTicker": "NASDAQ:GH",
+    "code": "GH",
+    "name": "Guardant Health, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 15.68,
+    "rs1M": 10.41,
+    "close": 176.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 176.5,
+    "initialTags": "強勢股"
+  },
+  "NYSE:UDR": {
+    "fullTicker": "NYSE:UDR",
+    "code": "UDR",
+    "name": "UDR, Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 8.74,
+    "rs1M": 3.47,
+    "close": 38.71,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 38.71,
+    "initialTags": "三線開花"
+  },
+  "NYSE:GPN": {
+    "fullTicker": "NYSE:GPN",
+    "code": "GPN",
+    "name": "Global Payments Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -1.32,
+    "rs1M": -6.59,
+    "close": 90.33,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 90.33,
+    "initialTags": "強勢股"
+  },
+  "NYSE:COR": {
+    "fullTicker": "NYSE:COR",
+    "code": "COR",
+    "name": "Cencora, Inc.",
+    "sector": "Distribution Services",
+    "industry": "Medical Distributors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.59,
+    "rs1M": 2.32,
+    "close": 363.28,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 363.28,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BDX": {
+    "fullTicker": "NYSE:BDX",
+    "code": "BDX",
+    "name": "Becton, Dickinson and Company",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -0.86,
+    "rs1M": -6.13,
+    "close": 212.41,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 212.41,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:META": {
+    "fullTicker": "NASDAQ:META",
+    "code": "META",
+    "name": "Meta Platforms, Inc.",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 25.0,
+    "rs1M": 19.73,
+    "close": 736.89,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 736.89,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:CHKP": {
+    "fullTicker": "NASDAQ:CHKP",
+    "code": "CHKP",
+    "name": "Check Point Software Technologies Ltd.",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 16.03,
+    "rs1M": 10.76,
+    "close": 185.56,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 185.56,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NASDAQ:XMTR": {
+    "fullTicker": "NASDAQ:XMTR",
+    "code": "XMTR",
+    "name": "Xometry, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 14.47,
+    "rs1M": 9.2,
+    "close": 120.22,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 120.22,
+    "initialTags": "強勢股"
+  },
+  "NYSE:WELL": {
+    "fullTicker": "NYSE:WELL",
+    "code": "WELL",
+    "name": "Welltower Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 10.93,
+    "rs1M": 5.66,
+    "close": 266.81,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 266.81,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NASDAQ:SHOP": {
+    "fullTicker": "NASDAQ:SHOP",
+    "code": "SHOP",
+    "name": "Shopify Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 36.01,
+    "rs1M": 30.74,
+    "close": 179.99,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 179.99,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:CHYM": {
+    "fullTicker": "NASDAQ:CHYM",
+    "code": "CHYM",
+    "name": "Chime Financial, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.51,
+    "rs1M": 2.24,
+    "close": 34.01,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 34.01,
+    "initialTags": "強勢股"
+  },
+  "NYSE:MCK": {
+    "fullTicker": "NYSE:MCK",
+    "code": "MCK",
+    "name": "McKesson Corporation",
+    "sector": "Distribution Services",
+    "industry": "Medical Distributors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.13,
+    "rs1M": -1.14,
+    "close": 1092.86,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 1092.86,
+    "initialTags": "強勢股"
+  },
+  "NYSE:CNK": {
+    "fullTicker": "NYSE:CNK",
+    "code": "CNK",
+    "name": "Cinemark Holdings, Inc.",
+    "sector": "Consumer Services",
+    "industry": "Movies/Entertainment",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 1.91,
+    "rs1M": -3.36,
+    "close": 39.92,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 39.92,
+    "initialTags": "強勢股"
+  },
+  "NYSE:OMC": {
+    "fullTicker": "NYSE:OMC",
+    "code": "OMC",
+    "name": "Omnicom Group Inc.",
+    "sector": "Commercial Services",
+    "industry": "Advertising/Marketing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.43,
+    "rs1M": -0.84,
+    "close": 91.25,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 91.25,
+    "initialTags": "強勢股"
+  },
+  "NYSE:THC": {
+    "fullTicker": "NYSE:THC",
+    "code": "THC",
+    "name": "Tenet Healthcare Corporation",
+    "sector": "Health Services",
+    "industry": "Hospital/Nursing Management",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 14.87,
+    "rs1M": 9.6,
+    "close": 310.7,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 310.7,
+    "initialTags": "強勢股"
+  },
+  "NYSE:UI": {
+    "fullTicker": "NYSE:UI",
+    "code": "UI",
+    "name": "Ubiquiti Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 34.74,
+    "rs1M": 29.47,
+    "close": 842.15,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 842.15,
+    "initialTags": "三線開花"
+  },
+  "NYSE:HWM": {
+    "fullTicker": "NYSE:HWM",
+    "code": "HWM",
+    "name": "Howmet Aerospace Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 15.71,
+    "rs1M": 10.44,
+    "close": 249.84,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 249.84,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:PYPL": {
+    "fullTicker": "NASDAQ:PYPL",
+    "code": "PYPL",
+    "name": "PayPal Holdings, Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 3.83,
+    "rs1M": -1.44,
+    "close": 57.17,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 57.17,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:SSNC": {
+    "fullTicker": "NASDAQ:SSNC",
+    "code": "SSNC",
+    "name": "SS&C Technologies Holdings, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.14,
+    "rs1M": 1.87,
+    "close": 82.2,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 82.2,
+    "initialTags": "強勢股"
+  },
+  "NYSE:TPC": {
+    "fullTicker": "NYSE:TPC",
+    "code": "TPC",
+    "name": "Tutor Perini Corporation",
+    "sector": "Industrial Services",
+    "industry": "Engineering & Construction",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 11.08,
+    "rs1M": 5.81,
+    "close": 102.36,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 102.36,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:FROG": {
+    "fullTicker": "NASDAQ:FROG",
+    "code": "FROG",
+    "name": "JFrog Ltd.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 12.2,
+    "rs1M": 6.93,
+    "close": 117.46,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 117.46,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:PI": {
+    "fullTicker": "NASDAQ:PI",
+    "code": "PI",
+    "name": "Impinj, Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 30.8,
+    "rs1M": 25.53,
+    "close": 202.38,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 202.38,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:AMZN": {
+    "fullTicker": "NASDAQ:AMZN",
+    "code": "AMZN",
+    "name": "Amazon.com, Inc.",
+    "sector": "Retail Trade",
+    "industry": "Internet Retail",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 8.69,
+    "rs1M": 3.42,
+    "close": 274.21,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 274.21,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NYSE:BSX": {
+    "fullTicker": "NYSE:BSX",
+    "code": "BSX",
+    "name": "Boston Scientific Corporation",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 12.24,
+    "rs1M": 6.97,
+    "close": 47.05,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 47.05,
+    "initialTags": "三線開花"
+  },
+  "NYSE:BR": {
+    "fullTicker": "NYSE:BR",
+    "code": "BR",
+    "name": "Broadridge Financial Solutions, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 8.63,
+    "rs1M": 3.36,
+    "close": 198.3,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 198.3,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:DUOL": {
+    "fullTicker": "NASDAQ:DUOL",
+    "code": "DUOL",
+    "name": "Duolingo, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 15.3,
+    "rs1M": 10.03,
+    "close": 169.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 169.0,
+    "initialTags": "強勢股"
+  },
+  "NYSE:INSW": {
+    "fullTicker": "NYSE:INSW",
+    "code": "INSW",
+    "name": "International Seaways, Inc.",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.03,
+    "rs1M": 3.76,
+    "close": 109.31,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 109.31,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:QLYS": {
+    "fullTicker": "NASDAQ:QLYS",
+    "code": "QLYS",
+    "name": "Qualys, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 19.92,
+    "rs1M": 14.65,
+    "close": 237.87,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 237.87,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:RGEN": {
+    "fullTicker": "NASDAQ:RGEN",
+    "code": "RGEN",
+    "name": "Repligen Corporation",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.38,
+    "rs1M": 2.11,
+    "close": 183.26,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 183.26,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:MMED": {
+    "fullTicker": "NASDAQ:MMED",
+    "code": "MMED",
+    "name": "MiniMed Group, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 23.91,
+    "rs1M": 18.64,
+    "close": 20.68,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 20.68,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:LLYVK": {
+    "fullTicker": "NASDAQ:LLYVK",
+    "code": "LLYVK",
+    "name": "Liberty Live Holdings, Inc. - Series C Liberty Live Group",
+    "sector": "Consumer Services",
+    "industry": "Movies/Entertainment",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 9.62,
+    "rs1M": 4.35,
+    "close": 116.64,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 116.64,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:RTX": {
+    "fullTicker": "NYSE:RTX",
+    "code": "RTX",
+    "name": "RTX Corporation",
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 8.23,
+    "rs1M": 2.96,
+    "close": 211.38,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 211.38,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:CVLT": {
+    "fullTicker": "NASDAQ:CVLT",
+    "code": "CVLT",
+    "name": "Commvault Systems, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 23.15,
+    "rs1M": 17.88,
+    "close": 184.79,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 184.79,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:COKE": {
+    "fullTicker": "NASDAQ:COKE",
+    "code": "COKE",
+    "name": "Coca-Cola Consolidated, Inc.",
+    "sector": "Consumer Non-Durables",
+    "industry": "Beverages: Non-Alcoholic",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 11.82,
+    "rs1M": 6.55,
+    "close": 226.66,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 226.66,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:VTRS": {
+    "fullTicker": "NASDAQ:VTRS",
+    "code": "VTRS",
+    "name": "Viatris Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -0.51,
+    "rs1M": -5.78,
+    "close": 19.58,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 19.58,
+    "initialTags": "強勢股"
+  },
+  "NYSE:HAE": {
+    "fullTicker": "NYSE:HAE",
+    "code": "HAE",
+    "name": "Haemonetics Corporation",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 11.65,
+    "rs1M": 6.38,
+    "close": 134.65,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 134.65,
+    "initialTags": "強勢股"
+  },
+  "NYSE:VNO": {
+    "fullTicker": "NYSE:VNO",
+    "code": "VNO",
+    "name": "Vornado Realty Trust",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 16.41,
+    "rs1M": 11.14,
+    "close": 38.09,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 38.09,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:TXG": {
+    "fullTicker": "NASDAQ:TXG",
+    "code": "TXG",
+    "name": "10x Genomics, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 26.92,
+    "rs1M": 21.65,
+    "close": 70.82,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 70.82,
+    "initialTags": "強勢股"
+  },
+  "NYSE:GIB": {
+    "fullTicker": "NYSE:GIB",
+    "code": "GIB",
+    "name": "CGI Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.32,
+    "rs1M": 0.05,
+    "close": 85.78,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 85.78,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:PTGX": {
+    "fullTicker": "NASDAQ:PTGX",
+    "code": "PTGX",
+    "name": "Protagonist Therapeutics, Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 21.38,
+    "rs1M": 16.11,
+    "close": 152.44,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 152.44,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NYSE:A": {
+    "fullTicker": "NYSE:A",
+    "code": "A",
+    "name": "Agilent Technologies, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -0.86,
+    "rs1M": -6.13,
+    "close": 185.35,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 185.35,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:DOCU": {
+    "fullTicker": "NASDAQ:DOCU",
+    "code": "DOCU",
+    "name": "DocuSign, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.44,
+    "rs1M": 0.17,
+    "close": 80.84,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 80.84,
+    "initialTags": "強勢股"
+  },
+  "NYSE:KNSL": {
+    "fullTicker": "NYSE:KNSL",
+    "code": "KNSL",
+    "name": "Kinsale Capital Group, Inc.",
+    "sector": "Finance",
+    "industry": "Multi-Line Insurance",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 1.93,
+    "rs1M": -3.34,
+    "close": 407.71,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 407.71,
+    "initialTags": "強勢股"
+  },
+  "NYSE:GE": {
+    "fullTicker": "NYSE:GE",
+    "code": "GE",
+    "name": "GE Aerospace",
+    "sector": "Electronic Technology",
+    "industry": "Aerospace & Defense",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 12.63,
+    "rs1M": 7.36,
+    "close": 360.12,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 360.12,
+    "initialTags": "三線開花"
+  },
+  "NYSE:ATI": {
+    "fullTicker": "NYSE:ATI",
+    "code": "ATI",
+    "name": "ATI Inc.",
+    "sector": "Non-Energy Minerals",
+    "industry": "Other Metals/Minerals",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 27.82,
+    "rs1M": 22.55,
+    "close": 224.32,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 224.32,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:FTNT": {
+    "fullTicker": "NASDAQ:FTNT",
+    "code": "FTNT",
+    "name": "Fortinet, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 55.74,
+    "rs1M": 50.47,
+    "close": 202.14,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 202.14,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:DHR": {
+    "fullTicker": "NYSE:DHR",
+    "code": "DHR",
+    "name": "Danaher Corporation",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.6,
+    "rs1M": 0.33,
+    "close": 239.49,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 239.49,
+    "initialTags": "強勢股"
+  },
+  "NYSE:HNGE": {
+    "fullTicker": "NYSE:HNGE",
+    "code": "HNGE",
+    "name": "Hinge Health, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 20.37,
+    "rs1M": 15.1,
+    "close": 131.26,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 131.26,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:SAIL": {
+    "fullTicker": "NASDAQ:SAIL",
+    "code": "SAIL",
+    "name": "SailPoint, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 28.98,
+    "rs1M": 23.71,
+    "close": 28.02,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 28.02,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:TGTX": {
+    "fullTicker": "NASDAQ:TGTX",
+    "code": "TGTX",
+    "name": "TG Therapeutics, Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.66,
+    "rs1M": -2.61,
+    "close": 65.91,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 65.91,
+    "initialTags": "強勢股"
+  },
+  "NYSE:VTR": {
+    "fullTicker": "NYSE:VTR",
+    "code": "VTR",
+    "name": "Ventas, Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 7.27,
+    "rs1M": 2.0,
+    "close": 93.13,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 93.13,
+    "initialTags": "三線開花"
+  },
+  "NYSE:GKOS": {
+    "fullTicker": "NYSE:GKOS",
+    "code": "GKOS",
+    "name": "Glaukos Corporation",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 11.69,
+    "rs1M": 6.42,
+    "close": 279.22,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 279.22,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:BBIO": {
+    "fullTicker": "NASDAQ:BBIO",
+    "code": "BBIO",
+    "name": "BridgeBio Pharma, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 10.61,
+    "rs1M": 5.34,
+    "close": 89.45,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 89.45,
+    "initialTags": "強勢股"
+  },
+  "NYSE:MSI": {
+    "fullTicker": "NYSE:MSI",
+    "code": "MSI",
+    "name": "Motorola Solutions, Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.51,
+    "rs1M": 2.24,
+    "close": 568.7,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 568.7,
+    "initialTags": "強勢股"
+  },
+  "NYSE:TEVA": {
+    "fullTicker": "NYSE:TEVA",
+    "code": "TEVA",
+    "name": "Teva Pharmaceutical Industries Limited",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Generic",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.74,
+    "rs1M": -2.53,
+    "close": 40.83,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 40.83,
+    "initialTags": "強勢股"
+  },
+  "NYSE:VMRK": {
+    "fullTicker": "NYSE:VMRK",
+    "code": "VMRK",
+    "name": "Vivmark Residential",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 7.73,
+    "rs1M": 2.46,
+    "close": 68.72,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 68.72,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:PLTR": {
+    "fullTicker": "NASDAQ:PLTR",
+    "code": "PLTR",
+    "name": "Palantir Technologies Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 32.06,
+    "rs1M": 26.79,
+    "close": 208.16,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 208.16,
+    "initialTags": "強勢股"
+  },
+  "NYSE:KNTK": {
+    "fullTicker": "NYSE:KNTK",
+    "code": "KNTK",
+    "name": "Kinetik Holdings Inc.",
+    "sector": "Industrial Services",
+    "industry": "Oil & Gas Pipelines",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 11.52,
+    "rs1M": 6.25,
+    "close": 59.14,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 59.14,
+    "initialTags": "強勢股"
+  },
+  "NYSE:VZ": {
+    "fullTicker": "NYSE:VZ",
+    "code": "VZ",
+    "name": "Verizon Communications Inc.",
+    "sector": "Communications",
+    "industry": "Wireless Telecommunications",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 9.59,
+    "rs1M": 4.32,
+    "close": 51.29,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 51.29,
+    "initialTags": "三線開花"
+  },
+  "NYSE:RBRK": {
+    "fullTicker": "NYSE:RBRK",
+    "code": "RBRK",
+    "name": "Rubrik, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 28.09,
+    "rs1M": 22.82,
+    "close": 142.82,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 142.82,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:FOXA": {
+    "fullTicker": "NASDAQ:FOXA",
+    "code": "FOXA",
+    "name": "Fox Corporation",
+    "sector": "Consumer Services",
+    "industry": "Broadcasting",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "perf1M": 16.15,
+    "rs1M": 10.88,
+    "close": 74.13,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 74.13,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "NYSE:RAL": {
+    "fullTicker": "NYSE:RAL",
+    "code": "RAL",
+    "name": "Ralliant Corporation",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Equipment/Instruments",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 22.53,
+    "rs1M": 17.26,
+    "close": 80.6,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 80.6,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NASDAQ:WTW": {
+    "fullTicker": "NASDAQ:WTW",
+    "code": "WTW",
+    "name": "Willis Towers Watson Public Limited Company",
+    "sector": "Finance",
+    "industry": "Insurance Brokers/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.98,
+    "rs1M": -0.29,
+    "close": 355.69,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 355.69,
+    "initialTags": "強勢股"
+  },
+  "NYSE:RVTY": {
+    "fullTicker": "NYSE:RVTY",
+    "code": "RVTY",
+    "name": "Revvity, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 4.97,
+    "rs1M": -0.3,
+    "close": 158.55,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 158.55,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:DLTR": {
+    "fullTicker": "NASDAQ:DLTR",
+    "code": "DLTR",
+    "name": "Dollar Tree, Inc.",
+    "sector": "Retail Trade",
+    "industry": "Discount Stores",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -1.76,
+    "rs1M": -7.03,
+    "close": 147.31,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 147.31,
+    "initialTags": "強勢股"
+  },
+  "NYSE:SPOT": {
+    "fullTicker": "NYSE:SPOT",
+    "code": "SPOT",
+    "name": "Spotify Technology S.A.",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 6.17,
+    "rs1M": 0.9,
+    "close": 621.6,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 621.6,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:BRZE": {
+    "fullTicker": "NASDAQ:BRZE",
+    "code": "BRZE",
+    "name": "Braze, Inc.",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.65,
+    "rs1M": -4.62,
+    "close": 46.69,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 46.69,
+    "initialTags": "強勢股"
+  },
+  "NYSE:NET": {
+    "fullTicker": "NYSE:NET",
+    "code": "NET",
+    "name": "Cloudflare, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 38.09,
+    "rs1M": 32.82,
+    "close": 396.92,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 396.92,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:AJG": {
+    "fullTicker": "NYSE:AJG",
+    "code": "AJG",
+    "name": "Arthur J. Gallagher & Co.",
+    "sector": "Finance",
+    "industry": "Insurance Brokers/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 3.44,
+    "rs1M": -1.83,
+    "close": 286.67,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 286.67,
+    "initialTags": "強勢股"
+  },
+  "NYSE:SN": {
+    "fullTicker": "NYSE:SN",
+    "code": "SN",
+    "name": "SharkNinja, Inc.",
+    "sector": "Consumer Durables",
+    "industry": "Electronics/Appliances",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.79,
+    "rs1M": 4.52,
+    "close": 245.93,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 245.93,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:NTSK": {
+    "fullTicker": "NASDAQ:NTSK",
+    "code": "NTSK",
+    "name": "Netskope, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 55.47,
+    "rs1M": 50.2,
+    "close": 40.01,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 40.01,
+    "initialTags": "強勢股"
+  },
+  "NYSE:MSGK": {
+    "fullTicker": "NYSE:MSGK",
+    "code": "MSGK",
+    "name": "MSG Knickerbockers Corp.",
+    "sector": "Consumer Services",
+    "industry": "Movies/Entertainment",
+    "tags": [
+      "創新高"
+    ],
+    "brandNewTags": [
+      "創新高"
+    ],
+    "perf1M": 8.76,
+    "rs1M": 3.49,
+    "close": 338.85,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 338.85,
+    "initialTags": "創新高"
+  },
+  "NASDAQ:PTC": {
+    "fullTicker": "NASDAQ:PTC",
+    "code": "PTC",
+    "name": "PTC Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.64,
+    "rs1M": -4.63,
+    "close": 196.94,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 196.94,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ORKA": {
+    "fullTicker": "NASDAQ:ORKA",
+    "code": "ORKA",
+    "name": "Oruka Therapeutics, Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 21.05,
+    "rs1M": 15.78,
+    "close": 120.19,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 120.19,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ZS": {
+    "fullTicker": "NASDAQ:ZS",
+    "code": "ZS",
+    "name": "Zscaler, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 24.84,
+    "rs1M": 19.57,
+    "close": 289.42,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 289.42,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:GTLB": {
+    "fullTicker": "NASDAQ:GTLB",
+    "code": "GTLB",
+    "name": "GitLab Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 21.61,
+    "rs1M": 16.34,
+    "close": 53.01,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 53.01,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:GEN": {
+    "fullTicker": "NASDAQ:GEN",
+    "code": "GEN",
+    "name": "Gen Digital Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.25,
+    "rs1M": 3.98,
+    "close": 32.82,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 32.82,
+    "initialTags": "強勢股"
+  },
+  "NYSE:LH": {
+    "fullTicker": "NYSE:LH",
+    "code": "LH",
+    "name": "Labcorp Holdings Inc.",
+    "sector": "Health Services",
+    "industry": "Medical/Nursing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.94,
+    "rs1M": -2.33,
+    "close": 381.27,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 381.27,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:BWIN": {
+    "fullTicker": "NASDAQ:BWIN",
+    "code": "BWIN",
+    "name": "The Baldwin Insurance Group, Inc.",
+    "sector": "Finance",
+    "industry": "Insurance Brokers/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.44,
+    "rs1M": -4.83,
+    "close": 32.29,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 32.29,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:SIRI": {
+    "fullTicker": "NASDAQ:SIRI",
+    "code": "SIRI",
+    "name": "SiriusXM Holdings Inc.",
+    "sector": "Consumer Services",
+    "industry": "Broadcasting",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.92,
+    "rs1M": 0.65,
+    "close": 33.66,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 33.66,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:HQY": {
+    "fullTicker": "NASDAQ:HQY",
+    "code": "HQY",
+    "name": "HealthEquity, Inc.",
+    "sector": "Finance",
+    "industry": "Investment Managers",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.94,
+    "rs1M": 4.67,
+    "close": 103.31,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 103.31,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:CTAS": {
+    "fullTicker": "NASDAQ:CTAS",
+    "code": "CTAS",
+    "name": "Cintas Corporation",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.24,
+    "rs1M": -3.03,
+    "close": 228.32,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 228.32,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:TEM": {
+    "fullTicker": "NASDAQ:TEM",
+    "code": "TEM",
+    "name": "Tempus AI, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 18.56,
+    "rs1M": 13.29,
+    "close": 66.57,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 66.57,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:PLMR": {
+    "fullTicker": "NASDAQ:PLMR",
+    "code": "PLMR",
+    "name": "Palomar Holdings, Inc.",
+    "sector": "Finance",
+    "industry": "Property/Casualty Insurance",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 5.63,
+    "rs1M": 0.36,
+    "close": 175.26,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 175.26,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:GNRC": {
+    "fullTicker": "NYSE:GNRC",
+    "code": "GNRC",
+    "name": "Generac Holdings Inc.",
+    "sector": "Producer Manufacturing",
+    "industry": "Electrical Products",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 19.7,
+    "rs1M": 14.43,
+    "close": 239.55,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 239.55,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:VRSN": {
+    "fullTicker": "NASDAQ:VRSN",
+    "code": "VRSN",
+    "name": "VeriSign, Inc.",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.05,
+    "rs1M": 3.78,
+    "close": 342.37,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 342.37,
+    "initialTags": "強勢股"
+  },
+  "NYSE:JAN": {
+    "fullTicker": "NYSE:JAN",
+    "code": "JAN",
+    "name": "Janus Living, Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 13.5,
+    "rs1M": 8.23,
+    "close": 36.66,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 36.66,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:EAT": {
+    "fullTicker": "NYSE:EAT",
+    "code": "EAT",
+    "name": "Brinker International, Inc.",
+    "sector": "Consumer Services",
+    "industry": "Restaurants",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 16.07,
+    "rs1M": 10.8,
+    "close": 219.72,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 219.72,
+    "initialTags": "強勢股"
+  },
+  "NYSE:RMD": {
+    "fullTicker": "NYSE:RMD",
+    "code": "RMD",
+    "name": "ResMed Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.49,
+    "rs1M": -2.78,
+    "close": 243.21,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 243.21,
+    "initialTags": "強勢股"
+  },
+  "NYSE:IQV": {
+    "fullTicker": "NYSE:IQV",
+    "code": "IQV",
+    "name": "IQVIA Holdings, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 9.48,
+    "rs1M": 4.21,
+    "close": 276.67,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 276.67,
+    "initialTags": "強勢股"
+  },
+  "NYSE:ALC": {
+    "fullTicker": "NYSE:ALC",
+    "code": "ALC",
+    "name": "Alcon Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 4.74,
+    "rs1M": -0.53,
+    "close": 78.83,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 78.83,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:SBRA": {
+    "fullTicker": "NASDAQ:SBRA",
+    "code": "SBRA",
+    "name": "Sabra Health Care REIT, Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 9.0,
+    "rs1M": 3.73,
+    "close": 22.65,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 22.65,
+    "initialTags": "三線開花"
+  },
+  "NYSE:MANE": {
+    "fullTicker": "NYSE:MANE",
+    "code": "MANE",
+    "name": "Veradermics, Incorporated",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 17.99,
+    "rs1M": 12.72,
+    "close": 151.33,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 151.33,
+    "initialTags": "強勢股"
+  },
+  "NYSE:ANET": {
+    "fullTicker": "NYSE:ANET",
+    "code": "ANET",
+    "name": "Arista Networks, Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 35.28,
+    "rs1M": 30.01,
+    "close": 234.54,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 234.54,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:WWD": {
+    "fullTicker": "NASDAQ:WWD",
+    "code": "WWD",
+    "name": "Woodward, Inc.",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 9.26,
+    "rs1M": 3.99,
+    "close": 377.28,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 377.28,
+    "initialTags": "三線開花"
+  },
+  "NYSE:RCI": {
+    "fullTicker": "NYSE:RCI",
+    "code": "RCI",
+    "name": "Rogers Communication, Inc.",
+    "sector": "Communications",
+    "industry": "Wireless Telecommunications",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 8.59,
+    "rs1M": 3.32,
+    "close": 38.67,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 38.67,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:TENB": {
+    "fullTicker": "NASDAQ:TENB",
+    "code": "TENB",
+    "name": "Tenable Holdings, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 24.25,
+    "rs1M": 18.98,
+    "close": 56.62,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 56.62,
+    "initialTags": "強勢股"
+  },
+  "NYSE:AHR": {
+    "fullTicker": "NYSE:AHR",
+    "code": "AHR",
+    "name": "American Healthcare REIT, Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 13.8,
+    "rs1M": 8.53,
+    "close": 66.31,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 66.31,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NASDAQ:VRNS": {
+    "fullTicker": "NASDAQ:VRNS",
+    "code": "VRNS",
+    "name": "Varonis Systems, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.95,
+    "rs1M": -4.32,
+    "close": 49.73,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 49.73,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:MGNI": {
+    "fullTicker": "NASDAQ:MGNI",
+    "code": "MGNI",
+    "name": "Magnite, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 27.03,
+    "rs1M": 21.76,
+    "close": 33.27,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 33.27,
+    "initialTags": "強勢股"
+  },
+  "NYSE:TYL": {
+    "fullTicker": "NYSE:TYL",
+    "code": "TYL",
+    "name": "Tyler Technologies, Inc.",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.48,
+    "rs1M": -4.79,
+    "close": 409.25,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 409.25,
+    "initialTags": "強勢股"
+  },
+  "NYSE:CACI": {
+    "fullTicker": "NYSE:CACI",
+    "code": "CACI",
+    "name": "CACI International, Inc.",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 19.21,
+    "rs1M": 13.94,
+    "close": 705.56,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 705.56,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:IDXX": {
+    "fullTicker": "NASDAQ:IDXX",
+    "code": "IDXX",
+    "name": "IDEXX Laboratories, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.17,
+    "rs1M": 1.9,
+    "close": 732.14,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 732.14,
+    "initialTags": "強勢股"
+  },
+  "NYSE:WAT": {
+    "fullTicker": "NYSE:WAT",
+    "code": "WAT",
+    "name": "Waters Corporation",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 6.55,
+    "rs1M": 1.28,
+    "close": 486.12,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 486.12,
+    "initialTags": "強勢股"
+  },
+  "NYSE:TOST": {
+    "fullTicker": "NYSE:TOST",
+    "code": "TOST",
+    "name": "Toast, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 5.88,
+    "rs1M": 0.61,
+    "close": 34.37,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 34.37,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:TLN": {
+    "fullTicker": "NASDAQ:TLN",
+    "code": "TLN",
+    "name": "Talen Energy Corporation",
+    "sector": "Utilities",
+    "industry": "Alternative Power Generation",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 22.38,
+    "rs1M": 17.11,
+    "close": 439.32,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 439.32,
+    "initialTags": "三線開花"
+  },
+  "NYSE:MRSH": {
+    "fullTicker": "NYSE:MRSH",
+    "code": "MRSH",
+    "name": "Marsh",
+    "sector": "Finance",
+    "industry": "Insurance Brokers/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 3.0,
+    "rs1M": -2.27,
+    "close": 214.29,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 214.29,
+    "initialTags": "強勢股"
+  },
+  "NYSE:MTD": {
+    "fullTicker": "NYSE:MTD",
+    "code": "MTD",
+    "name": "Mettler-Toledo International, Inc.",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": -2.2,
+    "rs1M": -7.47,
+    "close": 1692.52,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 1692.52,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:ALKS": {
+    "fullTicker": "NASDAQ:ALKS",
+    "code": "ALKS",
+    "name": "Alkermes plc",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 44.2,
+    "rs1M": 38.93,
+    "close": 66.95,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 66.95,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:BIIB": {
+    "fullTicker": "NASDAQ:BIIB",
+    "code": "BIIB",
+    "name": "Biogen Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 17.0,
+    "rs1M": 11.73,
+    "close": 304.43,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 304.43,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:MTCH": {
+    "fullTicker": "NASDAQ:MTCH",
+    "code": "MTCH",
+    "name": "Match Group, Inc.",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.8,
+    "rs1M": 2.53,
+    "close": 43.28,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 43.28,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BRK.A": {
+    "fullTicker": "NYSE:BRK.A",
+    "code": "BRK.A",
+    "name": "Berkshire Hathaway Inc.",
+    "sector": "Finance",
+    "industry": "Property/Casualty Insurance",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.42,
+    "rs1M": -2.85,
+    "close": 882000.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 882000.0,
+    "initialTags": "強勢股"
+  },
+  "NYSE:BILL": {
+    "fullTicker": "NYSE:BILL",
+    "code": "BILL",
+    "name": "BILL Holdings, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 0.08,
+    "rs1M": -5.19,
+    "close": 61.71,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 61.71,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:GSAT": {
+    "fullTicker": "NASDAQ:GSAT",
+    "code": "GSAT",
+    "name": "Globalstar, Inc.",
+    "sector": "Communications",
+    "industry": "Wireless Telecommunications",
+    "tags": [
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 2.5,
+    "rs1M": -2.77,
+    "close": 87.77,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 87.77,
+    "initialTags": "創新高, 三線開花"
+  },
+  "NYSE:TRP": {
+    "fullTicker": "NYSE:TRP",
+    "code": "TRP",
+    "name": "TC Energy Corporation",
+    "sector": "Industrial Services",
+    "industry": "Oil & Gas Pipelines",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 12.39,
+    "rs1M": 7.12,
+    "close": 68.9,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 68.9,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:DPZ": {
+    "fullTicker": "NASDAQ:DPZ",
+    "code": "DPZ",
+    "name": "Domino's Pizza Inc",
+    "sector": "Consumer Services",
+    "industry": "Restaurants",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 7.36,
+    "rs1M": 2.09,
+    "close": 378.61,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 378.61,
+    "initialTags": "三線開花"
+  },
+  "NYSE:PCG": {
+    "fullTicker": "NYSE:PCG",
+    "code": "PCG",
+    "name": "Pacific Gas & Electric Co.",
+    "sector": "Utilities",
+    "industry": "Electric Utilities",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 7.06,
+    "rs1M": 1.79,
+    "close": 15.01,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 15.01,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:ILMN": {
+    "fullTicker": "NASDAQ:ILMN",
+    "code": "ILMN",
+    "name": "Illumina, Inc.",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 14.27,
+    "rs1M": 9.0,
+    "close": 232.75,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 232.75,
+    "initialTags": "強勢股"
+  },
+  "NYSE:RBC": {
+    "fullTicker": "NYSE:RBC",
+    "code": "RBC",
+    "name": "RBC Bearings Incorporated",
+    "sector": "Producer Manufacturing",
+    "industry": "Metal Fabrication",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 12.75,
+    "rs1M": 7.48,
+    "close": 541.86,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 541.86,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:FWONK": {
+    "fullTicker": "NASDAQ:FWONK",
+    "code": "FWONK",
+    "name": "Liberty Media Corporation - Series C",
+    "sector": "Consumer Services",
+    "industry": "Casinos/Gaming",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 7.54,
+    "rs1M": 2.27,
+    "close": 112.65,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 112.65,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:VRSK": {
+    "fullTicker": "NASDAQ:VRSK",
+    "code": "VRSK",
+    "name": "Verisk Analytics, Inc.",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 6.15,
+    "rs1M": 0.88,
+    "close": 215.45,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 215.45,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:AMRX": {
+    "fullTicker": "NASDAQ:AMRX",
+    "code": "AMRX",
+    "name": "Amneal Pharmaceuticals, Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 1.37,
+    "rs1M": -3.9,
+    "close": 22.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 22.5,
+    "initialTags": "強勢股"
+  },
+  "NYSE:S": {
+    "fullTicker": "NYSE:S",
+    "code": "S",
+    "name": "SentinelOne, Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 41.74,
+    "rs1M": 36.47,
+    "close": 34.57,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 34.57,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "NYSE:HPQ": {
+    "fullTicker": "NYSE:HPQ",
+    "code": "HPQ",
+    "name": "HP Inc.",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 15.58,
+    "rs1M": 10.31,
+    "close": 32.94,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 32.94,
+    "initialTags": "強勢股"
+  },
+  "NYSE:U": {
+    "fullTicker": "NYSE:U",
+    "code": "U",
+    "name": "Unity Software Inc.",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 13.62,
+    "rs1M": 8.35,
+    "close": 53.49,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 53.49,
+    "initialTags": "強勢股"
+  },
+  "NASDAQ:MEDP": {
+    "fullTicker": "NASDAQ:MEDP",
+    "code": "MEDP",
+    "name": "Medpace Holdings, Inc.",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.43,
+    "rs1M": -2.84,
+    "close": 650.9,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 650.9,
+    "initialTags": "強勢股"
+  },
+  "NYSE:G": {
+    "fullTicker": "NYSE:G",
+    "code": "G",
+    "name": "Genpact Limited",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 2.73,
+    "rs1M": -2.54,
+    "close": 43.35,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 43.35,
+    "initialTags": "強勢股"
+  },
+  "NYSE:SUI": {
+    "fullTicker": "NYSE:SUI",
+    "code": "SUI",
+    "name": "Sun Communities, Inc.",
+    "sector": "Finance",
+    "industry": "Real Estate Investment Trusts",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 9.63,
+    "rs1M": 4.36,
+    "close": 124.97,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 124.97,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:APP": {
+    "fullTicker": "NASDAQ:APP",
+    "code": "APP",
+    "name": "Applovin Corporation",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 35.44,
+    "rs1M": 30.17,
+    "close": 505.65,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 505.65,
+    "initialTags": "三線開花"
+  },
+  "NASDAQ:ERAS": {
+    "fullTicker": "NASDAQ:ERAS",
+    "code": "ERAS",
+    "name": "Erasca, Inc.",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 40.42,
+    "rs1M": 35.15,
+    "close": 19.61,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261224",
+    "entryPrice": 19.61,
+    "initialTags": "三線開花"
+  }
+}

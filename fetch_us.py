@@ -546,7 +546,7 @@ def generate_html(trade_date, bench_perfs, rows, dates, updated_at):
   <table>
     <thead>
       <tr>
-        <th>狀態</th><th>規模</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th><th>部門</th><th>產業</th><th>進榜日</th><th>進榜價</th><th>市值(億USD)</th><th>近1月漲跌%</th><th>近1月 RS</th>
+        <th>狀態</th><th>規模</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th><th>部門</th><th>進榜日</th><th>進榜價</th><th>市值(億USD)</th><th>近1月漲跌%</th><th>近1月 RS</th>
       </tr>
     </thead>
     <tbody id="tbody"></tbody>
@@ -636,7 +636,7 @@ function getFilteredRows() {{
       const hit = (r.code || '').toUpperCase().includes(q)
         || (r.fullTicker || '').toUpperCase().includes(q)
         || (r.name || '').toUpperCase().includes(q)
-        || (r.industry || '').toUpperCase().includes(q)
+        || (r.sector || '').toUpperCase().includes(q)
         || (r.tags || []).join(' ').toUpperCase().includes(q);
       if (!hit) return false;
     }}
@@ -663,7 +663,6 @@ function renderTable() {{
       <td style="text-align:left">${{r.name}}</td>
       <td>${{tagsHtml}}</td>
       <td>${{r.sector}}</td>
-      <td>${{r.industry}}</td>
       <td>${{r.startDate || '-'}}</td>
       <td>${{r.entryPrice ? Number(r.entryPrice).toFixed(2) : '-'}}</td>
       <td>${{r.marketCapB ? Number(r.marketCapB).toFixed(1) : '-'}}</td>

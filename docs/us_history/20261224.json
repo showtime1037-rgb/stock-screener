@@ -1,43 +1,12 @@
 {
   "date": "20261224",
+  "updatedAt": "2026-12-27 19:07",
   "benchmarks": {
     "LARGE": 5.27,
     "SMALL": 1.53
   },
   "count": 235,
   "rows": [
-    {
-      "fullTicker": "NYSE:XIFR",
-      "code": "XIFR",
-      "name": "XPLR Infrastructure, LP",
-      "sector": "Utilities",
-      "industry": "Alternative Power Generation",
-      "marketCapB": 2.08,
-      "capTier": "SMALL",
-      "capLabel": "小型",
-      "capMoved": "",
-      "tags": [
-        "量大強漲"
-      ],
-      "brandNewTags": [
-        "量大強漲"
-      ],
-      "perf1M": 69.5,
-      "rs1M": 67.97,
-      "close": 10.78,
-      "statusText": "新增",
-      "rawStatus": "NEW_TAG",
-      "maintainDays": 3,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "量大強漲"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 10.78,
-      "initialTags": "量大強漲"
-    },
     {
       "fullTicker": "NASDAQ:AGLT",
       "code": "AGLT",
@@ -51,13 +20,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 206.35,
       "rs1M": 204.82,
       "close": 17.86,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -81,13 +52,15 @@
       "tags": [
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高"
+      ],
       "perf1M": 88.31,
       "rs1M": 83.04,
       "close": 157.05,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -97,6 +70,38 @@
       "lastActiveDate": "20261224",
       "entryPrice": 157.05,
       "initialTags": "創新高"
+    },
+    {
+      "fullTicker": "NYSE:XIFR",
+      "code": "XIFR",
+      "name": "XPLR Infrastructure, LP",
+      "sector": "Utilities",
+      "industry": "Alternative Power Generation",
+      "marketCapB": 2.08,
+      "capTier": "SMALL",
+      "capLabel": "小型",
+      "capMoved": "",
+      "tags": [
+        "量大強漲"
+      ],
+      "brandNewTags": [
+        "量大強漲"
+      ],
+      "perf1M": 69.5,
+      "rs1M": 67.97,
+      "close": 10.78,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "量大強漲"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 10.78,
+      "initialTags": "量大強漲"
     },
     {
       "fullTicker": "NYSE:BB",
@@ -111,13 +116,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 58.88,
       "rs1M": 53.61,
       "close": 13.06,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -142,18 +149,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 55.74,
       "rs1M": 50.47,
       "close": 202.14,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -173,13 +183,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 55.47,
       "rs1M": 50.2,
       "close": 40.01,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -205,19 +217,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 49.39,
       "rs1M": 44.12,
       "close": 25.74,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -239,19 +255,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 43.68,
       "rs1M": 42.15,
       "close": 46.05,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -273,19 +293,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 43.43,
       "rs1M": 41.9,
       "close": 21.83,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -305,13 +329,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 44.69,
       "rs1M": 39.42,
       "close": 140.69,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -335,13 +361,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 44.2,
       "rs1M": 38.93,
       "close": 66.95,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -367,19 +395,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 43.54,
       "rs1M": 38.27,
       "close": 500.95,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -401,19 +433,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 41.74,
       "rs1M": 36.47,
       "close": 34.57,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -433,13 +469,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 36.96,
       "rs1M": 35.43,
       "close": 17.01,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -463,13 +501,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 40.42,
       "rs1M": 35.15,
       "close": 19.61,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -493,13 +533,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 36.43,
       "rs1M": 34.9,
       "close": 11.16,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -524,18 +566,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 39.22,
       "rs1M": 33.95,
       "close": 133.23,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -557,19 +602,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 38.09,
       "rs1M": 32.82,
       "close": 396.92,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -591,19 +640,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 36.01,
       "rs1M": 30.74,
       "close": 179.99,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -623,13 +676,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 35.44,
       "rs1M": 30.17,
       "close": 505.65,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -655,19 +710,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 35.28,
       "rs1M": 30.01,
       "close": 234.54,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -687,13 +746,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 34.74,
       "rs1M": 29.47,
       "close": 842.15,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -717,13 +778,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 32.06,
       "rs1M": 26.79,
       "close": 208.16,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -747,13 +810,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 30.8,
       "rs1M": 25.53,
       "close": 202.38,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -777,13 +842,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 25.8,
       "rs1M": 24.27,
       "close": 40.37,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -807,13 +874,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 28.98,
       "rs1M": 23.71,
       "close": 28.02,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -839,19 +908,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 28.09,
       "rs1M": 22.82,
       "close": 142.82,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -871,13 +944,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 27.82,
       "rs1M": 22.55,
       "close": 224.32,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -903,19 +978,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 27.51,
       "rs1M": 22.24,
       "close": 27.39,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -935,13 +1014,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 27.03,
       "rs1M": 21.76,
       "close": 33.27,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -965,13 +1046,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 26.98,
       "rs1M": 21.71,
       "close": 80.1,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -995,13 +1078,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 26.92,
       "rs1M": 21.65,
       "close": 70.82,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1025,13 +1110,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 25.92,
       "rs1M": 20.65,
       "close": 13.65,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1055,13 +1142,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 25.19,
       "rs1M": 19.92,
       "close": 32.7,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1085,13 +1174,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 25.0,
       "rs1M": 19.73,
       "close": 736.89,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1115,13 +1206,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 24.84,
       "rs1M": 19.57,
       "close": 289.42,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1145,13 +1238,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 20.9,
       "rs1M": 19.37,
       "close": 12.84,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1175,13 +1270,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 24.25,
       "rs1M": 18.98,
       "close": 56.62,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1205,13 +1302,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 23.91,
       "rs1M": 18.64,
       "close": 20.68,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1236,18 +1335,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 23.34,
       "rs1M": 18.07,
       "close": 227.05,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -1267,13 +1369,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 23.33,
       "rs1M": 18.06,
       "close": 259.64,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1297,13 +1401,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 23.23,
       "rs1M": 17.96,
       "close": 206.18,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1329,19 +1435,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 23.15,
       "rs1M": 17.88,
       "close": 184.79,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -1362,18 +1472,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 22.53,
       "rs1M": 17.26,
       "close": 80.6,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -1393,13 +1506,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 22.38,
       "rs1M": 17.11,
       "close": 439.32,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1423,13 +1538,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 17.99,
       "rs1M": 16.46,
       "close": 20.79,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1453,13 +1570,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 21.61,
       "rs1M": 16.34,
       "close": 53.01,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1484,13 +1603,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 21.38,
       "rs1M": 16.11,
       "close": 152.44,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1515,13 +1637,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 21.05,
       "rs1M": 15.78,
       "close": 120.19,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1547,19 +1671,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 20.37,
       "rs1M": 15.1,
       "close": 131.26,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -1579,13 +1707,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 19.92,
       "rs1M": 14.65,
       "close": 237.87,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1609,13 +1739,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 19.7,
       "rs1M": 14.43,
       "close": 239.55,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1640,18 +1772,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 15.52,
       "rs1M": 13.99,
       "close": 17.6,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -1671,13 +1806,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 19.21,
       "rs1M": 13.94,
       "close": 705.56,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1703,19 +1840,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 15.29,
       "rs1M": 13.76,
       "close": 67.41,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -1735,13 +1876,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 18.56,
       "rs1M": 13.29,
       "close": 66.57,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1765,13 +1908,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 17.99,
       "rs1M": 12.72,
       "close": 151.33,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1795,13 +1940,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 17.66,
       "rs1M": 12.39,
       "close": 250.86,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1826,13 +1973,16 @@
         "強勢股",
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高"
+      ],
       "perf1M": 17.31,
       "rs1M": 12.04,
       "close": 186.39,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1857,13 +2007,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 17.03,
       "rs1M": 11.76,
       "close": 37.25,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1887,13 +2039,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 17.0,
       "rs1M": 11.73,
       "close": 304.43,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1917,13 +2071,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 16.79,
       "rs1M": 11.52,
       "close": 13.84,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1947,13 +2103,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 16.41,
       "rs1M": 11.14,
       "close": 38.09,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -1977,13 +2135,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 12.65,
       "rs1M": 11.12,
       "close": 23.87,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2008,18 +2168,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 12.62,
       "rs1M": 11.09,
       "close": 52.46,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2039,13 +2202,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 12.54,
       "rs1M": 11.01,
       "close": 124.74,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2070,13 +2235,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 16.15,
       "rs1M": 10.88,
       "close": 74.13,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2101,13 +2269,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 16.11,
       "rs1M": 10.84,
       "close": 79.12,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2131,13 +2301,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 16.07,
       "rs1M": 10.8,
       "close": 219.72,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2161,13 +2333,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 16.04,
       "rs1M": 10.77,
       "close": 52.82,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2192,13 +2366,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 16.03,
       "rs1M": 10.76,
       "close": 185.56,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2223,13 +2400,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 12.23,
       "rs1M": 10.7,
       "close": 89.93,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2253,13 +2432,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 12.22,
       "rs1M": 10.69,
       "close": 23.05,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2283,13 +2464,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 15.71,
       "rs1M": 10.44,
       "close": 249.84,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2313,13 +2496,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 15.68,
       "rs1M": 10.41,
       "close": 176.5,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2343,13 +2528,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 15.58,
       "rs1M": 10.31,
       "close": 32.94,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2374,13 +2561,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 15.36,
       "rs1M": 10.09,
       "close": 66.17,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2405,13 +2595,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 15.3,
       "rs1M": 10.03,
       "close": 169.0,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2437,19 +2629,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 11.29,
       "rs1M": 9.76,
       "close": 33.33,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2469,13 +2665,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 11.16,
       "rs1M": 9.63,
       "close": 16.04,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2499,13 +2697,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 14.87,
       "rs1M": 9.6,
       "close": 310.7,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2529,13 +2729,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 11.05,
       "rs1M": 9.52,
       "close": 23.52,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2559,13 +2761,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 14.47,
       "rs1M": 9.2,
       "close": 120.22,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2589,13 +2793,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 14.28,
       "rs1M": 9.01,
       "close": 109.45,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2619,13 +2825,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 14.27,
       "rs1M": 9.0,
       "close": 232.75,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2650,18 +2858,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 14.19,
       "rs1M": 8.92,
       "close": 316.52,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2682,18 +2893,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 14.17,
       "rs1M": 8.9,
       "close": 204.29,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2713,13 +2927,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 14.07,
       "rs1M": 8.8,
       "close": 43.14,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2745,19 +2961,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 13.8,
       "rs1M": 8.53,
       "close": 66.31,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2778,13 +2998,16 @@
         "強勢股",
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高"
+      ],
       "perf1M": 13.79,
       "rs1M": 8.52,
       "close": 136.27,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2809,13 +3032,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 13.62,
       "rs1M": 8.35,
       "close": 53.49,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2840,18 +3065,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 13.5,
       "rs1M": 8.23,
       "close": 36.66,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2873,19 +3101,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 13.33,
       "rs1M": 8.06,
       "close": 50.94,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -2905,13 +3137,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 12.98,
       "rs1M": 7.71,
       "close": 230.47,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2935,13 +3169,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.08,
       "rs1M": 7.55,
       "close": 82.63,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2965,13 +3201,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 12.75,
       "rs1M": 7.48,
       "close": 541.86,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -2995,13 +3233,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 12.63,
       "rs1M": 7.36,
       "close": 360.12,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3025,13 +3265,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 8.84,
       "rs1M": 7.31,
       "close": 17.11,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3055,13 +3297,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 12.39,
       "rs1M": 7.12,
       "close": 68.9,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3085,13 +3329,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 12.37,
       "rs1M": 7.1,
       "close": 45.77,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3115,13 +3361,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 12.24,
       "rs1M": 6.97,
       "close": 47.05,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3145,13 +3393,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 12.2,
       "rs1M": 6.93,
       "close": 117.46,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3175,13 +3425,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 8.29,
       "rs1M": 6.76,
       "close": 69.28,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3205,13 +3457,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 11.82,
       "rs1M": 6.55,
       "close": 226.66,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3237,19 +3491,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 11.69,
       "rs1M": 6.42,
       "close": 279.22,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -3269,13 +3527,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 11.65,
       "rs1M": 6.38,
       "close": 134.65,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3299,13 +3559,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 11.52,
       "rs1M": 6.25,
       "close": 59.14,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3329,13 +3591,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.73,
       "rs1M": 6.2,
       "close": 38.34,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3360,13 +3624,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 11.24,
       "rs1M": 5.97,
       "close": 130.87,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3391,13 +3658,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 11.08,
       "rs1M": 5.81,
       "close": 102.36,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3422,18 +3691,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 10.93,
       "rs1M": 5.66,
       "close": 266.81,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -3453,13 +3725,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 10.66,
       "rs1M": 5.39,
       "close": 188.06,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3483,13 +3757,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 10.61,
       "rs1M": 5.34,
       "close": 89.45,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3513,13 +3789,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 10.47,
       "rs1M": 5.2,
       "close": 1049.51,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3543,13 +3821,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 6.68,
       "rs1M": 5.15,
       "close": 98.8,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3573,13 +3853,15 @@
       "tags": [
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高"
+      ],
       "perf1M": 10.22,
       "rs1M": 4.95,
       "close": 52.54,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3603,13 +3885,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 6.44,
       "rs1M": 4.91,
       "close": 60.19,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3633,13 +3917,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.95,
       "rs1M": 4.68,
       "close": 298.45,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3663,13 +3949,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.94,
       "rs1M": 4.67,
       "close": 103.31,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3693,13 +3981,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.79,
       "rs1M": 4.52,
       "close": 245.93,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3723,13 +4013,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.73,
       "rs1M": 4.46,
       "close": 215.32,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3753,13 +4045,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 9.63,
       "rs1M": 4.36,
       "close": 124.97,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3784,18 +4078,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 9.62,
       "rs1M": 4.35,
       "close": 116.64,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -3815,13 +4112,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 9.59,
       "rs1M": 4.32,
       "close": 51.29,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3845,13 +4144,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.48,
       "rs1M": 4.21,
       "close": 276.67,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3876,13 +4177,16 @@
         "強勢股",
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高"
+      ],
       "perf1M": 9.39,
       "rs1M": 4.12,
       "close": 447.41,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3908,18 +4212,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 9.36,
       "rs1M": 4.09,
       "close": 197.5,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -3939,13 +4246,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 9.26,
       "rs1M": 3.99,
       "close": 377.28,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3969,13 +4278,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.25,
       "rs1M": 3.98,
       "close": 32.82,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -3999,13 +4310,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.1,
       "rs1M": 3.83,
       "close": 115.11,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4029,13 +4342,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.05,
       "rs1M": 3.78,
       "close": 342.37,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4059,13 +4374,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 9.03,
       "rs1M": 3.76,
       "close": 109.31,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4089,13 +4406,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 9.0,
       "rs1M": 3.73,
       "close": 22.65,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4120,18 +4439,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 8.92,
       "rs1M": 3.65,
       "close": 232.79,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -4151,13 +4473,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.16,
       "rs1M": 3.63,
       "close": 63.19,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4181,13 +4505,15 @@
       "tags": [
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高"
+      ],
       "perf1M": 8.76,
       "rs1M": 3.49,
       "close": 338.85,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4211,13 +4537,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 8.74,
       "rs1M": 3.47,
       "close": 38.71,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4242,13 +4570,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 8.69,
       "rs1M": 3.42,
       "close": 274.21,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4273,13 +4604,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 8.63,
       "rs1M": 3.36,
       "close": 198.3,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4305,19 +4638,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 4.87,
       "rs1M": 3.34,
       "close": 94.36,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -4337,13 +4674,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 8.59,
       "rs1M": 3.32,
       "close": 38.67,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4368,18 +4707,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 4.81,
       "rs1M": 3.28,
       "close": 50.56,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -4399,13 +4741,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 8.48,
       "rs1M": 3.21,
       "close": 51.32,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4429,13 +4773,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 8.4,
       "rs1M": 3.13,
       "close": 43.62,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4459,13 +4805,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 8.37,
       "rs1M": 3.1,
       "close": 360.28,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4489,13 +4837,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.53,
       "rs1M": 3.0,
       "close": 56.74,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4519,13 +4869,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 8.23,
       "rs1M": 2.96,
       "close": 211.38,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4549,13 +4901,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.41,
       "rs1M": 2.88,
       "close": 78.31,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4581,19 +4935,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 4.36,
       "rs1M": 2.83,
       "close": 27.75,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -4614,13 +4972,16 @@
         "強勢股",
         "創新高"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高"
+      ],
       "perf1M": 7.94,
       "rs1M": 2.67,
       "close": 685.49,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4645,13 +5006,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.8,
       "rs1M": 2.53,
       "close": 43.28,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4675,13 +5038,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 7.73,
       "rs1M": 2.46,
       "close": 68.72,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4705,13 +5070,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.66,
       "rs1M": 2.39,
       "close": 470.85,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4735,13 +5102,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.59,
       "rs1M": 2.32,
       "close": 363.28,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4750,36 +5119,6 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 363.28,
-      "initialTags": "強勢股"
-    },
-    {
-      "fullTicker": "NASDAQ:FWONK",
-      "code": "FWONK",
-      "name": "Liberty Media Corporation - Series C",
-      "sector": "Consumer Services",
-      "industry": "Casinos/Gaming",
-      "marketCapB": 28.15,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [],
-      "perf1M": 7.54,
-      "rs1M": 2.27,
-      "close": 112.65,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 112.65,
       "initialTags": "強勢股"
     },
     {
@@ -4795,13 +5134,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.54,
       "rs1M": 2.27,
       "close": 114.09,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4810,6 +5151,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 114.09,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NASDAQ:FWONK",
+      "code": "FWONK",
+      "name": "Liberty Media Corporation - Series C",
+      "sector": "Consumer Services",
+      "industry": "Casinos/Gaming",
+      "marketCapB": 28.15,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": 7.54,
+      "rs1M": 2.27,
+      "close": 112.65,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 112.65,
       "initialTags": "強勢股"
     },
     {
@@ -4825,13 +5198,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.51,
       "rs1M": 2.24,
       "close": 34.01,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4855,13 +5230,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.51,
       "rs1M": 2.24,
       "close": 568.7,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4885,13 +5262,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.38,
       "rs1M": 2.11,
       "close": 183.26,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4915,13 +5294,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 7.36,
       "rs1M": 2.09,
       "close": 378.61,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4945,13 +5326,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 7.27,
       "rs1M": 2.0,
       "close": 93.13,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -4975,13 +5358,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.17,
       "rs1M": 1.9,
       "close": 732.14,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5005,13 +5390,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 7.14,
       "rs1M": 1.87,
       "close": 82.2,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5035,13 +5422,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 7.06,
       "rs1M": 1.79,
       "close": 15.01,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5065,13 +5454,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 7.03,
       "rs1M": 1.76,
       "close": 34.26,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5095,13 +5486,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 6.55,
       "rs1M": 1.28,
       "close": 486.12,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5125,13 +5518,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 6.5,
       "rs1M": 1.23,
       "close": 184.62,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5155,13 +5550,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 6.3,
       "rs1M": 1.03,
       "close": 59.56,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5185,13 +5582,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 6.17,
       "rs1M": 0.9,
       "close": 621.6,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5215,13 +5614,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 6.15,
       "rs1M": 0.88,
       "close": 215.45,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5245,13 +5646,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 6.1,
       "rs1M": 0.83,
       "close": 314.6,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5275,13 +5678,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.92,
       "rs1M": 0.65,
       "close": 33.66,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5305,13 +5710,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.88,
       "rs1M": 0.61,
       "close": 34.37,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5337,19 +5744,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 5.81,
       "rs1M": 0.54,
       "close": 728.27,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -5370,13 +5781,16 @@
         "強勢股",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "三線開花"
+      ],
       "perf1M": 5.71,
       "rs1M": 0.44,
       "close": 34.46,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5403,19 +5817,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 5.63,
       "rs1M": 0.36,
       "close": 175.26,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -5435,13 +5853,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.6,
       "rs1M": 0.33,
       "close": 239.49,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5465,13 +5885,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 1.76,
       "rs1M": 0.23,
       "close": 100.24,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5495,13 +5917,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.44,
       "rs1M": 0.17,
       "close": 80.84,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5525,13 +5949,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.35,
       "rs1M": 0.08,
       "close": 476.44,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5555,13 +5981,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.32,
       "rs1M": 0.05,
       "close": 85.78,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5585,13 +6013,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 1.49,
       "rs1M": -0.04,
       "close": 12.28,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5615,13 +6045,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 5.06,
       "rs1M": -0.21,
       "close": 46.74,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5645,13 +6077,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.98,
       "rs1M": -0.29,
       "close": 355.69,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5675,13 +6109,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.97,
       "rs1M": -0.3,
       "close": 158.55,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5705,13 +6141,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.89,
       "rs1M": -0.38,
       "close": 317.59,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5735,13 +6173,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.8,
       "rs1M": -0.47,
       "close": 45.45,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5765,13 +6205,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 4.74,
       "rs1M": -0.53,
       "close": 78.83,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5795,13 +6237,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.43,
       "rs1M": -0.84,
       "close": 91.25,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5825,13 +6269,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.25,
       "rs1M": -1.02,
       "close": 470.15,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5855,13 +6301,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 4.24,
       "rs1M": -1.03,
       "close": 74.06,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5885,13 +6333,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.15,
       "rs1M": -1.12,
       "close": 202.91,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5915,13 +6365,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 4.13,
       "rs1M": -1.14,
       "close": 1092.86,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5945,13 +6397,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 3.83,
       "rs1M": -1.44,
       "close": 57.17,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -5975,13 +6429,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 3.56,
       "rs1M": -1.71,
       "close": 285.71,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6005,13 +6461,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 3.44,
       "rs1M": -1.83,
       "close": 286.67,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6035,13 +6493,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 3.26,
       "rs1M": -2.01,
       "close": 271.21,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6065,13 +6525,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 3.0,
       "rs1M": -2.27,
       "close": 214.29,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6095,13 +6557,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.94,
       "rs1M": -2.33,
       "close": 381.27,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6125,13 +6589,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.84,
       "rs1M": -2.43,
       "close": 14.85,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6155,13 +6621,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.74,
       "rs1M": -2.53,
       "close": 40.83,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6185,13 +6653,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.73,
       "rs1M": -2.54,
       "close": 43.35,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6215,13 +6685,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.67,
       "rs1M": -2.6,
       "close": 179.19,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6245,13 +6717,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.66,
       "rs1M": -2.61,
       "close": 65.91,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6276,18 +6750,21 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 2.5,
       "rs1M": -2.77,
       "close": 87.77,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
-        "創新高"
+        "創新高",
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -6307,13 +6784,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.49,
       "rs1M": -2.78,
       "close": 243.21,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6337,13 +6816,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.43,
       "rs1M": -2.84,
       "close": 650.9,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6367,13 +6848,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.42,
       "rs1M": -2.85,
       "close": 882000.0,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6397,13 +6880,15 @@
       "tags": [
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "三線開花"
+      ],
       "perf1M": 2.32,
       "rs1M": -2.95,
       "close": 327.23,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6427,13 +6912,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.24,
       "rs1M": -3.03,
       "close": 228.32,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6457,13 +6944,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 2.13,
       "rs1M": -3.14,
       "close": 74.92,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6487,13 +6976,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 1.93,
       "rs1M": -3.34,
       "close": 407.71,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6517,13 +7008,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 1.91,
       "rs1M": -3.36,
       "close": 39.92,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6547,13 +7040,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 1.37,
       "rs1M": -3.9,
       "close": 22.5,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6577,13 +7072,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 1.16,
       "rs1M": -4.11,
       "close": 164.58,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6609,19 +7106,23 @@
         "創新高",
         "三線開花"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股",
+        "創新高",
+        "三線開花"
+      ],
       "perf1M": 1.01,
       "rs1M": -4.26,
       "close": 10.0,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
-        "三線開花",
+        "強勢股",
         "創新高",
-        "強勢股"
+        "三線開花"
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
@@ -6641,13 +7142,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.95,
       "rs1M": -4.32,
       "close": 49.73,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6671,13 +7174,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.94,
       "rs1M": -4.33,
       "close": 46.01,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6701,13 +7206,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.65,
       "rs1M": -4.62,
       "close": 46.69,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6731,13 +7238,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.64,
       "rs1M": -4.63,
       "close": 196.94,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6761,13 +7270,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.48,
       "rs1M": -4.79,
       "close": 409.25,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6791,13 +7302,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.46,
       "rs1M": -4.81,
       "close": 26.43,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6821,13 +7334,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.44,
       "rs1M": -4.83,
       "close": 32.29,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6851,13 +7366,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.26,
       "rs1M": -5.01,
       "close": 117.65,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6881,13 +7398,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": 0.08,
       "rs1M": -5.19,
       "close": 61.71,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6911,13 +7430,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -0.22,
       "rs1M": -5.49,
       "close": 31.53,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6941,13 +7462,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -0.51,
       "rs1M": -5.78,
       "close": 19.58,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -6956,36 +7479,6 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 19.58,
-      "initialTags": "強勢股"
-    },
-    {
-      "fullTicker": "NYSE:BDX",
-      "code": "BDX",
-      "name": "Becton, Dickinson and Company",
-      "sector": "Health Technology",
-      "industry": "Medical Specialties",
-      "marketCapB": 57.69,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [],
-      "perf1M": -0.86,
-      "rs1M": -6.13,
-      "close": 212.41,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 212.41,
       "initialTags": "強勢股"
     },
     {
@@ -7001,13 +7494,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -0.86,
       "rs1M": -6.13,
       "close": 185.35,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -7016,6 +7511,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 185.35,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NYSE:BDX",
+      "code": "BDX",
+      "name": "Becton, Dickinson and Company",
+      "sector": "Health Technology",
+      "industry": "Medical Specialties",
+      "marketCapB": 57.69,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": -0.86,
+      "rs1M": -6.13,
+      "close": 212.41,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 212.41,
       "initialTags": "強勢股"
     },
     {
@@ -7031,13 +7558,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -0.95,
       "rs1M": -6.22,
       "close": 46.91,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -7061,13 +7590,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -1.32,
       "rs1M": -6.59,
       "close": 90.33,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -7091,13 +7622,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -1.35,
       "rs1M": -6.62,
       "close": 79.63,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -7121,13 +7654,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -1.76,
       "rs1M": -7.03,
       "close": 147.31,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -7151,13 +7686,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -2.2,
       "rs1M": -7.47,
       "close": 1692.52,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [
@@ -7181,13 +7718,15 @@
       "tags": [
         "強勢股"
       ],
-      "brandNewTags": [],
+      "brandNewTags": [
+        "強勢股"
+      ],
       "perf1M": -4.52,
       "rs1M": -9.79,
       "close": 153.23,
-      "statusText": "維持 3 天",
-      "rawStatus": "MAINTAIN",
-      "maintainDays": 3,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
       "breakDays": 0,
       "inCycle": true,
       "cycleSeenTags": [

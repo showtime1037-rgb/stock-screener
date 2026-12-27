@@ -1,0 +1,39 @@
+name: Daily US Stock Fetch
+
+on:
+  schedule:
+    # 台灣時間 06:30 = UTC 22:30 (週一至週五美股收盤後執行)
+    - cron: '30 22 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      force_run:
+        description: '強制覆蓋今日快照'
+        required: false
+        default: 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  fetch_us:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run US Stock Screener
+        env:
+          FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
+        run: python fetch_us.py
+
+      - name: Commit and push updated data
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update US stock screener data" && git push)

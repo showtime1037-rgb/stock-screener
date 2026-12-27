@@ -29,7 +29,9 @@ jobs:
       - name: Run US Stock Screener
         env:
           FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
-        run: python fetch_us.py
+        run: |
+          python fetch_us.py
+          python build_stats.py
 
       - name: Commit and push updated data
         run: |

@@ -14,7 +14,7 @@ DATA_DIR = "data"
 HISTORY_DIR = "data/history"
 CACHE_PATH = "data/lifecycle_cache.json"
 ARCHIVE_PATH = "data/lifecycle_archive.json"
-MAX_HISTORY_DAYS = 60
+MAX_HISTORY_DAYS = 250
 MAX_BREAK_DAYS_LIMIT = 20
 
 TRANSLATION_MAP = {
@@ -182,6 +182,23 @@ def prune_old_history():
                 os.remove(old_f)
             except Exception:
                 pass
+                
+def sync_docs_history():
+    """將最近 250 個交易日的快照複製到 docs/history/ 並產生 docs/dates.json 索引"""
+    import shutil
+    docs_hist_dir = "docs/history"
+    os.makedirs(docs_hist_dir, exist_ok=True)
+    files = sorted(glob.glob(os.path.join(HISTORY_DIR, "*.json")), reverse=True)[:MAX_HISTORY_DAYS]
+    dates = []
+    for f in files:
+        fname = os.path.basename(f)
+        date_str = fname.replace(".json", "")
+        if date_str.isdigit() and len(date_str) == 8:
+            dates.append(date_str)
+            shutil.copy2(f, os.path.join(docs_hist_dir, fname))
+    with open("docs/dates.json", "w", encoding="utf-8") as fp:
+        json.dump(dates, fp, ensure_ascii=False)
+    print(f"📅 已同步 {len(dates)} 天的歷史快照至 docs/history/ 供網頁切換。")
 
 def update_master_lifecycle(data_date, results, prev_cache, archive_list):
     """
@@ -781,6 +798,7 @@ def main():
         "strategies": results
     })
     prune_old_history()
+    sync_docs_history()
     generate_html(data_date, index_perf_1m, master_list, results, hist_count, update_time_str)
 
 if __name__ == "__main__":

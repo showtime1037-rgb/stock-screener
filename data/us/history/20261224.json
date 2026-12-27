@@ -1,6 +1,6 @@
 {
   "date": "20261224",
-  "updatedAt": "2026-12-27 19:07",
+  "updatedAt": "2026-12-27 19:17",
   "benchmarks": {
     "LARGE": 5.27,
     "SMALL": 1.53
@@ -5122,38 +5122,6 @@
       "initialTags": "強勢股"
     },
     {
-      "fullTicker": "NASDAQ:KOD",
-      "code": "KOD",
-      "name": "Kodiak Sciences Inc",
-      "sector": "Health Technology",
-      "industry": "Biotechnology",
-      "marketCapB": 7.46,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [
-        "強勢股"
-      ],
-      "perf1M": 7.54,
-      "rs1M": 2.27,
-      "close": 114.09,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 114.09,
-      "initialTags": "強勢股"
-    },
-    {
       "fullTicker": "NASDAQ:FWONK",
       "code": "FWONK",
       "name": "Liberty Media Corporation - Series C",
@@ -5183,6 +5151,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 112.65,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NASDAQ:KOD",
+      "code": "KOD",
+      "name": "Kodiak Sciences Inc",
+      "sector": "Health Technology",
+      "industry": "Biotechnology",
+      "marketCapB": 7.46,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": 7.54,
+      "rs1M": 2.27,
+      "close": 114.09,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 114.09,
       "initialTags": "強勢股"
     },
     {

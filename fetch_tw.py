@@ -209,7 +209,7 @@ def sync_docs_history():
 
     with open("docs/dates.json", "w", encoding="utf-8") as fp:
         json.dump(dates, fp, ensure_ascii=False)
-    print(f"📅 已同步 {len(dates)} 天的歷史快照至 docs/history/ 供網頁切換。")
+    print(f"📅 已同步 {len(dates)} 天的歷史快照至 docs/history/ 供網頁切換與搜尋。")
 
 def update_master_lifecycle(data_date, results, prev_cache, archive_list):
     """
@@ -258,7 +258,6 @@ def update_master_lifecycle(data_date, results, prev_cache, archive_list):
         else:
             is_same_day = (prev.get("lastActiveDate") == data_date)
             if is_same_day:
-                # 同一交易日重複執行：完全保留前一次狀態，不重複觸發「新增」或把「全新」覆蓋為「維持」
                 maintain_days = prev.get("maintainDays", 1)
                 start_date = prev.get("startDate") or data_date
                 entry_price = prev.get("entryPrice") or today_item["close"]
@@ -424,6 +423,12 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       margin-bottom: 6px;
     }}
     .header h1 {{ margin: 0; font-size: 22px; }}
+    .header-actions {{
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }}
     .date-picker {{
       display: flex;
       align-items: center;
@@ -489,6 +494,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     .btn-orange {{ background: #e65100; }}
     .btn-cyan {{ background: #00838f; }}
     .btn-gray {{ background: #5f6368; }}
+    .btn-dark {{ background: #202124; }}
     .strategy-desc {{ font-size: 13px; color: var(--muted); margin: 0 0 8px 4px; }}
     .table-wrap {{
       background: var(--card);
@@ -531,6 +537,59 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       display: none;
       z-index: 1000;
     }}
+    /* 歷史搜尋彈窗樣式 */
+    .modal-backdrop {{
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.45);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 999;
+      padding: 16px;
+    }}
+    .modal-card {{
+      background: #fff;
+      width: 100%;
+      max-width: 720px;
+      max-height: 85vh;
+      border-radius: 12px;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }}
+    .modal-header {{
+      padding: 16px 20px;
+      border-bottom: 1px solid #e0e0e0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }}
+    .modal-header h2 {{ margin: 0; font-size: 18px; color: var(--primary); }}
+    .modal-close {{
+      background: none;
+      border: none;
+      font-size: 22px;
+      cursor: pointer;
+      color: #5f6368;
+    }}
+    .modal-body {{
+      padding: 16px 20px;
+      overflow-y: auto;
+    }}
+    .modal-search-bar {{
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }}
+    .date-link {{
+      color: var(--primary);
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+    }}
+    .date-link:hover {{ text-decoration: underline; }}
   </style>
 </head>
 <body>
@@ -538,11 +597,14 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     <div class="header">
       <div class="header-top">
         <h1>📈 台股多策略總戰情與 4 合 1 選股室</h1>
-        <div class="date-picker">
-          <span>📅 交易日期：</span>
-          <select id="dateSelect" onchange="loadHistoryDate(this.value)">
-            <option value="{data_date}">{data_date}（最新）</option>
-          </select>
+        <div class="header-actions">
+          <button class="btn btn-dark" onclick="openHistoryModal()">🔍 個股歷史查詢</button>
+          <div class="date-picker">
+            <span>📅 交易日期：</span>
+            <select id="dateSelect" onchange="loadHistoryDate(this.value)">
+              <option value="{data_date}">{data_date}（最新）</option>
+            </select>
+          </div>
         </div>
       </div>
       <div class="meta" id="metaLine">
@@ -563,7 +625,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 
     <div class="toolbar">
       <div class="toolbar-left">
-        <input type="text" id="searchInput" placeholder="搜尋代號、名稱、產業或標籤..." oninput="renderTable()" />
+        <input type="text" id="searchInput" placeholder="搜尋當日代號、名稱、產業或標籤..." oninput="renderTable()" />
         <select id="statusFilter" onchange="renderTable()">
           <option value="ALL">全部狀態</option>
           <option value="NEW">僅全新 (橘色)</option>
@@ -584,6 +646,39 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     </div>
   </div>
 
+  <!-- 🔍 個股歷史查詢彈窗 -->
+  <div class="modal-backdrop" id="historyModal" onclick="if(event.target===this) closeHistoryModal()">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2>🔍 個股歷史上榜紀錄查詢</h2>
+        <button class="modal-close" onclick="closeHistoryModal()">&times;</button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-search-bar">
+          <input type="text" id="historySearchInput" placeholder="輸入股票代號或名稱（例如：2330、TWSE:2330、台積電）" onkeydown="if(event.key==='Enter') runHistorySearch()" />
+          <button class="btn" onclick="runHistorySearch()">查詢</button>
+        </div>
+        <div id="historyResultInfo" style="font-size:13px; color:#5f6368; margin-bottom:10px;">
+          輸入代號後，系統將自動掃描所有已保留的歷史交易日快照，並條列出相關日期資訊。
+        </div>
+        <div class="table-wrap" id="historyResultWrap" style="display:none; max-height:420px; overflow-y:auto;">
+          <table>
+            <thead>
+              <tr>
+                <th>交易日期</th>
+                <th>當日狀態</th>
+                <th>策略標籤</th>
+                <th>近1月漲跌%</th>
+                <th>RS 超額</th>
+              </tr>
+            </thead>
+            <tbody id="historyResultBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <div class="toast" id="toast"></div>
 
   <script>
@@ -591,6 +686,8 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     const SUB_KEYS = ["STRONG", "NEW_HIGH", "TRIPLE_LINE", "HIGH_VOL"];
     let activeTab = "MASTER";
     let currentFiltered = [];
+    let AVAILABLE_DATES = [DATA.date];
+    const SNAPSHOT_CACHE = {{}};
 
     function showToast(msg) {{
       const t = document.getElementById("toast");
@@ -749,11 +846,21 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       copyText(target.map(s => withPrefix ? s.tv : s.code).join(","), `✅ 已複製 ${{target.length}} 檔代號！`);
     }}
 
+    async function fetchSnapshotCached(dateStr) {{
+      if (SNAPSHOT_CACHE[dateStr]) return SNAPSHOT_CACHE[dateStr];
+      const resp = await fetch(`history/${{dateStr}}.json?t=` + Date.now());
+      if (!resp.ok) return null;
+      const snap = await resp.json();
+      SNAPSHOT_CACHE[dateStr] = snap;
+      return snap;
+    }}
+
     async function initDateMenu() {{
       try {{
         const resp = await fetch("dates.json?t=" + Date.now());
         if (!resp.ok) return;
         const dates = await resp.json();
+        AVAILABLE_DATES = dates;
         const sel = document.getElementById("dateSelect");
         sel.innerHTML = dates.map((d, idx) =>
           `<option value="${{d}}">${{d}}${{idx === 0 ? "（最新）" : ""}}</option>`
@@ -764,13 +871,13 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 
     async function loadHistoryDate(dateStr) {{
       try {{
-        const resp = await fetch(`history/${{dateStr}}.json?t=` + Date.now());
-        if (!resp.ok) {{ showToast("讀取該日期資料失敗！"); return; }}
-        const snap = await resp.json();
+        const snap = await fetchSnapshotCached(dateStr);
+        if (!snap) {{ showToast("讀取該日期資料失敗！"); return; }}
         DATA.date = snap.date;
         DATA.indexPerf1M = snap.indexPerf1M || 0;
         DATA.master = snap.master || [];
         DATA.strategies = snap.strategies || {{}};
+        document.getElementById("dateSelect").value = dateStr;
         updateMetaLine();
         renderTabs();
         renderControls();
@@ -781,6 +888,91 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       }}
     }}
 
+    function openHistoryModal() {{
+      document.getElementById("historyModal").style.display = "flex";
+      document.getElementById("historySearchInput").focus();
+    }}
+
+    function closeHistoryModal() {{
+      document.getElementById("historyModal").style.display = "none";
+    }}
+
+    function jumpToDate(dateStr) {{
+      closeHistoryModal();
+      activeTab = "MASTER";
+      loadHistoryDate(dateStr);
+    }}
+
+    async function runHistorySearch() {{
+      const q = document.getElementById("historySearchInput").value.trim().toUpperCase();
+      const infoEl = document.getElementById("historyResultInfo");
+      const wrapEl = document.getElementById("historyResultWrap");
+      const tbody = document.getElementById("historyResultBody");
+
+      if (!q) {{
+        infoEl.innerText = "請先輸入股票代號或名稱！";
+        return;
+      }}
+
+      infoEl.innerText = `正在搜尋過去 ${{AVAILABLE_DATES.length}} 個交易日快照，請稍候...`;
+      wrapEl.style.display = "none";
+      tbody.innerHTML = "";
+
+      const records = [];
+      let detectedName = "";
+      let detectedTicker = "";
+
+      await Promise.all(AVAILABLE_DATES.map(async (d) => {{
+        const snap = await fetchSnapshotCached(d);
+        if (!snap || !snap.master) return;
+        const hit = snap.master.find(s =>
+          s.code.toUpperCase() === q ||
+          s.tv.toUpperCase() === q ||
+          s.tv.toUpperCase().endsWith(":" + q) ||
+          s.name.toUpperCase().includes(q)
+        );
+        if (hit) {{
+          if (!detectedName && hit.name) detectedName = hit.name;
+          if (!detectedTicker && hit.tv) detectedTicker = hit.tv;
+          records.push({{
+            date: snap.date,
+            tv: hit.tv,
+            name: hit.name,
+            statusText: hit.statusText,
+            rawStatus: hit.rawStatus,
+            tags: (hit.tags || []).join("、") || "-",
+            perf1M: Number(hit.perf1M || 0),
+            rs1M: Number(hit.rs1M || 0)
+          }});
+        }}
+      }}));
+
+      records.sort((a, b) => b.date.localeCompare(a.date));
+
+      if (records.length === 0) {{
+        infoEl.innerHTML = `查無紀錄！在目前保留的 <strong>${{AVAILABLE_DATES.length}}</strong> 個交易日中，找不到符合「<strong>${{q}}</strong>」的上榜紀錄。`;
+        return;
+      }}
+
+      const titleLabel = detectedName ? `${{detectedName}} (${{detectedTicker}})` : q;
+      infoEl.innerHTML = `🔎 <strong>${{titleLabel}}</strong> 共出現在 <strong>${{records.length}}</strong> 個交易日中（點擊日期可跳轉至當日總戰情）：`;
+
+      tbody.innerHTML = records.map(r => {{
+        const pCls = r.perf1M > 0 ? "pos" : (r.perf1M < 0 ? "neg" : "");
+        const rCls = r.rs1M > 0 ? "pos" : (r.rs1M < 0 ? "neg" : "");
+        return `<tr class="row-${{r.rawStatus}}">
+          <td><a class="date-link" onclick="jumpToDate('${{r.date}}')">${{r.date}} ↗</a></td>
+          <td><span class="status-pill pill-${{r.rawStatus}}">${{r.statusText}}</span></td>
+          <td>${{r.tags}}</td>
+          <td class="${{pCls}}">${{r.perf1M >= 0 ? '+' : ''}}${{r.perf1M.toFixed(2)}}%</td>
+          <td class="${{rCls}}">${{r.rs1M >= 0 ? '+' : ''}}${{r.rs1M.toFixed(2)}}</td>
+        </tr>`;
+      }}).join("");
+
+      wrapEl.style.display = "block";
+    }}
+
+    SNAPSHOT_CACHE[DATA.date] = DATA;
     renderTabs();
     renderControls();
     renderTable();

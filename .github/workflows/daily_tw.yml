@@ -29,7 +29,9 @@ jobs:
       - name: 執行台股 4 合 1 選股引擎
         env:
           FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
-        run: python fetch_tw.py
+        run: |
+          python fetch_tw.py
+          python build_stats.py
 
       - name: 自動儲存網頁與歷史快照
         run: |

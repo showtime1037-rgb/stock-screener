@@ -11,6 +11,7 @@ from zoneinfo import ZoneInfo
 # 設定區：美股時區與合併總表參數
 # ==========================================
 US_TZ = ZoneInfo("America/New_York")
+TW_TZ = ZoneInfo("Asia/Taipei")
 TV_AMERICA_ENDPOINT = "https://scanner.tradingview.com/america/scan"
 
 DATA_DIR = "data/us"
@@ -22,6 +23,7 @@ HTML_PATH = os.path.join(DOCS_DIR, "us.html")
 
 LARGE_CAP_THRESHOLD = 4_500_000_000  # 45 億 USD：區分大型 / 小型
 MAX_BREAK_DAYS = 20
+MAX_HISTORY_DAYS = 250  # 歷史快照保留上限（約 1 年交易日）
 
 # 基礎濾網：合併大型與小型（市值 >= 3億 USD、股價 >= 10 USD）
 BASE_FILTERS = [
@@ -196,20 +198,24 @@ def save_json(path, obj):
         json.dump(obj, f, ensure_ascii=False, indent=2)
 
 
+def prune_old_history():
+    os.makedirs(DATA_HISTORY_DIR, exist_ok=True)
+    files = sorted(
+        [f for f in os.listdir(DATA_HISTORY_DIR) if f.endswith(".json") and len(f) == 13 and f[:8].isdigit()],
+        reverse=True,
+    )
+    for old_f in files[MAX_HISTORY_DAYS:]:
+        os.remove(os.path.join(DATA_HISTORY_DIR, old_f))
+
+
 def sync_history_to_docs():
-    """將 data/us/history/ 同步至 docs/us_history/ 並產生 us_dates.json 索引"""
     os.makedirs(DATA_HISTORY_DIR, exist_ok=True)
     os.makedirs(DOCS_HISTORY_DIR, exist_ok=True)
-
     dates = []
     for fname in os.listdir(DATA_HISTORY_DIR):
         if fname.endswith(".json") and len(fname) == 13 and fname[:8].isdigit():
-            date_str = fname[:8]
-            dates.append(date_str)
-            src = os.path.join(DATA_HISTORY_DIR, fname)
-            dst = os.path.join(DOCS_HISTORY_DIR, fname)
-            shutil.copy2(src, dst)
-
+            dates.append(fname[:8])
+            shutil.copy2(os.path.join(DATA_HISTORY_DIR, fname), os.path.join(DOCS_HISTORY_DIR, fname))
     dates.sort(reverse=True)
     save_json(DOCS_DATES_PATH, dates)
     return dates
@@ -218,6 +224,7 @@ def sync_history_to_docs():
 def main():
     force_run = os.environ.get("FORCE_RUN", "false").lower() == "true"
     trade_date = get_us_latest_trade_date()
+    updated_at = datetime.datetime.now(TW_TZ).strftime("%Y-%m-%d %H:%M")
     print(f"美股官方最新交易日：{trade_date}")
 
     cache_path = os.path.join(DATA_DIR, "lifecycle_cache.json")
@@ -225,7 +232,7 @@ def main():
     history_path = os.path.join(DATA_HISTORY_DIR, f"{trade_date}.json")
 
     if os.path.exists(history_path) and not force_run:
-        print(f"ℹ️ {trade_date} 美股快照已存在，同步前端歷史索引並更新 HTML 介面。")
+        print(f"ℹ️ {trade_date} 美股快照已存在，跳過重算，僅同步前端歷史索引與網頁介面。")
         dates = sync_history_to_docs()
         snap = load_json(history_path, {})
         generate_html(
@@ -233,6 +240,7 @@ def main():
             snap.get("benchmarks", {"LARGE": 0.0, "SMALL": 0.0}),
             snap.get("rows", []),
             dates,
+            snap.get("updatedAt", updated_at),
         )
         return
 
@@ -254,7 +262,7 @@ def main():
                 today_hits[ticker] = {**info, "tags": [info["tag"]]}
         time.sleep(1.5)
 
-    # 2. 載入單一快取並執行生命週期狀態機
+    # 2. 載入單一快取並執行生命週期狀態機（含同日重複執行防呆鎖）
     prev_cache = load_json(cache_path, {})
     archive_list = load_json(archive_path, [])
     next_cache = {}
@@ -266,7 +274,8 @@ def main():
         p_rec = prev_cache.get(ticker)
 
         if t_item:
-            if not p_rec:
+            if not p_rec or not p_rec.get("inCycle", False):
+                # 全新進榜（或中斷後回歸）
                 status = "全新"
                 raw_status = "NEW"
                 maintain_days = 1
@@ -277,30 +286,44 @@ def main():
                 initial_tags = ", ".join(t_item["tags"])
                 cap_moved = ""
             else:
-                maintain_days = p_rec.get("maintainDays", 0) + 1
-                start_date = p_rec.get("startDate", trade_date)
-                entry_price = p_rec.get("entryPrice") or t_item["close"]
-                initial_tags = p_rec.get("initialTags", ", ".join(t_item["tags"]))
-
-                prev_cap = p_rec.get("capTier", t_item["capTier"])
-                cap_moved = f"{'小型' if prev_cap == 'SMALL' else '大型'}→{t_item['capLabel']}" if prev_cap != t_item["capTier"] else ""
-
-                non_vol_seen = {t for t in p_rec.get("cycleSeenTags", []) if t != "量大強漲"}
-                brand_new_tags = []
-                for tg in t_item["tags"]:
-                    if tg == "量大強漲":
-                        brand_new_tags.append(tg)
-                    elif tg not in non_vol_seen:
-                        brand_new_tags.append(tg)
-                        non_vol_seen.add(tg)
-
-                cycle_seen = list(non_vol_seen | set(t_item["tags"]))
-                if brand_new_tags:
-                    status = "新增"
-                    raw_status = "NEW_TAG"
+                # 關鍵防呆：檢查是否為同一交易日重複執行
+                is_same_day = (p_rec.get("lastActiveDate") == trade_date)
+                if is_same_day:
+                    maintain_days = p_rec.get("maintainDays", 1)
+                    start_date = p_rec.get("startDate") or trade_date
+                    entry_price = p_rec.get("entryPrice") or t_item["close"]
+                    initial_tags = p_rec.get("initialTags") or ", ".join(t_item["tags"])
+                    cycle_seen = p_rec.get("cycleSeenTags", list(t_item["tags"]))
+                    brand_new_tags = p_rec.get("brandNewTags", [])
+                    raw_status = p_rec.get("rawStatus", "NEW")
+                    status = p_rec.get("statusText", "全新")
+                    cap_moved = p_rec.get("capMoved", "")
                 else:
-                    status = f"維持 {maintain_days} 天"
-                    raw_status = "MAINTAIN"
+                    maintain_days = p_rec.get("maintainDays", 1) + 1
+                    start_date = p_rec.get("startDate") or trade_date
+                    entry_price = p_rec.get("entryPrice") or t_item["close"]
+                    initial_tags = p_rec.get("initialTags") or ", ".join(t_item["tags"])
+
+                    prev_cap = p_rec.get("capTier", t_item["capTier"])
+                    cap_moved = f"{'小型' if prev_cap == 'SMALL' else '大型'}→{t_item['capLabel']}" if prev_cap != t_item["capTier"] else ""
+
+                    # 規則：「量大強漲」在榜內每次皆可觸發「新增」；其餘 3 個標籤同一維持期只觸發一次
+                    non_vol_seen = {t for t in p_rec.get("cycleSeenTags", []) if t != "量大強漲"}
+                    brand_new_tags = []
+                    for tg in t_item["tags"]:
+                        if tg == "量大強漲":
+                            brand_new_tags.append(tg)
+                        elif tg not in non_vol_seen:
+                            brand_new_tags.append(tg)
+                            non_vol_seen.add(tg)
+
+                    cycle_seen = sorted(non_vol_seen.union(t_item["tags"]))
+                    if brand_new_tags:
+                        status = "新增"
+                        raw_status = "NEW_TAG"
+                    else:
+                        status = f"維持 {maintain_days} 天"
+                        raw_status = "MAINTAIN"
 
             rec = {
                 "fullTicker": ticker,
@@ -332,6 +355,12 @@ def main():
             display_rows.append(rec)
 
         elif p_rec:
+            is_same_day_break = (p_rec.get("lastActiveDate") == trade_date)
+            if is_same_day_break:
+                next_cache[ticker] = p_rec
+                display_rows.append(p_rec)
+                continue
+
             break_days = 1 if p_rec.get("inCycle") else p_rec.get("breakDays", 1) + 1
             if break_days <= MAX_BREAK_DAYS:
                 rec = {
@@ -374,17 +403,19 @@ def main():
     save_json(archive_path, archive_list)
     save_json(history_path, {
         "date": trade_date,
+        "updatedAt": updated_at,
         "benchmarks": bench_perfs,
         "count": len(display_rows),
         "rows": display_rows,
     })
 
+    prune_old_history()
     dates = sync_history_to_docs()
-    generate_html(trade_date, bench_perfs, display_rows, dates)
+    generate_html(trade_date, bench_perfs, display_rows, dates, updated_at)
     print(f"✅ 美股合併總表完成！共輸出 {len(display_rows)} 檔至 {HTML_PATH}（歷史日期共 {len(dates)} 天）")
 
 
-def generate_html(trade_date, bench_perfs, rows, dates):
+def generate_html(trade_date, bench_perfs, rows, dates, updated_at):
     os.makedirs(os.path.dirname(HTML_PATH), exist_ok=True)
     rows_json = json.dumps(rows, ensure_ascii=False)
     bench_json = json.dumps(bench_perfs, ensure_ascii=False)
@@ -395,108 +426,141 @@ def generate_html(trade_date, bench_perfs, rows, dates):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>美股選股總戰情 - {trade_date}</title>
+<title>美股多策略總戰情與 4 合 1 選股室 - {trade_date}</title>
 <style>
-  body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 20px; background: #f8f9fa; color: #202124; }}
-  .top-bar {{ display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }}
-  .nav {{ display: flex; gap: 10px; flex-wrap: wrap; }}
-  .nav a {{ padding: 8px 14px; background: #fff; border: 1px solid #dadce0; border-radius: 6px; text-decoration: none; color: #1a73e8; font-weight: 600; font-size: 14px; }}
-  .nav a.active {{ background: #e8f0fe; border-color: #1a73e8; }}
-  .controls-right {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
-  .controls-right select, .controls-right input {{
-    padding: 7px 10px; border: 1px solid #dadce0; border-radius: 6px; background: #fff; font-size: 13px; color: #202124;
-  }}
-  .controls-right input {{ width: 170px; }}
-  .btn-history {{ padding: 7px 12px; border: 1px solid #1a73e8; border-radius: 6px; background: #fff; color: #1a73e8; font-weight: 600; font-size: 13px; cursor: pointer; }}
-  .btn-history:hover {{ background: #e8f0fe; }}
-  .toolbar {{ display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; margin: 12px 0; }}
-  .filters {{ display: flex; gap: 6px; flex-wrap: wrap; }}
-  .filter-btn {{ padding: 7px 14px; border: 1px solid #dadce0; background: #fff; color: #3c4043; border-radius: 20px; cursor: pointer; font-weight: 600; font-size: 13px; }}
-  .filter-btn.active {{ background: #202124; color: #fff; border-color: #202124; }}
-  button.action {{ padding: 8px 12px; border: none; border-radius: 6px; cursor: pointer; font-weight: 600; color: #fff; background: #1a73e8; font-size: 13px; }}
-  button.orange {{ background: #ff9900; }}
-  button.cyan {{ background: #008b8b; }}
-  table {{ width: 100%; border-collapse: collapse; background: #fff; font-size: 13px; box-shadow: 0 1px 3px rgba(0,0,0,0.08); }}
-  th, td {{ padding: 8px 10px; border-bottom: 1px solid #e0e0e0; text-align: center; }}
-  th {{ background: #202124; color: #fff; position: sticky; top: 0; }}
-  tr.NEW {{ background: #fff3e0; }}
+  * {{ box-sizing: border-box; }}
+  body {{ font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Microsoft JhengHei", sans-serif; margin: 18px 22px; background: #f4f6f9; color: #202124; }}
+  .header-card {{ background: #fff; border-radius: 12px; padding: 18px 22px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 14px; }}
+  .header-top {{ display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }}
+  .header-title {{ font-size: 22px; font-weight: 800; margin: 0; display: flex; align-items: center; gap: 8px; }}
+  .header-right {{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }}
+  .btn-history-dark {{ background: #202124; color: #fff; border: none; padding: 9px 15px; border-radius: 8px; font-weight: 700; font-size: 13px; cursor: pointer; }}
+  .btn-history-dark:hover {{ background: #3c4043; }}
+  .date-wrap {{ display: flex; align-items: center; gap: 6px; font-size: 13px; color: #5f6368; font-weight: 600; }}
+  .date-wrap select {{ padding: 8px 12px; border: 1px solid #dadce0; border-radius: 8px; background: #fff; font-size: 13px; font-weight: 700; color: #202124; cursor: pointer; }}
+  .meta-line {{ margin-top: 8px; font-size: 13px; color: #4f5b66; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }}
+  .meta-line b {{ color: #202124; }}
+  .legend {{ margin-top: 8px; display: flex; flex-wrap: wrap; gap: 16px; font-size: 12.5px; color: #4f5b66; align-items: center; }}
+  .dot {{ display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 4px; vertical-align: middle; border: 1px solid rgba(0,0,0,0.08); }}
+  .tabs {{ display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 14px; }}
+  .tab-btn {{ padding: 10px 18px; border-radius: 10px; border: 1px solid #e0e3e7; background: #fff; color: #202124; font-weight: 700; font-size: 14px; cursor: pointer; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }}
+  .tab-btn.active {{ background: #3367d6; color: #fff; border-color: #3367d6; }}
+  .toolbar-card {{ background: #fff; border-radius: 12px; padding: 12px 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 12px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; }}
+  .tool-left {{ display: flex; flex-wrap: wrap; align-items: center; gap: 8px; flex: 1; }}
+  .tool-left input {{ flex: 1; min-width: 220px; padding: 9px 12px; border: 1px solid #dadce0; border-radius: 8px; font-size: 13.5px; }}
+  .tool-left select {{ padding: 9px 12px; border: 1px solid #dadce0; border-radius: 8px; background: #fff; font-size: 13px; font-weight: 600; color: #202124; cursor: pointer; }}
+  .tool-right {{ display: flex; flex-wrap: wrap; gap: 8px; }}
+  .action-btn {{ padding: 9px 14px; border: none; border-radius: 8px; font-weight: 700; font-size: 13px; color: #fff; cursor: pointer; }}
+  .btn-orange {{ background: #d97706; }}
+  .btn-cyan {{ background: #008b8b; }}
+  .btn-blue {{ background: #3367d6; }}
+  .sub-info {{ font-size: 13px; color: #5f6368; margin: 4px 4px 8px 4px; }}
+  table {{ width: 100%; border-collapse: collapse; background: #fff; font-size: 13px; border-radius: 10px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.06); }}
+  th, td {{ padding: 10px 8px; border-bottom: 1px solid #eaecef; text-align: center; }}
+  th {{ background: #1f2328; color: #fff; font-weight: 700; position: sticky; top: 0; z-index: 2; }}
+  tr.NEW {{ background: #ffeed6; }}
   tr.NEW_TAG {{ background: #e0f7fa; }}
-  tr.BREAK {{ background: #f3f3f3; color: #666; }}
-  .red-bold {{ color: #d93025; font-weight: bold; }}
-  .badge {{ padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 600; }}
-  .badge-LARGE {{ background: #e8f0fe; color: #1967d2; }}
-  .badge-SMALL {{ background: #fef7e0; color: #b06000; }}
-  /* 彈窗樣式 */
+  tr.BREAK {{ background: #f3f4f6; color: #6b7280; }}
+  .status-pill {{ display: inline-block; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 700; white-space: nowrap; }}
+  .pill-NEW {{ background: #f59e0b; color: #fff; }}
+  .pill-NEW_TAG {{ background: #06b6d4; color: #fff; }}
+  .pill-MAINTAIN {{ background: #eef1f5; color: #374151; }}
+  .pill-BREAK {{ background: #e5e7eb; color: #6b7280; }}
+  .cap-badge {{ padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 700; white-space: nowrap; }}
+  .cap-LARGE {{ background: #e8f0fe; color: #1967d2; }}
+  .cap-SMALL {{ background: #fef7e0; color: #b06000; }}
+  .red-bold {{ color: #d93025; font-weight: 800; }}
+  .pos {{ color: #d93025; font-weight: 700; }}
+  .neg {{ color: #137333; font-weight: 700; }}
+  /* Modal */
   .modal-backdrop {{ display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.45); z-index: 999; justify-content: center; align-items: center; }}
-  .modal {{ background: #fff; width: 92%; max-width: 720px; max-height: 82vh; border-radius: 10px; padding: 18px 20px; box-shadow: 0 8px 24px rgba(0,0,0,0.2); display: flex; flex-direction: column; }}
-  .modal-header {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1a73e8; padding-bottom: 10px; margin-bottom: 12px; }}
+  .modal {{ background: #fff; width: 92%; max-width: 760px; max-height: 82vh; border-radius: 12px; padding: 18px 22px; box-shadow: 0 10px 28px rgba(0,0,0,0.22); display: flex; flex-direction: column; }}
+  .modal-header {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #3367d6; padding-bottom: 10px; margin-bottom: 12px; }}
   .modal-body {{ overflow-y: auto; flex: 1; }}
   .modal-search {{ display: flex; gap: 8px; margin-bottom: 12px; }}
-  .modal-search input {{ flex: 1; padding: 8px 10px; border: 1px solid #dadce0; border-radius: 6px; font-size: 14px; }}
-  .status-pill {{ padding: 2px 7px; border-radius: 4px; font-size: 11px; font-weight: 600; }}
-  .pill-NEW {{ background: #ff9900; color: #fff; }}
-  .pill-NEW_TAG {{ background: #00ffff; color: #000; }}
-  .pill-MAINTAIN {{ background: #f1f3f4; color: #333; }}
-  .pill-BREAK {{ background: #e0e0e0; color: #666; }}
-  .date-link {{ color: #1a73e8; text-decoration: none; font-weight: 600; cursor: pointer; }}
+  .modal-search input {{ flex: 1; padding: 9px 12px; border: 1px solid #dadce0; border-radius: 8px; font-size: 14px; }}
+  .date-link {{ color: #3367d6; text-decoration: none; font-weight: 700; cursor: pointer; }}
   .date-link:hover {{ text-decoration: underline; }}
 </style>
 </head>
 <body>
-  <div class="top-bar">
-    <div class="nav">
-      <a href="index.html">🇹🇼 台股選股戰情室</a>
-      <a href="us.html" class="active">🇺🇸 美股選股總戰情</a>
+  <div class="header-card">
+    <div class="header-top">
+      <h1 class="header-title">🇺🇸 美股多策略總戰情與 4 合 1 選股室</h1>
+      <div class="header-right">
+        <button class="btn-history-dark" onclick="openHistoryModal()">🔍 個股歷史查詢</button>
+        <div class="date-wrap">
+          <span>📅 交易日期：</span>
+          <select id="dateSelect" onchange="switchDate(this.value)"></select>
+        </div>
+      </div>
     </div>
-    <div class="controls-right">
-      <label style="font-size:13px; color:#5f6368;">📅 交易日期：</label>
-      <select id="dateSelect" onchange="switchDate(this.value)"></select>
-      <button class="btn-history" onclick="openHistoryModal()">🔍 個股歷史查詢</button>
-      <input type="text" id="searchInput" placeholder="搜尋代號 / 名稱..." oninput="renderTable()">
+    <div class="meta-line">
+      <span>官方資料日期：<b id="metaDate">{trade_date}</b></span>
+      <span>｜ 大型股基準 SPY 近 1 月：<b id="spyPerf">{bench_perfs['LARGE']:+.2f}%</b></span>
+      <span>｜ 小型股基準 IWM 近 1 月：<b id="iwmPerf">{bench_perfs['SMALL']:+.2f}%</b></span>
+      <span>｜ 歷史上限：<b>{MAX_HISTORY_DAYS} 交易日</b></span>
+      <span>｜ 系統更新：<b id="metaUpdated">{updated_at}</b></span>
+    </div>
+    <div class="legend">
+      <span><span class="dot" style="background:#f59e0b;"></span>全新（進榜首日）</span>
+      <span><span class="dot" style="background:#06b6d4;"></span>新增（量大強漲每次可觸發，其餘維持期首見，紅字粗體）</span>
+      <span><span class="dot" style="background:#eef1f5;"></span>維持 N 天</span>
+      <span><span class="dot" style="background:#e5e7eb;"></span>中斷 N 天（滿 {MAX_BREAK_DAYS} 天歸檔）</span>
     </div>
   </div>
 
-  <div style="margin-bottom:8px;">
-    <h2 style="margin:0 0 4px 0;">🇺🇸 美股選股總戰情 (<span id="titleDate">{trade_date}</span>)</h2>
-    <small>
-      基準：大型股比 <b>SPY (<span id="spyPerf">{bench_perfs['LARGE']:+.2f}%</span>)</b>
-      ｜ 小型股比 <b>IWM (<span id="iwmPerf">{bench_perfs['SMALL']:+.2f}%</span>)</b>
-      ｜ 當前顯示：<b id="countLabel">0</b> 檔
-    </small>
+  <div class="tabs" id="strategyTabs">
+    <button class="tab-btn active" onclick="setStrategy('ALL', this)" id="tab-ALL">🔥 多策略總戰情</button>
+    <button class="tab-btn" onclick="setStrategy('強勢股', this)" id="tab-強勢股">強勢股</button>
+    <button class="tab-btn" onclick="setStrategy('創新高', this)" id="tab-創新高">創新高</button>
+    <button class="tab-btn" onclick="setStrategy('三線開花', this)" id="tab-三線開花">三線開花</button>
+    <button class="tab-btn" onclick="setStrategy('量大強漲', this)" id="tab-量大強漲">量大強漲</button>
   </div>
 
-  <div class="toolbar">
-    <div class="filters">
-      <button class="filter-btn active" onclick="setFilter('ALL', this)">全部美股</button>
-      <button class="filter-btn" onclick="setFilter('LARGE', this)">大型股 (≥45億USD)</button>
-      <button class="filter-btn" onclick="setFilter('SMALL', this)">小型飆股 (3~45億USD)</button>
+  <div class="toolbar-card">
+    <div class="tool-left">
+      <input type="text" id="searchInput" placeholder="搜尋當日代號、名稱、產業或標籤..." oninput="renderTable()">
+      <select id="capFilter" onchange="renderTable()">
+        <option value="ALL">全部規模</option>
+        <option value="LARGE">大型股 (≥45億USD)</option>
+        <option value="SMALL">小型飆股 (3~45億USD)</option>
+      </select>
+      <select id="statusFilter" onchange="renderTable()">
+        <option value="ALL">全部狀態</option>
+        <option value="NEW">僅全新</option>
+        <option value="NEW_TAG">僅新增</option>
+        <option value="MAINTAIN">僅維持</option>
+        <option value="BREAK">僅中斷</option>
+      </select>
     </div>
-    <div style="display:flex; gap:8px; flex-wrap:wrap;">
-      <button class="action orange" onclick="copyList('NEW')">🟠 複製全新</button>
-      <button class="action cyan" onclick="copyList('HIGHLIGHT')">⚡ 複製全新+新增</button>
-      <button class="action" onclick="copyList('ACTIVE')">📋 複製維持中</button>
+    <div class="tool-right">
+      <button class="action-btn btn-orange" onclick="copyList('NEW')">🟧 複製全新</button>
+      <button class="action-btn btn-cyan" onclick="copyList('HIGHLIGHT')">🟦 複製全新+新增</button>
+      <button class="action-btn btn-blue" onclick="copyList('ACTIVE')">📋 複製在榜全部</button>
     </div>
   </div>
+
+  <div class="sub-info">總戰情顯示 <b id="countLabel">0</b> 檔 ｜ 進榜股價鎖定首次進榜收盤價</div>
 
   <table>
     <thead>
       <tr>
-        <th>狀態</th><th>規模</th><th>完整代碼</th><th>代號</th><th>名稱</th><th>部門</th><th>產業</th><th>策略標籤</th><th>市值(億USD)</th><th>收盤價</th><th>近1月%</th><th>RS超額%</th>
+        <th>狀態</th><th>規模</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th><th>部門</th><th>產業</th><th>進榜日</th><th>進榜價</th><th>市值(億USD)</th><th>近1月漲跌%</th><th>近1月 RS</th>
       </tr>
     </thead>
     <tbody id="tbody"></tbody>
   </table>
 
-  <!-- 個股歷史查詢 Modal -->
   <div class="modal-backdrop" id="historyModal" onclick="if(event.target===this) closeHistoryModal()">
     <div class="modal">
       <div class="modal-header">
-        <h3 style="margin:0; color:#1a73e8;">🔍 美股個股歷史查詢</h3>
+        <h3 style="margin:0; color:#3367d6;">🔍 美股個股歷史查詢</h3>
         <button onclick="closeHistoryModal()" style="border:none; background:none; font-size:20px; cursor:pointer;">✕</button>
       </div>
       <div class="modal-search">
         <input type="text" id="modalQuery" placeholder="輸入代號（如 NVDA、FTNT、NASDAQ:ANT）或名稱..." onkeydown="if(event.key==='Enter') runHistorySearch()">
-        <button class="action" onclick="runHistorySearch()">查詢</button>
+        <button class="action-btn btn-blue" onclick="runHistorySearch()">查詢</button>
       </div>
       <div id="modalSummary" style="font-size:13px; color:#5f6368; margin-bottom:8px;"></div>
       <div class="modal-body" id="modalBody">
@@ -510,15 +574,14 @@ let CURRENT_DATE = "{trade_date}";
 let ALL_ROWS = {rows_json};
 let BENCHMARKS = {bench_json};
 const AVAILABLE_DATES = {dates_json};
-let currentFilter = 'ALL';
+let currentStrategy = 'ALL';
 
-// 初始化日期下拉選單
 const dateSelect = document.getElementById('dateSelect');
 const datesToRender = AVAILABLE_DATES.length > 0 ? AVAILABLE_DATES : [CURRENT_DATE];
-datesToRender.forEach(d => {{
+datesToRender.forEach((d, idx) => {{
   const opt = document.createElement('option');
   opt.value = d;
-  opt.textContent = d;
+  opt.textContent = idx === 0 ? `${{d}}（最新）` : d;
   if (d === CURRENT_DATE) opt.selected = true;
   dateSelect.appendChild(opt);
 }});
@@ -531,61 +594,81 @@ async function switchDate(dateStr) {{
     CURRENT_DATE = data.date || dateStr;
     ALL_ROWS = data.rows || [];
     BENCHMARKS = data.benchmarks || {{ LARGE: 0, SMALL: 0 }};
-    document.getElementById('titleDate').textContent = CURRENT_DATE;
-    document.getElementById('spyPerf').textContent = (BENCHMARKS.LARGE >= 0 ? '+' : '') + BENCHMARKS.LARGE.toFixed(2) + '%';
-    document.getElementById('iwmPerf').textContent = (BENCHMARKS.SMALL >= 0 ? '+' : '') + BENCHMARKS.SMALL.toFixed(2) + '%';
+    document.getElementById('metaDate').textContent = CURRENT_DATE;
+    document.getElementById('metaUpdated').textContent = data.updatedAt || '-';
+    document.getElementById('spyPerf').textContent = (BENCHMARKS.LARGE >= 0 ? '+' : '') + Number(BENCHMARKS.LARGE || 0).toFixed(2) + '%';
+    document.getElementById('iwmPerf').textContent = (BENCHMARKS.SMALL >= 0 ? '+' : '') + Number(BENCHMARKS.SMALL || 0).toFixed(2) + '%';
     dateSelect.value = CURRENT_DATE;
+    updateTabCounts();
     renderTable();
   }} catch (e) {{
     alert(`無法讀取 ${{dateStr}} 的歷史快照檔案。`);
   }}
 }}
 
+function setStrategy(strat, btn) {{
+  currentStrategy = strat;
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  renderTable();
+}}
+
+function updateTabCounts() {{
+  const active = ALL_ROWS.filter(r => r.rawStatus !== 'BREAK');
+  const newCnt = active.filter(r => r.rawStatus === 'NEW').length;
+  const tagCnt = active.filter(r => r.rawStatus === 'NEW_TAG').length;
+  document.getElementById('tab-ALL').textContent = `🔥 多策略總戰情 · ${{ALL_ROWS.length}} (全新${{newCnt}}/新增${{tagCnt}})`;
+  ['強勢股', '創新高', '三線開花', '量大強漲'].forEach(st => {{
+    const cnt = ALL_ROWS.filter(r => (r.tags || []).includes(st)).length;
+    document.getElementById(`tab-${{st}}`).textContent = `${{st}} · ${{cnt}}`;
+  }});
+}}
+
 function getFilteredRows() {{
   const q = (document.getElementById('searchInput').value || '').trim().toUpperCase();
+  const cap = document.getElementById('capFilter').value;
+  const st = document.getElementById('statusFilter').value;
   return ALL_ROWS.filter(r => {{
-    if (currentFilter !== 'ALL' && r.capTier !== currentFilter) return false;
+    if (currentStrategy !== 'ALL' && !(r.tags || []).includes(currentStrategy)) return false;
+    if (cap !== 'ALL' && r.capTier !== cap) return false;
+    if (st !== 'ALL' && r.rawStatus !== st) return false;
     if (q) {{
-      const match = (r.code || '').toUpperCase().includes(q)
+      const hit = (r.code || '').toUpperCase().includes(q)
         || (r.fullTicker || '').toUpperCase().includes(q)
         || (r.name || '').toUpperCase().includes(q)
-        || (r.industry || '').toUpperCase().includes(q);
-      if (!match) return false;
+        || (r.industry || '').toUpperCase().includes(q)
+        || (r.tags || []).join(' ').toUpperCase().includes(q);
+      if (!hit) return false;
     }}
     return true;
   }});
 }}
 
-function setFilter(mode, btn) {{
-  currentFilter = mode;
-  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  renderTable();
-}}
-
 function renderTable() {{
   const rows = getFilteredRows();
-  document.getElementById('countLabel').innerText = rows.length;
+  document.getElementById('countLabel').textContent = rows.length;
   const tbody = document.getElementById('tbody');
   tbody.innerHTML = '';
   rows.forEach(r => {{
-    const tagsHtml = (r.tags || []).map(t => (r.rawStatus === 'NEW_TAG' && (r.brandNewTags || []).includes(t)) ? `<span class="red-bold">${{t}}</span>` : t).join(', ');
+    const tagsHtml = (r.tags || []).map(t => (r.rawStatus === 'NEW_TAG' && (r.brandNewTags || []).includes(t)) ? `<span class="red-bold">${{t}}</span>` : t).join('、') || '-';
     const moveNote = r.capMoved ? ` <small style="color:#d93025;">(${{r.capMoved}})</small>` : '';
+    const p1m = Number(r.perf1M || 0);
+    const rs = Number(r.rs1M || 0);
     const tr = document.createElement('tr');
     tr.className = r.rawStatus;
     tr.innerHTML = `
-      <td>${{r.statusText}}</td>
-      <td><span class="badge badge-${{r.capTier}}">${{r.capLabel}}</span>${{moveNote}}</td>
-      <td>${{r.fullTicker}}</td>
-      <td>${{r.code}}</td>
+      <td><span class="status-pill pill-${{r.rawStatus}}">${{r.statusText}}</span></td>
+      <td><span class="cap-badge cap-${{r.capTier}}">${{r.capLabel}}</span>${{moveNote}}</td>
+      <td><b>${{r.fullTicker}}</b></td>
       <td style="text-align:left">${{r.name}}</td>
+      <td>${{tagsHtml}}</td>
       <td>${{r.sector}}</td>
       <td>${{r.industry}}</td>
-      <td>${{tagsHtml}}</td>
-      <td>${{r.marketCapB ? r.marketCapB.toFixed(1) : '-'}}</td>
-      <td>${{r.close}}</td>
-      <td>${{Number(r.perf1M || 0).toFixed(2)}}%</td>
-      <td><b>${{Number(r.rs1M || 0).toFixed(2)}}</b></td>`;
+      <td>${{r.startDate || '-'}}</td>
+      <td>${{r.entryPrice ? Number(r.entryPrice).toFixed(2) : '-'}}</td>
+      <td>${{r.marketCapB ? Number(r.marketCapB).toFixed(1) : '-'}}</td>
+      <td class="${{p1m >= 0 ? 'pos' : 'neg'}}">${{p1m >= 0 ? '+' : ''}}${{p1m.toFixed(2)}}%</td>
+      <td class="${{rs >= 0 ? 'pos' : 'neg'}}">${{rs >= 0 ? '+' : ''}}${{rs.toFixed(2)}}</td>`;
     tbody.appendChild(tr);
   }});
 }}
@@ -597,7 +680,7 @@ function copyList(mode) {{
   else if (mode === 'HIGHLIGHT') list = rows.filter(r => r.rawStatus === 'NEW' || r.rawStatus === 'NEW_TAG');
   else list = rows.filter(r => r.rawStatus !== 'BREAK');
   const txt = list.map(r => r.fullTicker).join(',');
-  navigator.clipboard.writeText(txt).then(() => alert(`已複製 ${{list.length}} 檔 TradingView 代號！（視角：${{currentFilter}}）`));
+  navigator.clipboard.writeText(txt).then(() => alert(`已複製 ${{list.length}} 檔 TradingView 代號！`));
 }}
 
 function openHistoryModal() {{
@@ -621,14 +704,12 @@ async function runHistorySearch() {{
 
   const results = [];
   let detectedName = '';
-
   for (const d of datesToRender) {{
     try {{
       const resp = await fetch(`us_history/${{d}}.json`);
       if (!resp.ok) continue;
       const snap = await resp.json();
-      const rows = snap.rows || [];
-      for (const r of rows) {{
+      for (const r of (snap.rows || [])) {{
         const hit = (r.code || '').toUpperCase() === q
           || (r.fullTicker || '').toUpperCase() === q
           || (r.fullTicker || '').toUpperCase().endsWith(':' + q)
@@ -653,8 +734,8 @@ async function runHistorySearch() {{
     html += `<tr>
       <td><a class="date-link" onclick="jumpToDate('${{r.date}}', '${{r.code}}')">${{r.date}} ↗</a></td>
       <td><span class="status-pill pill-${{r.rawStatus}}">${{r.statusText}}</span></td>
-      <td><span class="badge badge-${{r.capTier}}">${{r.capLabel}}</span></td>
-      <td>${{(r.tags || []).join(', ') || '-'}}</td>
+      <td><span class="cap-badge cap-${{r.capTier}}">${{r.capLabel}}</span></td>
+      <td>${{(r.tags || []).join('、') || '-'}}</td>
       <td>${{Number(r.perf1M || 0).toFixed(2)}}%</td>
       <td><b>${{Number(r.rs1M || 0).toFixed(2)}}</b></td>
     </tr>`;
@@ -669,6 +750,7 @@ function jumpToDate(dateStr, code) {{
   switchDate(dateStr);
 }}
 
+updateTabCounts();
 renderTable();
 </script>
 </body>

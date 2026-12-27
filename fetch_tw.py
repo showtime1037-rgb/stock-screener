@@ -18,44 +18,6 @@ ARCHIVE_PATH = "data/lifecycle_archive.json"
 MAX_HISTORY_DAYS = 250  # 保留約 1 年交易日歷史快照
 MAX_BREAK_DAYS_LIMIT = 20
 
-TRANSLATION_MAP = {
-    "Electronic Technology": "電子科技", "Technology Services": "資訊服務",
-    "Producer Manufacturing": "生產製造", "Process Industries": "加工工業",
-    "Consumer Durables": "耐用消費品", "Non-Energy Minerals": "非能源礦產",
-    "Finance": "金融業", "Retail Trade": "零售業", "Commercial Services": "商業服務",
-    "Transportation": "運輸業", "Health Technology": "醫療科技",
-    "Health Services": "醫療保健服務", "Consumer Non-Durables": "非耐用消費品",
-    "Consumer Services": "消費者服務", "Communications": "通訊傳播",
-    "Utilities": "公用事業", "Distribution Services": "配銷通路",
-    "Industrial Services": "工業服務", "Energy Minerals": "能源礦產",
-    "Miscellaneous": "其他綜合", "Semiconductors": "半導體",
-    "Electronic Components": "電子零組件", "Computer Processing Hardware": "電腦週邊硬體",
-    "Computer Peripherals": "電腦週邊設備", "Electronics Distributors": "電子元件通路",
-    "Electronic Equipment/Instruments": "電子設備儀器", "Telecommunications Equipment": "電信通信設備",
-    "Electrical Products": "電子電工產品", "Industrial Machinery": "工業機械",
-    "Auto Parts: OEM": "汽車零組件", "Motor Vehicles": "汽車車輛",
-    "Packaged Software": "套裝軟體", "Information Technology Services": "資訊技術服務",
-    "Data Processing Services": "數據處理服務", "Major Banks": "金控與主要銀行",
-    "Regional Banks": "商業銀行", "Investment Managers": "投資管理/租賃",
-    "Finance/Rental/Leasing": "租賃金融", "Life/Health Insurance": "人壽保險",
-    "Property/Casualty Insurance": "產物保險", "Medical Specialties": "醫療特殊材料/器材",
-    "Biotechnology": "生物科技", "Pharmaceuticals: Major": "製藥",
-    "Pharmaceuticals: Other": "生技製藥", "Chemicals: Major Diversified": "綜合化學",
-    "Chemicals: Specialty": "特用化學品", "Steel": "鋼鐵工業",
-    "Metal Fabrication": "金屬製品", "Textiles": "紡織工業",
-    "Apparel/Footwear": "製鞋成衣", "Air Freight/Couriers": "航空航運",
-    "Marine Shipping": "航運海運", "Real Estate Development": "營建建材",
-    "Construction Materials": "水泥水泥製品", "Food: Meat/Poultry/Fish": "食品肉品",
-    "Beverages: Non-Alcoholic": "非酒精飲料", "General Merchandise Stores": "綜合零售百貨",
-    "Wholesale Distributors": "貿易百貨通路"
-}
-
-def translate_text(val):
-    if not val or val == "-":
-        return "-"
-    s = str(val).strip()
-    return TRANSLATION_MAP.get(s, s)
-
 STRATEGY_META = {
     "STRONG": {
         "title": "強勢股",
@@ -625,7 +587,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 
     <div class="toolbar">
       <div class="toolbar-left">
-        <input type="text" id="searchInput" placeholder="搜尋當日代號、名稱、產業或標籤..." oninput="renderTable()" />
+        <input type="text" id="searchInput" placeholder="搜尋當日代號、名稱、部門或標籤..." oninput="renderTable()" />
         <select id="statusFilter" onchange="renderTable()">
           <option value="ALL">全部狀態</option>
           <option value="NEW">僅全新 (橘色)</option>
@@ -760,7 +722,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
           if (stFilter === "BREAK" && s.rawStatus !== "BREAK") return false;
           if (q) {{
             const tagStr = (s.tags || []).join(" ");
-            if (!s.code.includes(q) && !s.name.toUpperCase().includes(q) && !s.industry.includes(q) && !s.sector.includes(q) && !tagStr.includes(q)) return false;
+            if (!s.code.includes(q) && !s.name.toUpperCase().includes(q) && !(s.sector || '').toUpperCase().includes(q) && !tagStr.includes(q)) return false;
           }}
           return true;
         }});
@@ -768,7 +730,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
         document.getElementById("strategyDesc").innerText = `總戰情顯示 ${{currentFiltered.length}} 檔｜進榜股價鎖定首次進榜收盤價`;
         thead.innerHTML = `<tr>
           <th>狀態</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th>
-          <th>部門</th><th>產業</th><th>進榜日</th><th>進榜價</th><th>近1月漲跌%</th><th>近1月 RS</th>
+          <th>部門</th><th>進榜日</th><th>進榜價</th><th>近1月漲跌%</th><th>近1月 RS</th>
         </tr>`;
 
         tbody.innerHTML = currentFiltered.map(s => {{
@@ -784,7 +746,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
             <td>${{s.name}}</td>
             <td>${{tagsHtml}}</td>
             <td>${{s.sector}}</td>
-            <td>${{s.industry}}</td>
             <td>${{s.startDate || '-'}}</td>
             <td>${{s.entryPrice ? Number(s.entryPrice).toFixed(2) : '-'}}</td>
             <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
@@ -795,11 +756,11 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
         const meta = DATA.meta[activeTab];
         currentFiltered = (DATA.strategies[activeTab] || []).filter(s => {{
           if (!q) return true;
-          return s.code.includes(q) || s.name.toUpperCase().includes(q) || s.industry.includes(q) || s.sector.includes(q);
+          return s.code.includes(q) || s.name.toUpperCase().includes(q) || (s.sector || '').toUpperCase().includes(q);
         }});
         document.getElementById("strategyDesc").innerText = `${{meta.desc}} ｜ 顯示 ${{currentFiltered.length}} 檔（黃底為前 ${{DATA.histCount}} 交易日未出現的新進榜標的）`;
         thead.innerHTML = `<tr>
-          <th>完整代碼</th><th>名稱</th><th>部門</th><th>產業</th>
+          <th>完整代碼</th><th>名稱</th><th>部門</th>
           <th>近1月漲跌%</th><th>近1月 RS</th>${{meta.hasTurnover ? "<th>成交金額(億)</th>" : ""}}
         </tr>`;
         tbody.innerHTML = currentFiltered.map(s => {{
@@ -809,7 +770,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
             <td><strong>${{s.tv}}</strong></td>
             <td>${{s.name}}</td>
             <td>${{s.sector}}</td>
-            <td>${{s.industry}}</td>
             <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
             <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
             ${{meta.hasTurnover ? `<td>${{s.turnoverYi.toFixed(2)}}</td>` : ""}}
@@ -1039,8 +999,8 @@ def main():
             d = item.get("d") or []
             pure_code = str(d[0]).strip()
             name = str(d[1] or "").strip()
-            sector = translate_text(d[2])
-            industry = translate_text(d[3])
+            sector = str(d[2] or "-").strip()
+            industry = str(d[3] or "-").strip()
             perf_1m = float(d[4] or 0.0)
             exchange = str(d[5] or "TWSE").strip().upper()
             full_ticker = str(item.get("s", "")).strip() if ":" in str(item.get("s", "")) else f"{exchange}:{pure_code}"

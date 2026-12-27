@@ -4,28 +4,6 @@ on:
   schedule:
     # 每天台灣時間 16:30（UTC 08:30）週一至週五自動執行
     - cron: '30 8 * * 1-5'
-  workflow_dispatch: # 允許我們在網頁上手動按按鈕測試
-
-jobs:
-  fetch-data:
-    runs-on: ubuntu-latest
-    steps:
-      - name: 下載專案程式碼
-        uses: actions/checkout@v4
-
-      - name: 安裝 Python 環境
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.11'
-
-      - name: 執行台股資料抓取測試
-        run: python fetch_tw.py
-name: Daily Taiwan Stock Fetch
-
-on:
-  schedule:
-    # 每天台灣時間 16:30（UTC 08:30）週一至週五自動執行
-    - cron: '30 8 * * 1-5'
   workflow_dispatch:
     inputs:
       force_run:

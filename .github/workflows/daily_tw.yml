@@ -26,17 +26,17 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: 執行台股資料抓取並產生網頁
+      - name: 執行台股 4 合 1 選股引擎
         env:
           FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
         run: python fetch_tw.py
 
-      - name: 自動儲存並更新網頁 (docs/index.html)
+      - name: 自動儲存網頁與歷史快照
         run: |
           if [ -f "docs/index.html" ]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add docs/index.html
-            git commit -m "chore: auto update TW stock web page" || echo "No changes to commit"
+            git add docs/index.html data/
+            git commit -m "chore: auto update TW 4-in-1 screener & history" || echo "No changes to commit"
             git push
           fi

@@ -926,7 +926,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       wrapEl.style.display = "block";
     }}
 
-    SNAPSHOT_CACHE[DATA.date] = DATA;
+    SNAPSHOT_CACHE[DATA.date] = JSON.parse(JSON.stringify(DATA));
     renderTabs();
     renderControls();
     renderTable();

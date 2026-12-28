@@ -97,12 +97,6 @@ def fetch_json(url, payload=None, retries=3, timeout=60):
             time.sleep(wait_sec)
     raise last_err
 
-def parse_roc_date(roc_str):
-    s = str(roc_str).strip()
-    if len(s) == 7 and s.isdigit():
-        return f"{int(s[:3]) + 1911}{s[3:]}"
-    return s
-
 def load_json_file(path, default):
     if os.path.exists(path):
         try:
@@ -955,40 +949,39 @@ def main():
         print(f"今日 ({today_str}) 為週末，跳過執行。")
         return
 
-    # 1. 優先嘗試證交所官網即時端點，若被海外機房防火牆擋掉則自動降級為 OpenAPI
+    endpoint = "https://scanner.tradingview.com/taiwan/scan"
+
+    # 改用 TradingView 3 檔權值股時間戳記交叉驗證今日是否開市與更新
+    probe_tickers = ["TWSE:2330", "TWSE:2454", "TWSE:2317"]
     data_date = "UNKNOWN"
-    ts_ms = int(time.time() * 1000)
+    detected_dates = []
     try:
-        twse_res = fetch_json(
-            f"https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json&_={ts_ms}",
-            retries=1,
-            timeout=15
-        )
-        if isinstance(twse_res, dict) and twse_res.get("stat") == "OK":
-            data_date = str(twse_res.get("date", "UNKNOWN")).strip()
+        res_probe = fetch_json(endpoint, {
+            "symbols": {"tickers": probe_tickers},
+            "columns": ["name", "close", "volume", "time"]
+        }, retries=2, timeout=20)
+        for row in (res_probe.get("data") or []):
+            sym = row.get("s", "UNKNOWN")
+            ts = row.get("d", [None, None, None, None])[3]
+            if isinstance(ts, (int, float)) and ts > 0:
+                trade_date = datetime.datetime.fromtimestamp(ts, tz=TW_TZ).strftime("%Y%m%d")
+                detected_dates.append(trade_date)
+                print(f"  🔎 TradingView 探測 {sym} 最新交易日：{trade_date}")
     except Exception as e:
-        print(f"⚠️ 證交所官網 RWD 端點無法讀取（可能受海外 IP 限制），自動切換回 OpenAPI：{e}")
+        print(f"⚠️ TradingView 開市檢查失敗：{e}")
 
-    if data_date == "UNKNOWN":
-        try:
-            twse_raw = fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL", retries=2, timeout=30)
-            if twse_raw:
-                data_date = parse_roc_date(twse_raw[0].get("Date", ""))
-        except Exception as e:
-            print(f"⚠️ 證交所 OpenAPI 也讀取失敗：{e}")
+    if detected_dates:
+        data_date = max(detected_dates)
 
-    print(f"證交所官方最新資料日期：{data_date}（系統今日：{today_str}）")
+    print(f"TradingView 官方最新資料日期：{data_date}（系統今日：{today_str}）")
 
     if not FORCE_RUN and data_date != today_str:
-        print(f"今日 ({today_str}) 台股休市或尚未結算，安全跳過。")
+        print(f"今日 ({today_str}) 台股休市或 TradingView 尚未更新，安全跳過。")
         return
 
-    # 強制執行且系統判斷為平日時，若 OpenAPI 仍卡在舊日期，直接以今日日期存檔（避免誤蓋舊檔）
     if FORCE_RUN and now_tw.weekday() < 5 and data_date != today_str:
-        print(f"ℹ️ 強制執行模式：證交所快取仍顯示 {data_date}，改以系統今日 {today_str} 儲存今日快照。")
+        print(f"ℹ️ 強制執行模式：偵測日期為 {data_date}，改以系統今日 {today_str} 儲存今日快照。")
         data_date = today_str
-
-    endpoint = "https://scanner.tradingview.com/taiwan/scan"
 
     index_perf_1m = 0.0
     try:

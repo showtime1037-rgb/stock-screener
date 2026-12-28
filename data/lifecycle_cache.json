@@ -14,19 +14,18 @@
     "perf1M": 219.42,
     "rs1M": 222.73,
     "close": 176.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "創新高",
       "三線開花",
-      "量大強漲"
+      "創新高",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 160.0,
     "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
@@ -43,18 +42,18 @@
     "perf1M": 167.4,
     "rs1M": 170.71,
     "close": 207.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 221.5,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -71,16 +70,16 @@
     "perf1M": 121.9,
     "rs1M": 125.21,
     "close": 189.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 189.5,
     "initialTags": "強勢股"
   },
@@ -97,18 +96,18 @@
     "perf1M": 116.5,
     "rs1M": 119.81,
     "close": 643.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 688.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -126,17 +125,17 @@
     "perf1M": 116.22,
     "rs1M": 119.53,
     "close": 136.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "三線開花"
+      "三線開花",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 136.0,
     "initialTags": "強勢股, 三線開花"
   },
@@ -153,16 +152,16 @@
     "perf1M": 110.04,
     "rs1M": 113.35,
     "close": 159.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 149.0,
     "initialTags": "強勢股"
   },
@@ -179,16 +178,16 @@
     "perf1M": 95.65,
     "rs1M": 98.97,
     "close": 3825.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 3670.0,
     "initialTags": "強勢股"
   },
@@ -205,16 +204,16 @@
     "perf1M": 85.1,
     "rs1M": 88.41,
     "close": 47.2,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 50.2,
     "initialTags": "強勢股"
   },
@@ -233,18 +232,18 @@
     "perf1M": 76.89,
     "rs1M": 80.2,
     "close": 79.6,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 83.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -263,18 +262,18 @@
     "perf1M": 76.82,
     "rs1M": 80.13,
     "close": 194.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 177.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -291,18 +290,18 @@
     "perf1M": 72.7,
     "rs1M": 76.02,
     "close": 338.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 376.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -319,17 +318,17 @@
     "perf1M": 71.14,
     "rs1M": 74.45,
     "close": 268.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "三線開花"
+      "三線開花",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 281.0,
     "initialTags": "強勢股, 三線開花"
   },
@@ -348,18 +347,18 @@
     "perf1M": 68.59,
     "rs1M": 71.9,
     "close": 78.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 78.9,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -376,18 +375,18 @@
     "perf1M": 67.68,
     "rs1M": 71.0,
     "close": 220.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 245.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -406,19 +405,18 @@
     "perf1M": 63.76,
     "rs1M": 67.07,
     "close": 112.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "創新高",
       "三線開花",
-      "量大強漲"
+      "創新高",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 109.5,
     "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
@@ -435,16 +433,16 @@
     "perf1M": 63.07,
     "rs1M": 66.38,
     "close": 287.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 290.5,
     "initialTags": "強勢股"
   },
@@ -463,18 +461,18 @@
     "perf1M": 61.28,
     "rs1M": 64.59,
     "close": 214.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 208.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -489,20 +487,25 @@
       "三線開花",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "三線開花",
+      "量大強漲"
+    ],
     "perf1M": 60.67,
     "rs1M": 63.98,
     "close": 71.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股"
+      "三線開花",
+      "強勢股",
+      "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 68.1,
     "initialTags": "強勢股"
   },
@@ -519,16 +522,16 @@
     "perf1M": 57.19,
     "rs1M": 60.5,
     "close": 52.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 54.7,
     "initialTags": "強勢股"
   },
@@ -545,16 +548,16 @@
     "perf1M": 57.06,
     "rs1M": 60.37,
     "close": 128.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 130.5,
     "initialTags": "強勢股"
   },
@@ -571,16 +574,16 @@
     "perf1M": 54.33,
     "rs1M": 57.64,
     "close": 25.85,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 27.15,
     "initialTags": "強勢股"
   },
@@ -597,16 +600,16 @@
     "perf1M": 48.23,
     "rs1M": 51.55,
     "close": 73.3,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 69.0,
     "initialTags": "強勢股"
   },
@@ -623,16 +626,16 @@
     "perf1M": 48.1,
     "rs1M": 51.42,
     "close": 35.1,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 35.1,
     "initialTags": "強勢股"
   },
@@ -649,16 +652,16 @@
     "perf1M": 47.75,
     "rs1M": 51.06,
     "close": 164.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 165.5,
     "initialTags": "強勢股"
   },
@@ -674,21 +677,27 @@
       "三線開花",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "創新高",
+      "三線開花",
+      "量大強漲"
+    ],
     "perf1M": 47.4,
     "rs1M": 50.71,
     "close": 38.25,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
+      "創新高",
       "強勢股",
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 34.8,
     "initialTags": "強勢股, 量大強漲"
   },
@@ -705,16 +714,16 @@
     "perf1M": 43.18,
     "rs1M": 46.5,
     "close": 157.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 157.0,
     "initialTags": "強勢股"
   },
@@ -731,16 +740,16 @@
     "perf1M": 42.64,
     "rs1M": 45.96,
     "close": 38.3,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 37.7,
     "initialTags": "強勢股"
   },
@@ -759,19 +768,18 @@
     "perf1M": 40.67,
     "rs1M": 43.98,
     "close": 252.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "創新高",
       "三線開花",
-      "量大強漲"
+      "創新高",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 266.0,
     "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
@@ -788,16 +796,16 @@
     "perf1M": 40.59,
     "rs1M": 43.9,
     "close": 384.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 394.5,
     "initialTags": "強勢股"
   },
@@ -814,18 +822,18 @@
     "perf1M": 39.81,
     "rs1M": 43.12,
     "close": 118.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 131.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -842,16 +850,16 @@
     "perf1M": 38.75,
     "rs1M": 42.07,
     "close": 200.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 208.5,
     "initialTags": "強勢股"
   },
@@ -868,16 +876,16 @@
     "perf1M": 38.68,
     "rs1M": 41.99,
     "close": 94.3,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 94.2,
     "initialTags": "強勢股"
   },
@@ -894,16 +902,16 @@
     "perf1M": 37.07,
     "rs1M": 40.39,
     "close": 806.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 807.0,
     "initialTags": "強勢股"
   },
@@ -920,16 +928,16 @@
     "perf1M": 36.4,
     "rs1M": 39.71,
     "close": 193.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 188.5,
     "initialTags": "強勢股"
   },
@@ -946,16 +954,16 @@
     "perf1M": 34.14,
     "rs1M": 37.45,
     "close": 77.8,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 86.4,
     "initialTags": "強勢股"
   },
@@ -972,16 +980,16 @@
     "perf1M": 34.13,
     "rs1M": 37.45,
     "close": 224.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 214.5,
     "initialTags": "強勢股"
   },
@@ -998,16 +1006,16 @@
     "perf1M": 33.79,
     "rs1M": 37.1,
     "close": 146.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 146.5,
     "initialTags": "強勢股"
   },
@@ -1024,16 +1032,16 @@
     "perf1M": 33.45,
     "rs1M": 36.76,
     "close": 118.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 119.0,
     "initialTags": "強勢股"
   },
@@ -1047,13 +1055,15 @@
       "強勢股",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 33.33,
     "rs1M": 36.65,
     "close": 83.2,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -1061,7 +1071,7 @@
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 83.2,
     "initialTags": "強勢股, 量大強漲"
   },
@@ -1078,16 +1088,16 @@
     "perf1M": 33.33,
     "rs1M": 36.65,
     "close": 178.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 162.0,
     "initialTags": "強勢股"
   },
@@ -1104,16 +1114,16 @@
     "perf1M": 32.94,
     "rs1M": 36.25,
     "close": 67.4,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 71.1,
     "initialTags": "強勢股"
   },
@@ -1130,18 +1140,18 @@
     "perf1M": 32.03,
     "rs1M": 35.34,
     "close": 878.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 871.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -1158,16 +1168,16 @@
     "perf1M": 28.44,
     "rs1M": 31.76,
     "close": 84.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 94.3,
     "initialTags": "強勢股"
   },
@@ -1184,16 +1194,16 @@
     "perf1M": 28.12,
     "rs1M": 31.43,
     "close": 262.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 278.5,
     "initialTags": "強勢股"
   },
@@ -1210,16 +1220,16 @@
     "perf1M": 27.62,
     "rs1M": 30.94,
     "close": 298.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 297.5,
     "initialTags": "強勢股"
   },
@@ -1238,18 +1248,18 @@
     "perf1M": 27.6,
     "rs1M": 30.92,
     "close": 141.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 141.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -1267,17 +1277,17 @@
     "perf1M": 27.54,
     "rs1M": 30.85,
     "close": 132.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "三線開花"
+      "三線開花",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 132.0,
     "initialTags": "強勢股, 三線開花"
   },
@@ -1294,16 +1304,16 @@
     "perf1M": 27.45,
     "rs1M": 30.77,
     "close": 195.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 196.0,
     "initialTags": "強勢股"
   },
@@ -1320,16 +1330,16 @@
     "perf1M": 26.87,
     "rs1M": 30.18,
     "close": 340.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 345.5,
     "initialTags": "強勢股"
   },
@@ -1346,16 +1356,16 @@
     "perf1M": 26.31,
     "rs1M": 29.63,
     "close": 75.85,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 75.85,
     "initialTags": "強勢股"
   },
@@ -1372,16 +1382,16 @@
     "perf1M": 26.28,
     "rs1M": 29.59,
     "close": 49.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 49.75,
     "initialTags": "強勢股"
   },
@@ -1398,18 +1408,18 @@
     "perf1M": 24.35,
     "rs1M": 27.66,
     "close": 214.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 235.5,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -1426,16 +1436,16 @@
     "perf1M": 24.03,
     "rs1M": 27.35,
     "close": 289.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 292.0,
     "initialTags": "強勢股"
   },
@@ -1452,17 +1462,17 @@
     "perf1M": 23.5,
     "rs1M": 26.82,
     "close": 1445.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "三線開花"
+      "三線開花",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 1440.0,
     "initialTags": "強勢股, 三線開花"
   },
@@ -1477,20 +1487,25 @@
       "創新高",
       "三線開花"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
     "perf1M": 23.37,
     "rs1M": 26.69,
     "close": 274.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
+      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 277.5,
     "initialTags": "強勢股"
   },
@@ -1507,16 +1522,16 @@
     "perf1M": 23.22,
     "rs1M": 26.53,
     "close": 67.4,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 73.0,
     "initialTags": "強勢股"
   },
@@ -1533,16 +1548,16 @@
     "perf1M": 22.76,
     "rs1M": 26.07,
     "close": 50.7,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 46.1,
     "initialTags": "強勢股"
   },
@@ -1559,16 +1574,16 @@
     "perf1M": 22.3,
     "rs1M": 25.62,
     "close": 680.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 715.0,
     "initialTags": "強勢股"
   },
@@ -1585,16 +1600,16 @@
     "perf1M": 22.28,
     "rs1M": 25.59,
     "close": 123.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 122.5,
     "initialTags": "強勢股"
   },
@@ -1611,16 +1626,16 @@
     "perf1M": 21.92,
     "rs1M": 25.23,
     "close": 890.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 830.0,
     "initialTags": "強勢股"
   },
@@ -1637,16 +1652,16 @@
     "perf1M": 19.55,
     "rs1M": 22.86,
     "close": 78.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 78.3,
     "initialTags": "強勢股"
   },
@@ -1663,16 +1678,16 @@
     "perf1M": 19.54,
     "rs1M": 22.85,
     "close": 388.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 365.0,
     "initialTags": "強勢股"
   },
@@ -1689,17 +1704,17 @@
     "perf1M": 17.65,
     "rs1M": 20.96,
     "close": 110.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "三線開花"
+      "三線開花",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 117.5,
     "initialTags": "強勢股, 三線開花"
   },
@@ -1716,17 +1731,17 @@
     "perf1M": 17.27,
     "rs1M": 20.58,
     "close": 309.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
-      "三線開花"
+      "三線開花",
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 309.5,
     "initialTags": "強勢股, 三線開花"
   },
@@ -1743,16 +1758,16 @@
     "perf1M": 16.86,
     "rs1M": 20.17,
     "close": 201.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 203.0,
     "initialTags": "強勢股"
   },
@@ -1769,16 +1784,16 @@
     "perf1M": 15.87,
     "rs1M": 19.18,
     "close": 6025.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 6445.0,
     "initialTags": "強勢股"
   },
@@ -1792,20 +1807,23 @@
       "強勢股",
       "三線開花"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "三線開花"
+    ],
     "perf1M": 14.83,
     "rs1M": 18.14,
     "close": 135.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 138.0,
     "initialTags": "強勢股"
   },
@@ -1822,16 +1840,16 @@
     "perf1M": 14.52,
     "rs1M": 17.84,
     "close": 240.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 242.0,
     "initialTags": "強勢股"
   },
@@ -1848,16 +1866,16 @@
     "perf1M": 14.01,
     "rs1M": 17.32,
     "close": 525.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 537.0,
     "initialTags": "強勢股"
   },
@@ -1874,16 +1892,16 @@
     "perf1M": 10.95,
     "rs1M": 14.27,
     "close": 349.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 361.0,
     "initialTags": "強勢股"
   },
@@ -1900,16 +1918,16 @@
     "perf1M": 10.75,
     "rs1M": 14.07,
     "close": 479.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 499.5,
     "initialTags": "強勢股"
   },
@@ -1928,18 +1946,18 @@
     "perf1M": 10.43,
     "rs1M": 13.75,
     "close": 190.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 190.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -1956,16 +1974,16 @@
     "perf1M": 9.1,
     "rs1M": 12.42,
     "close": 89.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 88.9,
     "initialTags": "強勢股"
   },
@@ -1982,16 +2000,16 @@
     "perf1M": 8.8,
     "rs1M": 12.12,
     "close": 65.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 65.5,
     "initialTags": "強勢股"
   },
@@ -2008,16 +2026,16 @@
     "perf1M": 7.98,
     "rs1M": 11.29,
     "close": 203.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 204.0,
     "initialTags": "強勢股"
   },
@@ -2031,20 +2049,23 @@
       "強勢股",
       "三線開花"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "三線開花"
+    ],
     "perf1M": 7.27,
     "rs1M": 10.58,
     "close": 42.8,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 41.9,
     "initialTags": "強勢股"
   },
@@ -2061,16 +2082,16 @@
     "perf1M": 7.25,
     "rs1M": 10.56,
     "close": 444.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 444.0,
     "initialTags": "強勢股"
   },
@@ -2087,16 +2108,16 @@
     "perf1M": 6.77,
     "rs1M": 10.09,
     "close": 49.65,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 48.95,
     "initialTags": "強勢股"
   },
@@ -2113,16 +2134,16 @@
     "perf1M": 6.58,
     "rs1M": 9.9,
     "close": 59.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 60.4,
     "initialTags": "強勢股"
   },
@@ -2136,13 +2157,15 @@
       "強勢股",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 6.06,
     "rs1M": 9.38,
     "close": 89.2,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -2150,7 +2173,7 @@
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 89.2,
     "initialTags": "強勢股, 量大強漲"
   },
@@ -2167,16 +2190,16 @@
     "perf1M": 6.05,
     "rs1M": 9.36,
     "close": 149.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 159.5,
     "initialTags": "強勢股"
   },
@@ -2193,16 +2216,16 @@
     "perf1M": 5.99,
     "rs1M": 9.3,
     "close": 1505.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 1550.0,
     "initialTags": "強勢股"
   },
@@ -2219,16 +2242,16 @@
     "perf1M": 5.49,
     "rs1M": 8.8,
     "close": 46.15,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 46.85,
     "initialTags": "強勢股"
   },
@@ -2245,16 +2268,16 @@
     "perf1M": 4.92,
     "rs1M": 8.23,
     "close": 57.6,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 58.4,
     "initialTags": "強勢股"
   },
@@ -2271,16 +2294,16 @@
     "perf1M": 2.85,
     "rs1M": 6.16,
     "close": 379.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 386.5,
     "initialTags": "強勢股"
   },
@@ -2297,16 +2320,16 @@
     "perf1M": 2.59,
     "rs1M": 5.91,
     "close": 11.48,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 11.39,
     "initialTags": "強勢股"
   },
@@ -2323,16 +2346,16 @@
     "perf1M": 2.48,
     "rs1M": 5.79,
     "close": 103.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 103.0,
     "initialTags": "強勢股"
   },
@@ -2349,16 +2372,16 @@
     "perf1M": 1.92,
     "rs1M": 5.24,
     "close": 795.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 803.0,
     "initialTags": "強勢股"
   },
@@ -2375,16 +2398,16 @@
     "perf1M": 1.83,
     "rs1M": 5.14,
     "close": 111.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 111.5,
     "initialTags": "強勢股"
   },
@@ -2401,16 +2424,16 @@
     "perf1M": 1.59,
     "rs1M": 4.9,
     "close": 5120.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 4925.0,
     "initialTags": "強勢股"
   },
@@ -2427,16 +2450,16 @@
     "perf1M": 1.5,
     "rs1M": 4.82,
     "close": 169.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 170.0,
     "initialTags": "強勢股"
   },
@@ -2453,16 +2476,16 @@
     "perf1M": 1.26,
     "rs1M": 4.58,
     "close": 200.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 200.5,
     "initialTags": "強勢股"
   },
@@ -2481,18 +2504,18 @@
     "perf1M": 0.98,
     "rs1M": 4.29,
     "close": 51.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "強勢股",
+      "三線開花",
       "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 51.5,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -2509,16 +2532,16 @@
     "perf1M": 0.79,
     "rs1M": 4.1,
     "close": 255.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 256.0,
     "initialTags": "強勢股"
   },
@@ -2535,16 +2558,16 @@
     "perf1M": 0.77,
     "rs1M": 4.08,
     "close": 45.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 45.6,
     "initialTags": "強勢股"
   },
@@ -2561,16 +2584,16 @@
     "perf1M": 0.0,
     "rs1M": 3.31,
     "close": 9.64,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 9.64,
     "initialTags": "強勢股"
   },
@@ -2587,16 +2610,16 @@
     "perf1M": -0.3,
     "rs1M": 3.01,
     "close": 49.25,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 49.55,
     "initialTags": "強勢股"
   },
@@ -2613,16 +2636,16 @@
     "perf1M": -0.4,
     "rs1M": 2.91,
     "close": 124.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 125.5,
     "initialTags": "強勢股"
   },
@@ -2639,16 +2662,16 @@
     "perf1M": -1.66,
     "rs1M": 1.65,
     "close": 76.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 77.0,
     "initialTags": "強勢股"
   },
@@ -2665,16 +2688,16 @@
     "perf1M": -4.63,
     "rs1M": -1.31,
     "close": 59.8,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 66.4,
     "initialTags": "強勢股"
   },
@@ -2691,16 +2714,16 @@
     "perf1M": -9.34,
     "rs1M": -6.03,
     "close": 55.3,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 58.6,
     "initialTags": "強勢股"
   },
@@ -2717,16 +2740,16 @@
     "perf1M": -9.6,
     "rs1M": -6.29,
     "close": 136.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 136.5,
     "initialTags": "強勢股"
   },
@@ -2743,16 +2766,16 @@
     "perf1M": -10.68,
     "rs1M": -7.37,
     "close": 104.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 114.5,
     "initialTags": "強勢股"
   },
@@ -2769,16 +2792,16 @@
     "perf1M": -12.92,
     "rs1M": -9.6,
     "close": 104.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 112.0,
     "initialTags": "強勢股"
   },
@@ -2795,16 +2818,16 @@
     "perf1M": -17.2,
     "rs1M": -13.89,
     "close": 38.75,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 42.7,
     "initialTags": "強勢股"
   },
@@ -2822,17 +2845,17 @@
     "perf1M": 139.93,
     "rs1M": 143.24,
     "close": 65.5,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
-      "三線開花"
+      "三線開花",
+      "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 65.5,
     "initialTags": "創新高, 三線開花"
   },
@@ -2846,20 +2869,24 @@
       "創新高",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "創新高",
+      "量大強漲"
+    ],
     "perf1M": 40.38,
     "rs1M": 43.7,
     "close": 58.4,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "創新高",
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 53.5,
     "initialTags": "量大強漲"
   },
@@ -2877,17 +2904,17 @@
     "perf1M": 32.56,
     "rs1M": 35.87,
     "close": 19.95,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
-      "三線開花"
+      "三線開花",
+      "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 19.95,
     "initialTags": "創新高, 三線開花"
   },
@@ -2902,22 +2929,24 @@
       "三線開花",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 32.08,
     "rs1M": 35.4,
     "close": 70.4,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
       "三線開花",
+      "創新高",
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 70.4,
     "initialTags": "創新高, 三線開花, 量大強漲"
   },
@@ -2935,17 +2964,17 @@
     "perf1M": 26.67,
     "rs1M": 29.98,
     "close": 38.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
-      "三線開花"
+      "三線開花",
+      "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 38.0,
     "initialTags": "創新高, 三線開花"
   },
@@ -2963,17 +2992,17 @@
     "perf1M": 13.88,
     "rs1M": 17.19,
     "close": 91.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
-      "三線開花"
+      "三線開花",
+      "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 92.0,
     "initialTags": "創新高, 三線開花"
   },
@@ -2988,22 +3017,24 @@
       "三線開花",
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 12.85,
     "rs1M": 16.17,
     "close": 21.95,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
       "三線開花",
+      "創新高",
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 21.95,
     "initialTags": "創新高, 三線開花, 量大強漲"
   },
@@ -3021,17 +3052,17 @@
     "perf1M": 7.41,
     "rs1M": 10.73,
     "close": 26.8,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "創新高",
-      "三線開花"
+      "三線開花",
+      "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 26.8,
     "initialTags": "創新高, 三線開花"
   },
@@ -3048,16 +3079,16 @@
     "perf1M": 4.17,
     "rs1M": 7.49,
     "close": 15.73,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "維持 2 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "三線開花"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 15.73,
     "initialTags": "三線開花"
   },
@@ -3070,20 +3101,22 @@
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 47.85,
     "rs1M": 51.16,
     "close": 46.35,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 46.35,
     "initialTags": "量大強漲"
   },
@@ -3096,20 +3129,22 @@
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 44.75,
     "rs1M": 48.06,
     "close": 142.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 142.0,
     "initialTags": "量大強漲"
   },
@@ -3122,20 +3157,22 @@
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 41.27,
     "rs1M": 44.59,
     "close": 59.9,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 59.9,
     "initialTags": "量大強漲"
   },
@@ -3148,20 +3185,22 @@
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 25.84,
     "rs1M": 29.15,
     "close": 47.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 47.0,
     "initialTags": "量大強漲"
   },
@@ -3174,20 +3213,22 @@
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 25.77,
     "rs1M": 29.08,
     "close": 12.25,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 12.25,
     "initialTags": "量大強漲"
   },
@@ -3200,20 +3241,22 @@
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [],
+    "brandNewTags": [
+      "量大強漲"
+    ],
     "perf1M": 16.76,
     "rs1M": 20.07,
     "close": 418.0,
-    "statusText": "全新",
-    "rawStatus": "NEW",
-    "maintainDays": 1,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 2,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261224",
+    "lastActiveDate": "20261228",
     "entryPrice": 418.0,
     "initialTags": "量大強漲"
   },
@@ -3228,17 +3271,17 @@
     "perf1M": 71.31,
     "rs1M": 74.14,
     "close": 81.2,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 81.2,
     "initialTags": "強勢股"
   },
@@ -3253,10 +3296,10 @@
     "perf1M": 47.7,
     "rs1M": 50.53,
     "close": 115.5,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股",
@@ -3264,7 +3307,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 115.5,
     "initialTags": "強勢股, 三線開花"
   },
@@ -3279,10 +3322,10 @@
     "perf1M": 46.73,
     "rs1M": 49.57,
     "close": 73.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股",
@@ -3290,7 +3333,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 73.0,
     "initialTags": "強勢股, 三線開花"
   },
@@ -3305,17 +3348,17 @@
     "perf1M": 42.93,
     "rs1M": 45.77,
     "close": 131.5,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 131.5,
     "initialTags": "強勢股"
   },
@@ -3330,17 +3373,17 @@
     "perf1M": 34.77,
     "rs1M": 37.6,
     "close": 531.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 531.0,
     "initialTags": "強勢股"
   },
@@ -3355,17 +3398,17 @@
     "perf1M": 29.2,
     "rs1M": 32.03,
     "close": 50.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 50.0,
     "initialTags": "強勢股"
   },
@@ -3380,17 +3423,17 @@
     "perf1M": 27.33,
     "rs1M": 30.16,
     "close": 41.7,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 41.7,
     "initialTags": "強勢股"
   },
@@ -3405,17 +3448,17 @@
     "perf1M": 24.68,
     "rs1M": 27.52,
     "close": 19.7,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 19.7,
     "initialTags": "強勢股"
   },
@@ -3430,17 +3473,17 @@
     "perf1M": 24.62,
     "rs1M": 27.45,
     "close": 64.8,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 64.8,
     "initialTags": "強勢股"
   },
@@ -3455,17 +3498,17 @@
     "perf1M": 23.7,
     "rs1M": 26.53,
     "close": 73.6,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 73.6,
     "initialTags": "強勢股"
   },
@@ -3480,17 +3523,17 @@
     "perf1M": 17.0,
     "rs1M": 19.83,
     "close": 32.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 32.0,
     "initialTags": "強勢股"
   },
@@ -3505,17 +3548,17 @@
     "perf1M": 15.6,
     "rs1M": 18.43,
     "close": 104.5,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 104.5,
     "initialTags": "強勢股"
   },
@@ -3530,17 +3573,17 @@
     "perf1M": 12.22,
     "rs1M": 15.05,
     "close": 202.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 202.0,
     "initialTags": "強勢股"
   },
@@ -3555,17 +3598,17 @@
     "perf1M": 9.88,
     "rs1M": 12.71,
     "close": 46.15,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 46.15,
     "initialTags": "強勢股"
   },
@@ -3580,17 +3623,17 @@
     "perf1M": 7.45,
     "rs1M": 10.28,
     "close": 62.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 62.0,
     "initialTags": "強勢股"
   },
@@ -3605,17 +3648,17 @@
     "perf1M": 5.76,
     "rs1M": 8.59,
     "close": 82.6,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 82.6,
     "initialTags": "強勢股"
   },
@@ -3630,17 +3673,17 @@
     "perf1M": 5.36,
     "rs1M": 8.2,
     "close": 4125.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 4125.0,
     "initialTags": "強勢股"
   },
@@ -3655,10 +3698,10 @@
     "perf1M": 85.71,
     "rs1M": 88.55,
     "close": 78.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "創新高",
@@ -3666,7 +3709,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 78.0,
     "initialTags": "創新高, 三線開花"
   },
@@ -3681,10 +3724,10 @@
     "perf1M": 37.78,
     "rs1M": 40.61,
     "close": 31.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "創新高",
@@ -3692,7 +3735,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 31.0,
     "initialTags": "創新高, 三線開花"
   },
@@ -3707,10 +3750,10 @@
     "perf1M": 23.12,
     "rs1M": 25.96,
     "close": 19.7,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "創新高",
@@ -3718,7 +3761,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 19.7,
     "initialTags": "創新高, 三線開花"
   },
@@ -3733,10 +3776,10 @@
     "perf1M": 134.04,
     "rs1M": 136.88,
     "close": 33.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "三線開花",
@@ -3744,7 +3787,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 33.0,
     "initialTags": "三線開花, 量大強漲"
   },
@@ -3759,17 +3802,17 @@
     "perf1M": 86.11,
     "rs1M": 88.94,
     "close": 60.3,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "三線開花"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 60.3,
     "initialTags": "三線開花"
   },
@@ -3784,17 +3827,17 @@
     "perf1M": 36.08,
     "rs1M": 38.91,
     "close": 28.1,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "三線開花"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 28.1,
     "initialTags": "三線開花"
   },
@@ -3809,17 +3852,17 @@
     "perf1M": 57.03,
     "rs1M": 59.86,
     "close": 99.4,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 99.4,
     "initialTags": "量大強漲"
   },
@@ -3834,17 +3877,17 @@
     "perf1M": 27.2,
     "rs1M": 30.04,
     "close": 16.6,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 16.6,
     "initialTags": "量大強漲"
   },
@@ -3859,17 +3902,17 @@
     "perf1M": 26.29,
     "rs1M": 29.12,
     "close": 24.5,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 24.5,
     "initialTags": "量大強漲"
   },
@@ -3884,17 +3927,17 @@
     "perf1M": 21.27,
     "rs1M": 24.1,
     "close": 69.0,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 69.0,
     "initialTags": "量大強漲"
   },
@@ -3909,17 +3952,17 @@
     "perf1M": 14.9,
     "rs1M": 17.73,
     "close": 28.15,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 28.15,
     "initialTags": "量大強漲"
   },
@@ -3934,17 +3977,17 @@
     "perf1M": 12.55,
     "rs1M": 15.39,
     "close": 5.29,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 5.29,
     "initialTags": "量大強漲"
   },
@@ -3959,17 +4002,17 @@
     "perf1M": 11.93,
     "rs1M": 14.76,
     "close": 12.2,
-    "statusText": "中斷 1 天",
+    "statusText": "中斷 2 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 1,
+    "breakDays": 2,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261224",
+    "lastProcessedDate": "20261228",
     "entryPrice": 12.2,
     "initialTags": "量大強漲"
   }

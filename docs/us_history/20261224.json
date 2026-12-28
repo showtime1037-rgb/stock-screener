@@ -1,6 +1,6 @@
 {
   "date": "20261224",
-  "updatedAt": "2026-12-27 19:39",
+  "updatedAt": "2026-12-28 20:57",
   "benchmarks": {
     "LARGE": 5.27,
     "SMALL": 1.53
@@ -109,7 +109,7 @@
       "name": "BlackBerry Limited",
       "sector": "Technology Services",
       "industry": "Packaged Software",
-      "marketCapB": 7.64,
+      "marketCapB": 7.63,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -631,7 +631,7 @@
       "name": "Shopify Inc.",
       "sector": "Commercial Services",
       "industry": "Miscellaneous Commercial Services",
-      "marketCapB": 231.19,
+      "marketCapB": 231.02,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -2091,38 +2091,6 @@
       "initialTags": "三線開花"
     },
     {
-      "fullTicker": "NYSE:VNO",
-      "code": "VNO",
-      "name": "Vornado Realty Trust",
-      "sector": "Finance",
-      "industry": "Real Estate Investment Trusts",
-      "marketCapB": 7.12,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "三線開花"
-      ],
-      "brandNewTags": [
-        "三線開花"
-      ],
-      "perf1M": 16.41,
-      "rs1M": 11.14,
-      "close": 38.09,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "三線開花"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 38.09,
-      "initialTags": "三線開花"
-    },
-    {
       "fullTicker": "NYSE:DHT",
       "code": "DHT",
       "name": "DHT Holdings, Inc.",
@@ -2651,38 +2619,6 @@
       "lastActiveDate": "20261224",
       "entryPrice": 33.33,
       "initialTags": "強勢股, 創新高, 三線開花"
-    },
-    {
-      "fullTicker": "NYSE:IRT",
-      "code": "IRT",
-      "name": "Independence Realty Trust, Inc.",
-      "sector": "Finance",
-      "industry": "Real Estate Investment Trusts",
-      "marketCapB": 3.88,
-      "capTier": "SMALL",
-      "capLabel": "小型",
-      "capMoved": "",
-      "tags": [
-        "三線開花"
-      ],
-      "brandNewTags": [
-        "三線開花"
-      ],
-      "perf1M": 11.16,
-      "rs1M": 9.63,
-      "close": 16.04,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "三線開花"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 16.04,
-      "initialTags": "三線開花"
     },
     {
       "fullTicker": "NYSE:THC",
@@ -3221,38 +3157,6 @@
       "initialTags": "三線開花"
     },
     {
-      "fullTicker": "NYSE:GE",
-      "code": "GE",
-      "name": "GE Aerospace",
-      "sector": "Electronic Technology",
-      "industry": "Aerospace & Defense",
-      "marketCapB": 372.13,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "三線開花"
-      ],
-      "brandNewTags": [
-        "三線開花"
-      ],
-      "perf1M": 12.63,
-      "rs1M": 7.36,
-      "close": 360.12,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "三線開花"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 360.12,
-      "initialTags": "三線開花"
-    },
-    {
       "fullTicker": "NYSE:KD",
       "code": "KD",
       "name": "Kyndryl Holdings, Inc.",
@@ -3290,7 +3194,7 @@
       "name": "TC Energy Corporation",
       "sector": "Industrial Services",
       "industry": "Oil & Gas Pipelines",
-      "marketCapB": 71.62,
+      "marketCapB": 71.56,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -3475,6 +3379,38 @@
       "lastActiveDate": "20261224",
       "entryPrice": 226.66,
       "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NYSE:GE",
+      "code": "GE",
+      "name": "GE Aerospace",
+      "sector": "Electronic Technology",
+      "industry": "Aerospace & Defense",
+      "marketCapB": 372.13,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "三線開花"
+      ],
+      "brandNewTags": [
+        "三線開花"
+      ],
+      "perf1M": 11.72,
+      "rs1M": 6.45,
+      "close": 360.12,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "三線開花"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 360.12,
+      "initialTags": "三線開花"
     },
     {
       "fullTicker": "NYSE:GKOS",
@@ -3841,12 +3777,44 @@
       "initialTags": "三線開花"
     },
     {
+      "fullTicker": "NYSE:IRT",
+      "code": "IRT",
+      "name": "Independence Realty Trust, Inc.",
+      "sector": "Finance",
+      "industry": "Real Estate Investment Trusts",
+      "marketCapB": 3.88,
+      "capTier": "SMALL",
+      "capLabel": "小型",
+      "capMoved": "",
+      "tags": [
+        "三線開花"
+      ],
+      "brandNewTags": [
+        "三線開花"
+      ],
+      "perf1M": 6.58,
+      "rs1M": 5.05,
+      "close": 16.04,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "三線開花"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 16.04,
+      "initialTags": "三線開花"
+    },
+    {
       "fullTicker": "NYSE:PBA",
       "code": "PBA",
       "name": "Pembina Pipeline Corp.",
       "sector": "Industrial Services",
       "industry": "Oil & Gas Pipelines",
-      "marketCapB": 30.49,
+      "marketCapB": 30.46,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -4662,12 +4630,44 @@
       "initialTags": "強勢股, 創新高, 三線開花"
     },
     {
+      "fullTicker": "NYSE:VNO",
+      "code": "VNO",
+      "name": "Vornado Realty Trust",
+      "sector": "Finance",
+      "industry": "Real Estate Investment Trusts",
+      "marketCapB": 7.12,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "三線開花"
+      ],
+      "brandNewTags": [
+        "三線開花"
+      ],
+      "perf1M": 8.61,
+      "rs1M": 3.34,
+      "close": 38.09,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "三線開花"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 38.09,
+      "initialTags": "三線開花"
+    },
+    {
       "fullTicker": "NYSE:RCI",
       "code": "RCI",
       "name": "Rogers Communication, Inc.",
       "sector": "Communications",
       "industry": "Wireless Telecommunications",
-      "marketCapB": 20.88,
+      "marketCapB": 20.87,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -5122,38 +5122,6 @@
       "initialTags": "強勢股"
     },
     {
-      "fullTicker": "NASDAQ:FWONK",
-      "code": "FWONK",
-      "name": "Liberty Media Corporation - Series C",
-      "sector": "Consumer Services",
-      "industry": "Casinos/Gaming",
-      "marketCapB": 28.15,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [
-        "強勢股"
-      ],
-      "perf1M": 7.54,
-      "rs1M": 2.27,
-      "close": 112.65,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 112.65,
-      "initialTags": "強勢股"
-    },
-    {
       "fullTicker": "NASDAQ:KOD",
       "code": "KOD",
       "name": "Kodiak Sciences Inc",
@@ -5186,12 +5154,12 @@
       "initialTags": "強勢股"
     },
     {
-      "fullTicker": "NYSE:MSI",
-      "code": "MSI",
-      "name": "Motorola Solutions, Inc.",
-      "sector": "Electronic Technology",
-      "industry": "Telecommunications Equipment",
-      "marketCapB": 94.03,
+      "fullTicker": "NASDAQ:FWONK",
+      "code": "FWONK",
+      "name": "Liberty Media Corporation - Series C",
+      "sector": "Consumer Services",
+      "industry": "Casinos/Gaming",
+      "marketCapB": 28.15,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -5201,9 +5169,9 @@
       "brandNewTags": [
         "強勢股"
       ],
-      "perf1M": 7.51,
-      "rs1M": 2.24,
-      "close": 568.7,
+      "perf1M": 7.54,
+      "rs1M": 2.27,
+      "close": 112.65,
       "statusText": "全新",
       "rawStatus": "NEW",
       "maintainDays": 1,
@@ -5214,7 +5182,7 @@
       ],
       "startDate": "20261224",
       "lastActiveDate": "20261224",
-      "entryPrice": 568.7,
+      "entryPrice": 112.65,
       "initialTags": "強勢股"
     },
     {
@@ -5247,6 +5215,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 34.01,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NYSE:MSI",
+      "code": "MSI",
+      "name": "Motorola Solutions, Inc.",
+      "sector": "Electronic Technology",
+      "industry": "Telecommunications Equipment",
+      "marketCapB": 94.03,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": 7.51,
+      "rs1M": 2.24,
+      "close": 568.7,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 568.7,
       "initialTags": "強勢股"
     },
     {
@@ -5974,7 +5974,7 @@
       "name": "CGI Inc.",
       "sector": "Technology Services",
       "industry": "Information Technology Services",
-      "marketCapB": 17.51,
+      "marketCapB": 17.49,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -6198,7 +6198,7 @@
       "name": "Alcon Inc.",
       "sector": "Health Technology",
       "industry": "Medical Specialties",
-      "marketCapB": 39.16,
+      "marketCapB": 39.17,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -6614,7 +6614,7 @@
       "name": "Teva Pharmaceutical Industries Limited",
       "sector": "Health Technology",
       "industry": "Pharmaceuticals: Generic",
-      "marketCapB": 46.98,
+      "marketCapB": 47.21,
       "capTier": "LARGE",
       "capLabel": "大型",
       "capMoved": "",
@@ -7482,38 +7482,6 @@
       "initialTags": "強勢股"
     },
     {
-      "fullTicker": "NYSE:BDX",
-      "code": "BDX",
-      "name": "Becton, Dickinson and Company",
-      "sector": "Health Technology",
-      "industry": "Medical Specialties",
-      "marketCapB": 57.69,
-      "capTier": "LARGE",
-      "capLabel": "大型",
-      "capMoved": "",
-      "tags": [
-        "強勢股"
-      ],
-      "brandNewTags": [
-        "強勢股"
-      ],
-      "perf1M": -0.86,
-      "rs1M": -6.13,
-      "close": 212.41,
-      "statusText": "全新",
-      "rawStatus": "NEW",
-      "maintainDays": 1,
-      "breakDays": 0,
-      "inCycle": true,
-      "cycleSeenTags": [
-        "強勢股"
-      ],
-      "startDate": "20261224",
-      "lastActiveDate": "20261224",
-      "entryPrice": 212.41,
-      "initialTags": "強勢股"
-    },
-    {
       "fullTicker": "NYSE:A",
       "code": "A",
       "name": "Agilent Technologies, Inc.",
@@ -7543,6 +7511,38 @@
       "startDate": "20261224",
       "lastActiveDate": "20261224",
       "entryPrice": 185.35,
+      "initialTags": "強勢股"
+    },
+    {
+      "fullTicker": "NYSE:BDX",
+      "code": "BDX",
+      "name": "Becton, Dickinson and Company",
+      "sector": "Health Technology",
+      "industry": "Medical Specialties",
+      "marketCapB": 57.69,
+      "capTier": "LARGE",
+      "capLabel": "大型",
+      "capMoved": "",
+      "tags": [
+        "強勢股"
+      ],
+      "brandNewTags": [
+        "強勢股"
+      ],
+      "perf1M": -0.86,
+      "rs1M": -6.13,
+      "close": 212.41,
+      "statusText": "全新",
+      "rawStatus": "NEW",
+      "maintainDays": 1,
+      "breakDays": 0,
+      "inCycle": true,
+      "cycleSeenTags": [
+        "強勢股"
+      ],
+      "startDate": "20261224",
+      "lastActiveDate": "20261224",
+      "entryPrice": 212.41,
       "initialTags": "強勢股"
     },
     {

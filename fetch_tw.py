@@ -1006,7 +1006,7 @@ def main():
             "symbols": {"query": {"types": []}, "tickers": []},
             "columns": meta["columns"],
             "sort": {"sortBy": meta["sortBy"], "sortOrder": "desc"},
-            "range": [0, 150]
+            "range": [0, 750]
         }
         res = fetch_json(endpoint, payload)
         raw_items = res.get("data") or []

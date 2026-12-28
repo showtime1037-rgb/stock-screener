@@ -955,8 +955,13 @@ def main():
         print(f"今日 ({today_str}) 為週末，跳過執行。")
         return
 
-    twse_raw = fetch_json("https://openapi.twse.com.tw/v1/exchangeReport/STOCK_DAY_ALL")
-    data_date = parse_roc_date(twse_raw[0].get("Date", "")) if twse_raw else "UNKNOWN"
+    # 改用證交所官網即時盤後 RWD 端點（加上時間戳記防止快取）
+    ts_ms = int(time.time() * 1000)
+    twse_res = fetch_json(f"https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY_ALL?response=json&_={ts_ms}")
+    if isinstance(twse_res, dict) and twse_res.get("stat") == "OK":
+        data_date = str(twse_res.get("date", "UNKNOWN")).strip()
+    else:
+        data_date = "UNKNOWN"
     print(f"證交所官方最新資料日期：{data_date}（系統今日：{today_str}）")
 
     if not FORCE_RUN and data_date != today_str:

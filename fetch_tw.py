@@ -344,7 +344,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>台股多策略總戰情 | {data_date}</title>
+  <title>台股多空轉折選股系統 | {data_date}</title>
   <style>
     :root {{
       --bg: #f4f6f9;
@@ -404,18 +404,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     .meta {{ color: var(--muted); font-size: 13px; }}
     .legend {{ margin-top: 8px; font-size: 12.5px; color: #444; display: flex; flex-wrap: wrap; gap: 12px; }}
     .dot {{ display: inline-block; width: 12px; height: 12px; border-radius: 3px; vertical-align: middle; margin-right: 4px; border: 1px solid #ccc; }}
-    .tabs {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }}
-    .tab-btn {{
-      padding: 10px 16px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--card);
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      color: var(--text);
-    }}
-    .tab-btn.active {{ background: var(--primary); color: #fff; border-color: var(--primary); }}
     .toolbar {{
       background: var(--card);
       padding: 14px 18px;
@@ -552,7 +540,7 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
   <div class="container">
     <div class="header">
       <div class="header-top">
-        <h1>📈 台股多策略總戰情與 4 合 1 選股室</h1>
+        <h1>📈 台股多空轉折選股系統</h1>
         <div class="header-actions">
           <button class="btn btn-dark" onclick="openHistoryModal()">🔍 個股歷史查詢</button>
           <div class="date-picker">
@@ -576,8 +564,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
         <span><i class="dot" style="background:#f3f3f3;"></i>中斷 N 天（滿 20 天歸檔）</span>
       </div>
     </div>
-
-    <div class="tabs" id="tabs"></div>
 
     <div class="toolbar">
       <div class="toolbar-left">
@@ -639,7 +625,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 
   <script>
     const DATA = {payload_json};
-    const SUB_KEYS = ["STRONG", "NEW_HIGH", "TRIPLE_LINE", "HIGH_VOL"];
     let activeTab = "MASTER";
     let currentFiltered = [];
     let AVAILABLE_DATES = [DATA.date];
@@ -660,46 +645,18 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     }}
 
     function renderTabs() {{
-      const mList = DATA.master || [];
-      const newCnt = mList.filter(x => x.rawStatus === "NEW").length;
-      const addCnt = mList.filter(x => x.rawStatus === "NEW_TAG").length;
-      let html = `<button class="tab-btn ${{activeTab === 'MASTER' ? 'active' : ''}}" onclick="switchTab('MASTER')">
-        🔥 多策略總戰情 · ${{mList.length}} (全新${{newCnt}}/新增${{addCnt}})
-      </button>`;
-      html += SUB_KEYS.map(k => {{
-        const list = DATA.strategies[k] || [];
-        return `<button class="tab-btn ${{activeTab === k ? 'active' : ''}}" onclick="switchTab('${{k}}')">
-          ${{DATA.meta[k].title}} · ${{list.length}}
-        </button>`;
-      }}).join("");
-      document.getElementById("tabs").innerHTML = html;
-    }}
-
-    function switchTab(t) {{
-      activeTab = t;
-      renderTabs();
-      renderControls();
-      renderTable();
+      return;
     }}
 
     function renderControls() {{
       const statusSel = document.getElementById("statusFilter");
       const btnBox = document.getElementById("copyButtons");
-      if (activeTab === "MASTER") {{
-        statusSel.style.display = "inline-block";
-        btnBox.innerHTML = `
-          <button class="btn btn-orange" onclick="copyMaster('NEW')">🟧 複製全新</button>
-          <button class="btn btn-cyan" onclick="copyMaster('HIGHLIGHTS')">🟦 複製全新+新增</button>
-          <button class="btn" onclick="copyMaster('ACTIVE')">📋 複製在榜全部</button>
-        `;
-      }} else {{
-        statusSel.style.display = "none";
-        btnBox.innerHTML = `
-          <button class="btn btn-orange" onclick="copySub(true)">⭐ 複製新進榜 (TV)</button>
-          <button class="btn" onclick="copySub(false)">📋 複製全部 (TV)</button>
-          <button class="btn btn-gray" onclick="copySub(false, false)">🔢 純數字</button>
-        `;
-      }}
+      statusSel.style.display = "inline-block";
+      btnBox.innerHTML = `
+        <button class="btn btn-orange" onclick="copyMaster('NEW')">🟧 複製全新</button>
+        <button class="btn btn-cyan" onclick="copyMaster('HIGHLIGHTS')">🟦 複製全新+新增</button>
+        <button class="btn" onclick="copyMaster('ACTIVE')">📋 複製在榜全部</button>
+      `;
     }}
 
     function renderTable() {{
@@ -707,69 +664,54 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
       const thead = document.getElementById("thead");
       const tbody = document.getElementById("tbody");
 
-      if (activeTab === "MASTER") {{
-        const stFilter = document.getElementById("statusFilter").value;
-        currentFiltered = (DATA.master || []).filter(s => {{
-          if (stFilter === "NEW" && s.rawStatus !== "NEW") return false;
-          if (stFilter === "HIGHLIGHTS" && s.rawStatus !== "NEW" && s.rawStatus !== "NEW_TAG") return false;
-          if (stFilter === "ACTIVE" && s.rawStatus === "BREAK") return false;
-          if (stFilter === "BREAK" && s.rawStatus !== "BREAK") return false;
-          if (q) {{
-            const tagStr = (s.tags || []).join(" ");
-            if (!s.code.includes(q) && !s.name.toUpperCase().includes(q) && !(s.sector || '').toUpperCase().includes(q) && !tagStr.includes(q)) return false;
-          }}
-          return true;
-        }});
+      const stFilter = document.getElementById("statusFilter").value;
+      const mList = DATA.master || [];
+      currentFiltered = mList.filter(s => {{
+        if (stFilter === "NEW" && s.rawStatus !== "NEW") return false;
+        if (stFilter === "HIGHLIGHTS" && s.rawStatus !== "NEW" && s.rawStatus !== "NEW_TAG") return false;
+        if (stFilter === "ACTIVE" && s.rawStatus === "BREAK") return false;
+        if (stFilter === "BREAK" && s.rawStatus !== "BREAK") return false;
+        if (q) {{
+          const tagStr = (s.tags || []).join(" ");
+          if (!s.code.includes(q) && !s.name.toUpperCase().includes(q) && !(s.sector || '').toUpperCase().includes(q) && !tagStr.includes(q)) return false;
+        }}
+        return true;
+      }});
 
-        document.getElementById("strategyDesc").innerText = `總戰情顯示 ${{currentFiltered.length}} 檔｜進榜股價鎖定首次進榜收盤價`;
-        thead.innerHTML = `<tr>
-          <th>狀態</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th>
-          <th>部門</th><th>進榜日</th><th>進榜價</th><th>近1月漲跌%</th><th>近1月 RS</th>
-        </tr>`;
+      const newCnt = mList.filter(x => x.rawStatus === "NEW").length;
+      const addCnt = mList.filter(x => x.rawStatus === "NEW_TAG").length;
+      const cStrong = (DATA.strategies["STRONG"] || []).length;
+      const cNewHigh = (DATA.strategies["NEW_HIGH"] || []).length;
+      const cTriple = (DATA.strategies["TRIPLE_LINE"] || []).length;
+      const cHighVol = (DATA.strategies["HIGH_VOL"] || []).length;
 
-        tbody.innerHTML = currentFiltered.map(s => {{
-          const tagsHtml = (s.tags || []).map(t => {{
-            const isBrandNew = (s.brandNewTags || []).includes(t);
-            return isBrandNew ? `<span class="tag-new">${{t}}</span>` : t;
-          }}).join("、") || "-";
-          const pCls = s.perf1M > 0 ? "pos" : (s.perf1M < 0 ? "neg" : "");
-          const rCls = s.rs1M > 0 ? "pos" : (s.rs1M < 0 ? "neg" : "");
-          return `<tr class="row-${{s.rawStatus}}">
-            <td><span class="status-pill pill-${{s.rawStatus}}">${{s.statusText}}</span></td>
-            <td><strong>${{s.tv}}</strong></td>
-            <td>${{s.name}}</td>
-            <td>${{tagsHtml}}</td>
-            <td>${{s.sector}}</td>
-            <td>${{s.startDate || '-'}}</td>
-            <td>${{s.entryPrice ? Number(s.entryPrice).toFixed(2) : '-'}}</td>
-            <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
-            <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
-          </tr>`;
-        }}).join("");
-      }} else {{
-        const meta = DATA.meta[activeTab];
-        currentFiltered = (DATA.strategies[activeTab] || []).filter(s => {{
-          if (!q) return true;
-          return s.code.includes(q) || s.name.toUpperCase().includes(q) || (s.sector || '').toUpperCase().includes(q);
-        }});
-        document.getElementById("strategyDesc").innerText = `${{meta.desc}} ｜ 顯示 ${{currentFiltered.length}} 檔（黃底為前 ${{DATA.histCount}} 交易日未出現的新進榜標的）`;
-        thead.innerHTML = `<tr>
-          <th>完整代碼</th><th>名稱</th><th>部門</th>
-          <th>近1月漲跌%</th><th>近1月 RS</th>${{meta.hasTurnover ? "<th>成交金額(億)</th>" : ""}}
+      document.getElementById("strategyDesc").innerText =
+        `總名單 ${{mList.length}} 檔(全新 ${{newCnt}} /新增 ${{addCnt}} ) ｜強勢股 ${{cStrong}} / 創新高 ${{cNewHigh}} / 三線開花 ${{cTriple}} / 量大強漲 ${{cHighVol}}`;
+
+      thead.innerHTML = `<tr>
+        <th>狀態</th><th>完整代碼</th><th>名稱</th><th>策略標籤</th>
+        <th>部門</th><th>進榜日</th><th>進榜價</th><th>近1月漲跌%</th><th>近1月 RS</th>
+      </tr>`;
+
+      tbody.innerHTML = currentFiltered.map(s => {{
+        const tagsHtml = (s.tags || []).map(t => {{
+          const isBrandNew = (s.brandNewTags || []).includes(t);
+          return isBrandNew ? `<span class="tag-new">${{t}}</span>` : t;
+        }}).join("、") || "-";
+        const pCls = s.perf1M > 0 ? "pos" : (s.perf1M < 0 ? "neg" : "");
+        const rCls = s.rs1M > 0 ? "pos" : (s.rs1M < 0 ? "neg" : "");
+        return `<tr class="row-${{s.rawStatus}}">
+          <td><span class="status-pill pill-${{s.rawStatus}}">${{s.statusText}}</span></td>
+          <td><strong>${{s.tv}}</strong></td>
+          <td>${{s.name}}</td>
+          <td>${{tagsHtml}}</td>
+          <td>${{s.sector}}</td>
+          <td>${{s.startDate || '-'}}</td>
+          <td>${{s.entryPrice ? Number(s.entryPrice).toFixed(2) : '-'}}</td>
+          <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
+          <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
         </tr>`;
-        tbody.innerHTML = currentFiltered.map(s => {{
-          const pCls = s.perf1M > 0 ? "pos" : (s.perf1M < 0 ? "neg" : "");
-          const rCls = s.rs1M > 0 ? "pos" : (s.rs1M < 0 ? "neg" : "");
-          return `<tr class="${{s.isNew ? 'row-is-new' : ''}}">
-            <td><strong>${{s.tv}}</strong></td>
-            <td>${{s.name}}</td>
-            <td>${{s.sector}}</td>
-            <td class="${{pCls}}">${{s.perf1M >= 0 ? '+' : ''}}${{s.perf1M.toFixed(2)}}%</td>
-            <td class="${{rCls}}">${{s.rs1M >= 0 ? '+' : ''}}${{s.rs1M.toFixed(2)}}</td>
-            ${{meta.hasTurnover ? `<td>${{s.turnoverYi.toFixed(2)}}</td>` : ""}}
-          </tr>`;
-        }}).join("");
-      }}
+      }}).join("");
     }}
 
     function copyText(text, msg) {{
@@ -792,12 +734,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 
       if (!target.length) {{ showToast("目前篩選條件下沒有符合的標的！"); return; }}
       copyText(target.map(s => s.tv).join(","), `✅ 已複製 ${{target.length}} 檔 TradingView 代號！`);
-    }}
-
-    function copySub(onlyNew, withPrefix = true) {{
-      const target = onlyNew ? currentFiltered.filter(s => s.isNew) : currentFiltered;
-      if (!target.length) {{ showToast("沒有符合條件的標的！"); return; }}
-      copyText(target.map(s => withPrefix ? s.tv : s.code).join(","), `✅ 已複製 ${{target.length}} 檔代號！`);
     }}
 
     async function fetchSnapshotCached(dateStr) {{
@@ -833,7 +769,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
         DATA.strategies = snap.strategies || {{}};
         document.getElementById("dateSelect").value = dateStr;
         updateMetaLine();
-        renderTabs();
         renderControls();
         renderTable();
         showToast(`已切換至 ${{snap.date}} 歷史快照`);
@@ -853,7 +788,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
 
     function jumpToDate(dateStr) {{
       closeHistoryModal();
-      activeTab = "MASTER";
       loadHistoryDate(dateStr);
     }}
 
@@ -927,7 +861,6 @@ def generate_html(data_date, index_perf_1m, master_list, results, hist_count, up
     }}
 
     SNAPSHOT_CACHE[DATA.date] = JSON.parse(JSON.stringify(DATA));
-    renderTabs();
     renderControls();
     renderTable();
     initDateMenu();
@@ -943,7 +876,7 @@ def main():
     now_tw = datetime.datetime.now(TW_TZ)
     today_str = now_tw.strftime("%Y%m%d")
     update_time_str = now_tw.strftime("%Y-%m-%d %H:%M")
-    print(f"=== 開始執行台股多策略總戰情 ({today_str} {now_tw.strftime('%H:%M:%S')}) | 強制測試={FORCE_RUN} ===")
+    print(f"=== 開始執行台股多空轉折選股系統 ({today_str} {now_tw.strftime('%H:%M:%S')}) | 強制測試={FORCE_RUN} ===")
 
     if now_tw.weekday() >= 5 and not FORCE_RUN:
         print(f"今日 ({today_str}) 為週末，跳過執行。")
@@ -1006,7 +939,7 @@ def main():
             "symbols": {"query": {"types": []}, "tickers": []},
             "columns": meta["columns"],
             "sort": {"sortBy": meta["sortBy"], "sortOrder": "desc"},
-            "range": [0, 750]
+            "range": [0, 150]
         }
         res = fetch_json(endpoint, payload)
         raw_items = res.get("data") or []

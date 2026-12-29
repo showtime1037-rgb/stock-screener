@@ -1,41 +1,42 @@
 name: Daily US Stock Fetch
 
 on:
-  schedule:
-    # 台灣時間 06:30 = UTC 22:30 (週一至週五美股收盤後執行)
-    - cron: '30 22 * * 1-5'
   workflow_dispatch:
     inputs:
       force_run:
-        description: '強制覆蓋今日快照'
+        description: '週末/非交易日強制測試抓取最新收盤資料'
         required: false
-        default: 'true'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 jobs:
-  fetch_us:
+  fetch-data:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout repository
+      - name: 下載專案程式碼
         uses: actions/checkout@v4
 
-      - name: Set up Python
+      - name: 安裝 Python 環境
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
-      - name: Run US Stock Screener
+      - name: 執行美股 4 合 1 選股引擎
         env:
           FORCE_RUN: ${{ github.event.inputs.force_run || 'false' }}
         run: |
           python fetch_us.py
           python build_stats.py
 
-      - name: Commit and push updated data
+      - name: 自動儲存網頁與歷史快照
         run: |
-          git config --global user.name "github-actions[bot]"
-          git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/ docs/
-          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update US stock screener data" && git push)
+          if [ -f "docs/us.html" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add docs/ data/
+            git commit -m "chore: auto update US 4-in-1 screener & history" || echo "No changes to commit"
+            git push
+          fi

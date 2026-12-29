@@ -1,4 +1,517 @@
 {
+  "TPEX:6865": {
+    "tv": "TPEX:6865",
+    "code": "6865",
+    "name": "偉康科技",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 132.23,
+    "rs1M": 133.24,
+    "close": 63.4,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 65.5,
+    "initialTags": "創新高, 三線開花"
+  },
+  "TWSE:6614": {
+    "tv": "TWSE:6614",
+    "code": "6614",
+    "name": "資拓宏宇",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 76.32,
+    "rs1M": 77.32,
+    "close": 80.4,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 80.4,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6907": {
+    "tv": "TPEX:6907",
+    "code": "6907",
+    "name": "雅特力-KY",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "brandNewTags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "perf1M": 59.02,
+    "rs1M": 60.03,
+    "close": 156.0,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 142.0,
+    "initialTags": "量大強漲"
+  },
+  "TWSE:1536": {
+    "tv": "TWSE:1536",
+    "code": "1536",
+    "name": "和大",
+    "sector": "Consumer Durables",
+    "industry": "Motor Vehicles",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [
+      "強勢股"
+    ],
+    "perf1M": 50.72,
+    "rs1M": 51.72,
+    "close": 47.25,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 46.35,
+    "initialTags": "量大強漲"
+  },
+  "TPEX:3558": {
+    "tv": "TPEX:3558",
+    "code": "3558",
+    "name": "神準",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 41.03,
+    "rs1M": 42.03,
+    "close": 126.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 126.5,
+    "initialTags": "強勢股"
+  },
+  "TPEX:3564": {
+    "tv": "TPEX:3564",
+    "code": "3564",
+    "name": "其陽",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 38.85,
+    "rs1M": 39.86,
+    "close": 60.4,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 60.4,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6221": {
+    "tv": "TPEX:6221",
+    "code": "6221",
+    "name": "晉泰",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 33.97,
+    "rs1M": 34.97,
+    "close": 42.2,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 42.2,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2033": {
+    "tv": "TWSE:2033",
+    "code": "2033",
+    "name": "佳大",
+    "sector": "Producer Manufacturing",
+    "industry": "Metal Fabrication",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花",
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 24.49,
+    "rs1M": 25.5,
+    "close": 85.9,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "創新高",
+      "三線開花",
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 85.9,
+    "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
+  },
+  "TWSE:2332": {
+    "tv": "TWSE:2332",
+    "code": "2332",
+    "name": "友訊",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 19.39,
+    "rs1M": 20.4,
+    "close": 19.7,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 19.7,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6206": {
+    "tv": "TWSE:6206",
+    "code": "6206",
+    "name": "飛捷",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 19.18,
+    "rs1M": 20.18,
+    "close": 130.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 130.5,
+    "initialTags": "強勢股"
+  },
+  "TPEX:3691": {
+    "tv": "TPEX:3691",
+    "code": "3691",
+    "name": "碩禾",
+    "sector": "Utilities",
+    "industry": "Electric Utilities",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 16.36,
+    "rs1M": 17.37,
+    "close": 128.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 128.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3311": {
+    "tv": "TWSE:3311",
+    "code": "3311",
+    "name": "閎暉",
+    "sector": "Producer Manufacturing",
+    "industry": "Miscellaneous Manufacturing",
+    "tags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 14.37,
+    "rs1M": 15.37,
+    "close": 39.8,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 39.8,
+    "initialTags": "強勢股, 量大強漲"
+  },
+  "TPEX:6146": {
+    "tv": "TPEX:6146",
+    "code": "6146",
+    "name": "耕興",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 13.01,
+    "rs1M": 14.02,
+    "close": 221.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 221.5,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6870": {
+    "tv": "TPEX:6870",
+    "code": "6870",
+    "name": "騰雲*",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 11.04,
+    "rs1M": 12.04,
+    "close": 124.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 124.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3035": {
+    "tv": "TWSE:3035",
+    "code": "3035",
+    "name": "智原",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 10.79,
+    "rs1M": 11.79,
+    "close": 190.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 190.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6426": {
+    "tv": "TWSE:6426",
+    "code": "6426",
+    "name": "統新",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 8.81,
+    "rs1M": 9.81,
+    "close": 259.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 259.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:1326": {
+    "tv": "TWSE:1326",
+    "code": "1326",
+    "name": "台化",
+    "sector": "Process Industries",
+    "industry": "Chemicals: Specialty",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 1.28,
+    "rs1M": 2.29,
+    "close": 63.3,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 63.3,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3044": {
+    "tv": "TWSE:3044",
+    "code": "3044",
+    "name": "健鼎",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 1.11,
+    "rs1M": 2.12,
+    "close": 499.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 499.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6505": {
+    "tv": "TWSE:6505",
+    "code": "6505",
+    "name": "台塑化",
+    "sector": "Energy Minerals",
+    "industry": "Oil Refining/Marketing",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": -8.56,
+    "rs1M": -7.55,
+    "close": 78.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 78.0,
+    "initialTags": "強勢股"
+  },
   "TPEX:4174": {
     "tv": "TPEX:4174",
     "code": "4174",
@@ -11,12 +524,12 @@
       "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 219.42,
-    "rs1M": 222.73,
-    "close": 176.0,
-    "statusText": "維持 2 天",
+    "perf1M": 211.25,
+    "rs1M": 212.26,
+    "close": 171.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -25,7 +538,7 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 160.0,
     "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
@@ -39,12 +552,12 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 167.4,
-    "rs1M": 170.71,
-    "close": 207.5,
-    "statusText": "維持 2 天",
+    "perf1M": 193.81,
+    "rs1M": 194.82,
+    "close": 228.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -53,7 +566,7 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 221.5,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -67,19 +580,19 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 121.9,
-    "rs1M": 125.21,
-    "close": 189.5,
-    "statusText": "維持 2 天",
+    "perf1M": 143.56,
+    "rs1M": 144.57,
+    "close": 208.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 189.5,
     "initialTags": "強勢股"
   },
@@ -93,12 +606,12 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 116.5,
-    "rs1M": 119.81,
-    "close": 643.0,
-    "statusText": "維持 2 天",
+    "perf1M": 138.05,
+    "rs1M": 139.05,
+    "close": 707.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -107,7 +620,7 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 688.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
@@ -118,16 +631,15 @@
     "sector": "Technology Services",
     "industry": "Packaged Software",
     "tags": [
-      "強勢股",
-      "三線開花"
+      "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 116.22,
-    "rs1M": 119.53,
-    "close": 136.0,
-    "statusText": "維持 2 天",
+    "perf1M": 137.68,
+    "rs1M": 138.69,
+    "close": 149.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -135,7 +647,7 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 136.0,
     "initialTags": "強勢股, 三線開花"
   },
@@ -149,19 +661,19 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 110.04,
-    "rs1M": 113.35,
-    "close": 159.0,
-    "statusText": "維持 2 天",
+    "perf1M": 118.63,
+    "rs1M": 119.63,
+    "close": 165.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 149.0,
     "initialTags": "強勢股"
   },
@@ -175,19 +687,19 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 95.65,
-    "rs1M": 98.97,
-    "close": 3825.0,
-    "statusText": "維持 2 天",
+    "perf1M": 103.84,
+    "rs1M": 104.84,
+    "close": 3985.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 3670.0,
     "initialTags": "強勢股"
   },
@@ -201,40 +713,38 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 85.1,
-    "rs1M": 88.41,
-    "close": 47.2,
-    "statusText": "維持 2 天",
+    "perf1M": 103.53,
+    "rs1M": 104.54,
+    "close": 51.9,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 50.2,
     "initialTags": "強勢股"
   },
-  "TPEX:8234": {
-    "tv": "TPEX:8234",
-    "code": "8234",
-    "name": "新漢",
-    "sector": "Electronic Technology",
-    "industry": "Computer Processing Hardware",
+  "TPEX:6690": {
+    "tv": "TPEX:6690",
+    "code": "6690",
+    "name": "安碁資訊",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
     "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 76.89,
-    "rs1M": 80.2,
-    "close": 79.6,
-    "statusText": "維持 2 天",
+    "perf1M": 89.8,
+    "rs1M": 90.8,
+    "close": 372.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -243,8 +753,8 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 83.0,
+    "lastActiveDate": "20261229",
+    "entryPrice": 376.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
   "TWSE:6416": {
@@ -259,12 +769,12 @@
       "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 76.82,
-    "rs1M": 80.13,
-    "close": 194.5,
-    "statusText": "維持 2 天",
+    "perf1M": 89.55,
+    "rs1M": 90.55,
+    "close": 208.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -273,26 +783,26 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 177.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
-  "TPEX:6690": {
-    "tv": "TPEX:6690",
-    "code": "6690",
-    "name": "安碁資訊",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
+  "TPEX:8234": {
+    "tv": "TPEX:8234",
+    "code": "8234",
+    "name": "新漢",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 72.7,
-    "rs1M": 76.02,
-    "close": 338.5,
-    "statusText": "維持 2 天",
+    "perf1M": 84.67,
+    "rs1M": 85.67,
+    "close": 83.1,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -301,8 +811,8 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 376.0,
+    "lastActiveDate": "20261229",
+    "entryPrice": 83.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
   "TPEX:6231": {
@@ -315,12 +825,12 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 71.14,
-    "rs1M": 74.45,
-    "close": 268.0,
-    "statusText": "維持 2 天",
+    "perf1M": 83.27,
+    "rs1M": 84.27,
+    "close": 287.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -328,39 +838,9 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 281.0,
     "initialTags": "強勢股, 三線開花"
-  },
-  "TPEX:5212": {
-    "tv": "TPEX:5212",
-    "code": "5212",
-    "name": "凌網",
-    "sector": "Electronic Technology",
-    "industry": "Computer Processing Hardware",
-    "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [],
-    "perf1M": 68.59,
-    "rs1M": 71.9,
-    "close": 78.9,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 78.9,
-    "initialTags": "強勢股, 創新高, 三線開花"
   },
   "TPEX:7714": {
     "tv": "TPEX:7714",
@@ -372,12 +852,12 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 67.68,
-    "rs1M": 71.0,
-    "close": 220.5,
-    "statusText": "維持 2 天",
+    "perf1M": 77.57,
+    "rs1M": 78.57,
+    "close": 233.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -386,39 +866,35 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 245.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
-  "TWSE:5388": {
-    "tv": "TWSE:5388",
-    "code": "5388",
-    "name": "中磊",
+  "TWSE:6166": {
+    "tv": "TWSE:6166",
+    "code": "6166",
+    "name": "凌華",
     "sector": "Electronic Technology",
-    "industry": "Telecommunications Equipment",
+    "industry": "Electronic Equipment/Instruments",
     "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
+      "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 63.76,
-    "rs1M": 67.07,
-    "close": 112.5,
-    "statusText": "維持 2 天",
+    "perf1M": 72.39,
+    "rs1M": 73.4,
+    "close": 140.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "三線開花",
-      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 109.5,
-    "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
+    "lastActiveDate": "20261229",
+    "entryPrice": 130.5,
+    "initialTags": "強勢股"
   },
   "TWSE:4576": {
     "tv": "TWSE:4576",
@@ -430,51 +906,21 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 63.07,
-    "rs1M": 66.38,
-    "close": 287.0,
-    "statusText": "維持 2 天",
+    "perf1M": 71.31,
+    "rs1M": 72.31,
+    "close": 301.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 290.5,
     "initialTags": "強勢股"
-  },
-  "TWSE:3596": {
-    "tv": "TWSE:3596",
-    "code": "3596",
-    "name": "智易",
-    "sector": "Electronic Technology",
-    "industry": "Telecommunications Equipment",
-    "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [],
-    "perf1M": 61.28,
-    "rs1M": 64.59,
-    "close": 214.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 208.0,
-    "initialTags": "強勢股, 創新高, 三線開花"
   },
   "TWSE:4540": {
     "tv": "TWSE:4540",
@@ -488,15 +934,14 @@
       "量大強漲"
     ],
     "brandNewTags": [
-      "三線開花",
       "量大強漲"
     ],
-    "perf1M": 60.67,
-    "rs1M": 63.98,
-    "close": 71.9,
+    "perf1M": 67.82,
+    "rs1M": 68.83,
+    "close": 75.1,
     "statusText": "新增",
     "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -505,7 +950,7 @@
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 68.1,
     "initialTags": "強勢股"
   },
@@ -516,50 +961,59 @@
     "sector": "Electronic Technology",
     "industry": "Computer Communications",
     "tags": [
-      "強勢股"
+      "強勢股",
+      "創新高",
+      "三線開花"
     ],
-    "brandNewTags": [],
-    "perf1M": 57.19,
-    "rs1M": 60.5,
-    "close": 52.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 67.66,
+    "rs1M": 68.67,
+    "close": 56.0,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
+      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 54.7,
     "initialTags": "強勢股"
   },
-  "TWSE:6166": {
-    "tv": "TWSE:6166",
-    "code": "6166",
-    "name": "凌華",
+  "TWSE:5388": {
+    "tv": "TWSE:5388",
+    "code": "5388",
+    "name": "中磊",
     "sector": "Electronic Technology",
-    "industry": "Electronic Equipment/Instruments",
+    "industry": "Telecommunications Equipment",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 57.06,
-    "rs1M": 60.37,
-    "close": 128.0,
-    "statusText": "維持 2 天",
+    "perf1M": 64.48,
+    "rs1M": 65.49,
+    "close": 113.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
+      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 130.5,
-    "initialTags": "強勢股"
+    "lastActiveDate": "20261229",
+    "entryPrice": 109.5,
+    "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
   "TWSE:3051": {
     "tv": "TWSE:3051",
@@ -571,19 +1025,19 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 54.33,
-    "rs1M": 57.64,
-    "close": 25.85,
-    "statusText": "維持 2 天",
+    "perf1M": 60.0,
+    "rs1M": 61.01,
+    "close": 26.8,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 27.15,
     "initialTags": "強勢股"
   },
@@ -594,23 +1048,196 @@
     "sector": "Electronic Technology",
     "industry": "Electronic Components",
     "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 58.75,
+    "rs1M": 59.75,
+    "close": 78.5,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 69.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3596": {
+    "tv": "TWSE:3596",
+    "code": "3596",
+    "name": "智易",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 48.23,
-    "rs1M": 51.55,
-    "close": 73.3,
-    "statusText": "維持 2 天",
+    "perf1M": 57.89,
+    "rs1M": 58.9,
+    "close": 210.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 208.0,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "TWSE:3029": {
+    "tv": "TWSE:3029",
+    "code": "3029",
+    "name": "零壹",
+    "sector": "Electronic Technology",
+    "industry": "Computer Communications",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 53.6,
+    "rs1M": 54.61,
+    "close": 170.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 69.0,
+    "lastActiveDate": "20261229",
+    "entryPrice": 165.5,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6263": {
+    "tv": "TPEX:6263",
+    "code": "6263",
+    "name": "普萊德",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 51.21,
+    "rs1M": 52.22,
+    "close": 218.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 208.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3022": {
+    "tv": "TWSE:3022",
+    "code": "3022",
+    "name": "威強電",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 50.74,
+    "rs1M": 51.74,
+    "close": 102.5,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 94.2,
+    "initialTags": "強勢股"
+  },
+  "TPEX:7767": {
+    "tv": "TPEX:7767",
+    "code": "7767",
+    "name": "仁大資訊",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 47.41,
+    "rs1M": 48.42,
+    "close": 85.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 86.4,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6902": {
+    "tv": "TWSE:6902",
+    "code": "6902",
+    "name": "GOGOLOOK",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "brandNewTags": [
+      "量大強漲"
+    ],
+    "perf1M": 47.03,
+    "rs1M": 48.04,
+    "close": 161.0,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 146.5,
     "initialTags": "強勢股"
   },
   "TPEX:3379": {
@@ -623,165 +1250,47 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 48.1,
-    "rs1M": 51.42,
-    "close": 35.1,
-    "statusText": "維持 2 天",
+    "perf1M": 46.84,
+    "rs1M": 47.84,
+    "close": 34.8,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 35.1,
     "initialTags": "強勢股"
   },
-  "TWSE:3029": {
-    "tv": "TWSE:3029",
-    "code": "3029",
-    "name": "零壹",
-    "sector": "Electronic Technology",
-    "industry": "Computer Communications",
+  "TPEX:8099": {
+    "tv": "TPEX:8099",
+    "code": "8099",
+    "name": "大世科",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 47.75,
-    "rs1M": 51.06,
-    "close": 164.0,
-    "statusText": "維持 2 天",
+    "perf1M": 46.44,
+    "rs1M": 47.45,
+    "close": 195.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 165.5,
+    "lastActiveDate": "20261229",
+    "entryPrice": 162.0,
     "initialTags": "強勢股"
-  },
-  "TPEX:5353": {
-    "tv": "TPEX:5353",
-    "code": "5353",
-    "name": "台林",
-    "sector": "Electronic Technology",
-    "industry": "Telecommunications Equipment",
-    "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花",
-      "量大強漲"
-    ],
-    "brandNewTags": [
-      "創新高",
-      "三線開花",
-      "量大強漲"
-    ],
-    "perf1M": 47.4,
-    "rs1M": 50.71,
-    "close": 38.25,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股",
-      "量大強漲"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 34.8,
-    "initialTags": "強勢股, 量大強漲"
-  },
-  "TWSE:2316": {
-    "tv": "TWSE:2316",
-    "code": "2316",
-    "name": "楠梓電",
-    "sector": "Electronic Technology",
-    "industry": "Electronic Components",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 43.18,
-    "rs1M": 46.5,
-    "close": 157.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 157.0,
-    "initialTags": "強勢股"
-  },
-  "TPEX:3685": {
-    "tv": "TPEX:3685",
-    "code": "3685",
-    "name": "元創精密",
-    "sector": "Producer Manufacturing",
-    "industry": "Auto Parts: OEM",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 42.64,
-    "rs1M": 45.96,
-    "close": 38.3,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 37.7,
-    "initialTags": "強勢股"
-  },
-  "TPEX:6922": {
-    "tv": "TPEX:6922",
-    "code": "6922",
-    "name": "宸曜",
-    "sector": "Electronic Technology",
-    "industry": "Computer Processing Hardware",
-    "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [],
-    "perf1M": 40.67,
-    "rs1M": 43.98,
-    "close": 252.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 266.0,
-    "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
   "TWSE:2049": {
     "tv": "TWSE:2049",
@@ -793,38 +1302,38 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 40.59,
-    "rs1M": 43.9,
-    "close": 384.5,
-    "statusText": "維持 2 天",
+    "perf1M": 45.52,
+    "rs1M": 46.53,
+    "close": 398.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 394.5,
     "initialTags": "強勢股"
   },
-  "TPEX:6752": {
-    "tv": "TPEX:6752",
-    "code": "6752",
-    "name": "叡揚",
-    "sector": "Technology Services",
-    "industry": "Packaged Software",
+  "TPEX:6922": {
+    "tv": "TPEX:6922",
+    "code": "6922",
+    "name": "宸曜",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 39.81,
-    "rs1M": 43.12,
-    "close": 118.0,
-    "statusText": "維持 2 天",
+    "perf1M": 44.85,
+    "rs1M": 45.85,
+    "close": 260.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -833,61 +1342,65 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 131.0,
-    "initialTags": "強勢股, 創新高, 三線開花"
+    "lastActiveDate": "20261229",
+    "entryPrice": 266.0,
+    "initialTags": "強勢股, 創新高, 三線開花, 量大強漲"
   },
-  "TPEX:6263": {
-    "tv": "TPEX:6263",
-    "code": "6263",
-    "name": "普萊德",
-    "sector": "Technology Services",
-    "industry": "Packaged Software",
+  "TPEX:3685": {
+    "tv": "TPEX:3685",
+    "code": "3685",
+    "name": "元創精密",
+    "sector": "Producer Manufacturing",
+    "industry": "Auto Parts: OEM",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 38.75,
-    "rs1M": 42.07,
-    "close": 200.5,
-    "statusText": "維持 2 天",
+    "perf1M": 42.83,
+    "rs1M": 43.84,
+    "close": 38.35,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 208.5,
+    "lastActiveDate": "20261229",
+    "entryPrice": 37.7,
     "initialTags": "強勢股"
   },
-  "TWSE:3022": {
-    "tv": "TWSE:3022",
-    "code": "3022",
-    "name": "威強電",
+  "TPEX:5353": {
+    "tv": "TPEX:5353",
+    "code": "5353",
+    "name": "台林",
     "sector": "Electronic Technology",
-    "industry": "Computer Peripherals",
+    "industry": "Telecommunications Equipment",
     "tags": [
-      "強勢股"
+      "強勢股",
+      "創新高",
+      "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 38.68,
-    "rs1M": 41.99,
-    "close": 94.3,
-    "statusText": "維持 2 天",
+    "perf1M": 42.58,
+    "rs1M": 43.59,
+    "close": 37.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
+      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 94.2,
-    "initialTags": "強勢股"
+    "lastActiveDate": "20261229",
+    "entryPrice": 34.8,
+    "initialTags": "強勢股, 量大強漲"
   },
   "TWSE:2395": {
     "tv": "TWSE:2395",
@@ -896,22 +1409,29 @@
     "sector": "Electronic Technology",
     "industry": "Computer Processing Hardware",
     "tags": [
-      "強勢股"
+      "強勢股",
+      "創新高",
+      "三線開花"
     ],
-    "brandNewTags": [],
-    "perf1M": 37.07,
-    "rs1M": 40.39,
-    "close": 806.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 42.52,
+    "rs1M": 43.52,
+    "close": 838.0,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
+      "三線開花",
+      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 807.0,
     "initialTags": "強勢股"
   },
@@ -925,180 +1445,20 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 36.4,
-    "rs1M": 39.71,
-    "close": 193.0,
-    "statusText": "維持 2 天",
+    "perf1M": 42.05,
+    "rs1M": 43.06,
+    "close": 201.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 188.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:7767": {
-    "tv": "TPEX:7767",
-    "code": "7767",
-    "name": "仁大資訊",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 34.14,
-    "rs1M": 37.45,
-    "close": 77.8,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 86.4,
-    "initialTags": "強勢股"
-  },
-  "TWSE:3036": {
-    "tv": "TWSE:3036",
-    "code": "3036",
-    "name": "文曄",
-    "sector": "Distribution Services",
-    "industry": "Electronics Distributors",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 34.13,
-    "rs1M": 37.45,
-    "close": 224.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 214.5,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6902": {
-    "tv": "TWSE:6902",
-    "code": "6902",
-    "name": "GOGOLOOK",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 33.79,
-    "rs1M": 37.1,
-    "close": 146.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 146.5,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6183": {
-    "tv": "TWSE:6183",
-    "code": "6183",
-    "name": "關貿",
-    "sector": "Technology Services",
-    "industry": "Internet Software/Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 33.45,
-    "rs1M": 36.76,
-    "close": 118.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 119.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:4590": {
-    "tv": "TWSE:4590",
-    "code": "4590",
-    "name": "富田-創",
-    "sector": "Producer Manufacturing",
-    "industry": "Electrical Products",
-    "tags": [
-      "強勢股",
-      "量大強漲"
-    ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
-    "perf1M": 33.33,
-    "rs1M": 36.65,
-    "close": 83.2,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股",
-      "量大強漲"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 83.2,
-    "initialTags": "強勢股, 量大強漲"
-  },
-  "TPEX:8099": {
-    "tv": "TPEX:8099",
-    "code": "8099",
-    "name": "大世科",
-    "sector": "Commercial Services",
-    "industry": "Miscellaneous Commercial Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 33.33,
-    "rs1M": 36.65,
-    "close": 178.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 162.0,
     "initialTags": "強勢股"
   },
   "TPEX:6697": {
@@ -1111,49 +1471,21 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 32.94,
-    "rs1M": 36.25,
-    "close": 67.4,
-    "statusText": "維持 2 天",
+    "perf1M": 41.22,
+    "rs1M": 42.23,
+    "close": 71.6,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 71.1,
     "initialTags": "強勢股"
-  },
-  "TWSE:6526": {
-    "tv": "TWSE:6526",
-    "code": "6526",
-    "name": "達發",
-    "sector": "Electronic Technology",
-    "industry": "Semiconductors",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 32.03,
-    "rs1M": 35.34,
-    "close": 878.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 871.0,
-    "initialTags": "強勢股, 創新高, 三線開花"
   },
   "TWSE:2471": {
     "tv": "TWSE:2471",
@@ -1165,73 +1497,159 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 28.44,
-    "rs1M": 31.76,
-    "close": 84.9,
-    "statusText": "維持 2 天",
+    "perf1M": 38.88,
+    "rs1M": 39.89,
+    "close": 91.8,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 94.3,
     "initialTags": "強勢股"
   },
-  "TWSE:6285": {
-    "tv": "TWSE:6285",
-    "code": "6285",
-    "name": "啟碁",
+  "TWSE:6526": {
+    "tv": "TWSE:6526",
+    "code": "6526",
+    "name": "達發",
     "sector": "Electronic Technology",
-    "industry": "Telecommunications Equipment",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [],
+    "perf1M": 37.74,
+    "rs1M": 38.75,
+    "close": 916.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 871.0,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "TWSE:6183": {
+    "tv": "TWSE:6183",
+    "code": "6183",
+    "name": "關貿",
+    "sector": "Technology Services",
+    "industry": "Internet Software/Services",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 28.12,
-    "rs1M": 31.43,
-    "close": 262.0,
-    "statusText": "維持 2 天",
+    "perf1M": 36.82,
+    "rs1M": 37.83,
+    "close": 121.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 278.5,
+    "lastActiveDate": "20261229",
+    "entryPrice": 119.0,
     "initialTags": "強勢股"
   },
-  "TWSE:2451": {
-    "tv": "TWSE:2451",
-    "code": "2451",
-    "name": "創見",
+  "TPEX:7717": {
+    "tv": "TPEX:7717",
+    "code": "7717",
+    "name": "萊德光電-KY",
     "sector": "Electronic Technology",
-    "industry": "Computer Peripherals",
+    "industry": "Electronic Components",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 27.62,
-    "rs1M": 30.94,
-    "close": 298.0,
-    "statusText": "維持 2 天",
+    "perf1M": 34.53,
+    "rs1M": 35.54,
+    "close": 748.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 297.5,
+    "lastActiveDate": "20261229",
+    "entryPrice": 715.0,
     "initialTags": "強勢股"
+  },
+  "TPEX:6811": {
+    "tv": "TPEX:6811",
+    "code": "6811",
+    "name": "宏碁資訊",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 32.13,
+    "rs1M": 33.14,
+    "close": 294.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 277.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6753": {
+    "tv": "TWSE:6753",
+    "code": "6753",
+    "name": "龍德造船",
+    "sector": "Producer Manufacturing",
+    "industry": "Trucks/Construction/Farm Machinery",
+    "tags": [
+      "強勢股",
+      "三線開花"
+    ],
+    "brandNewTags": [],
+    "perf1M": 31.88,
+    "rs1M": 32.89,
+    "close": 136.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 132.0,
+    "initialTags": "強勢股, 三線開花"
   },
   "TWSE:2254": {
     "tv": "TWSE:2254",
@@ -1245,12 +1663,12 @@
       "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 27.6,
-    "rs1M": 30.92,
-    "close": 141.0,
-    "statusText": "維持 2 天",
+    "perf1M": 30.32,
+    "rs1M": 31.32,
+    "close": 144.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -1259,62 +1677,119 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 141.0,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
-  "TWSE:6753": {
-    "tv": "TWSE:6753",
-    "code": "6753",
-    "name": "龍德造船",
-    "sector": "Producer Manufacturing",
-    "industry": "Trucks/Construction/Farm Machinery",
+  "TWSE:3036": {
+    "tv": "TWSE:3036",
+    "code": "3036",
+    "name": "文曄",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
     "tags": [
-      "強勢股",
-      "三線開花"
+      "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 27.54,
-    "rs1M": 30.85,
-    "close": 132.0,
-    "statusText": "維持 2 天",
+    "perf1M": 30.24,
+    "rs1M": 31.25,
+    "close": 217.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 214.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6285": {
+    "tv": "TWSE:6285",
+    "code": "6285",
+    "name": "啟碁",
+    "sector": "Electronic Technology",
+    "industry": "Telecommunications Equipment",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 29.58,
+    "rs1M": 30.59,
+    "close": 265.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 278.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2451": {
+    "tv": "TWSE:2451",
+    "code": "2451",
+    "name": "創見",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 29.12,
+    "rs1M": 30.13,
+    "close": 301.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 297.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:00875": {
+    "tv": "TWSE:00875",
+    "code": "00875",
+    "name": "國泰網路資安",
+    "sector": "Miscellaneous",
+    "industry": "Investment Trusts/Mutual Funds",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 28.23,
+    "rs1M": 29.23,
+    "close": 77.0,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "三線開花",
+      "創新高",
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 132.0,
-    "initialTags": "強勢股, 三線開花"
-  },
-  "TWSE:4571": {
-    "tv": "TWSE:4571",
-    "code": "4571",
-    "name": "鈞興-KY",
-    "sector": "Producer Manufacturing",
-    "industry": "Industrial Machinery",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 27.45,
-    "rs1M": 30.77,
-    "close": 195.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 196.0,
+    "lastActiveDate": "20261229",
+    "entryPrice": 75.85,
     "initialTags": "強勢股"
   },
   "TPEX:3147": {
@@ -1327,342 +1802,46 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 26.87,
-    "rs1M": 30.18,
-    "close": 340.0,
-    "statusText": "維持 2 天",
+    "perf1M": 27.61,
+    "rs1M": 28.62,
+    "close": 342.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 345.5,
     "initialTags": "強勢股"
   },
-  "TWSE:00875": {
-    "tv": "TWSE:00875",
-    "code": "00875",
-    "name": "國泰網路資安",
-    "sector": "Miscellaneous",
-    "industry": "Investment Trusts/Mutual Funds",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 26.31,
-    "rs1M": 29.63,
-    "close": 75.85,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 75.85,
-    "initialTags": "強勢股"
-  },
-  "TPEX:4561": {
-    "tv": "TPEX:4561",
-    "code": "4561",
-    "name": "健椿",
-    "sector": "Producer Manufacturing",
-    "industry": "Industrial Machinery",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 26.28,
-    "rs1M": 29.59,
-    "close": 49.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 49.75,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6214": {
-    "tv": "TWSE:6214",
-    "code": "6214",
-    "name": "精誠",
-    "sector": "Technology Services",
-    "industry": "Packaged Software",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 24.35,
-    "rs1M": 27.66,
-    "close": 214.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 235.5,
-    "initialTags": "強勢股, 創新高, 三線開花"
-  },
-  "TWSE:1477": {
-    "tv": "TWSE:1477",
-    "code": "1477",
-    "name": "聚陽",
-    "sector": "Consumer Non-Durables",
-    "industry": "Apparel/Footwear",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 24.03,
-    "rs1M": 27.35,
-    "close": 289.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 292.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6446": {
-    "tv": "TWSE:6446",
-    "code": "6446",
-    "name": "藥華藥",
-    "sector": "Health Technology",
-    "industry": "Pharmaceuticals: Major",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 23.5,
-    "rs1M": 26.82,
-    "close": 1445.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 1440.0,
-    "initialTags": "強勢股, 三線開花"
-  },
-  "TPEX:6811": {
-    "tv": "TPEX:6811",
-    "code": "6811",
-    "name": "宏碁資訊",
-    "sector": "Technology Services",
-    "industry": "Data Processing Services",
-    "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [
-      "創新高",
-      "三線開花"
-    ],
-    "perf1M": 23.37,
-    "rs1M": 26.69,
-    "close": 274.5,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 277.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:4147": {
-    "tv": "TPEX:4147",
-    "code": "4147",
-    "name": "中裕",
-    "sector": "Health Technology",
-    "industry": "Biotechnology",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 23.22,
-    "rs1M": 26.53,
-    "close": 67.4,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 73.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:2851": {
-    "tv": "TWSE:2851",
-    "code": "2851",
-    "name": "中再保",
-    "sector": "Finance",
-    "industry": "Multi-Line Insurance",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 22.76,
-    "rs1M": 26.07,
-    "close": 50.7,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 46.1,
-    "initialTags": "強勢股"
-  },
-  "TPEX:7717": {
-    "tv": "TPEX:7717",
-    "code": "7717",
-    "name": "萊德光電-KY",
-    "sector": "Electronic Technology",
-    "industry": "Electronic Components",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 22.3,
-    "rs1M": 25.62,
-    "close": 680.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 715.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:3005": {
-    "tv": "TWSE:3005",
-    "code": "3005",
-    "name": "神基",
-    "sector": "Electronic Technology",
-    "industry": "Computer Processing Hardware",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 22.28,
-    "rs1M": 25.59,
-    "close": 123.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 122.5,
-    "initialTags": "強勢股"
-  },
-  "TWSE:2379": {
-    "tv": "TWSE:2379",
-    "code": "2379",
-    "name": "瑞昱",
+  "TWSE:3443": {
+    "tv": "TWSE:3443",
+    "code": "3443",
+    "name": "創意",
     "sector": "Electronic Technology",
     "industry": "Semiconductors",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 21.92,
-    "rs1M": 25.23,
-    "close": 890.0,
-    "statusText": "維持 2 天",
+    "perf1M": 27.4,
+    "rs1M": 28.41,
+    "close": 6625.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 830.0,
-    "initialTags": "強勢股"
-  },
-  "TPEX:6150": {
-    "tv": "TPEX:6150",
-    "code": "6150",
-    "name": "撼訊",
-    "sector": "Electronic Technology",
-    "industry": "Computer Peripherals",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 19.55,
-    "rs1M": 22.86,
-    "close": 78.9,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 78.3,
+    "lastActiveDate": "20261229",
+    "entryPrice": 6445.0,
     "initialTags": "強勢股"
   },
   "TWSE:2466": {
@@ -1675,20 +1854,291 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 19.54,
-    "rs1M": 22.85,
-    "close": 388.5,
-    "statusText": "維持 2 天",
+    "perf1M": 26.15,
+    "rs1M": 27.16,
+    "close": 410.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 365.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3005": {
+    "tv": "TWSE:3005",
+    "code": "3005",
+    "name": "神基",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 25.74,
+    "rs1M": 26.75,
+    "close": 127.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 122.5,
+    "initialTags": "強勢股"
+  },
+  "TPEX:3105": {
+    "tv": "TPEX:3105",
+    "code": "3105",
+    "name": "穩懋",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 25.3,
+    "rs1M": 26.3,
+    "close": 577.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 537.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6214": {
+    "tv": "TWSE:6214",
+    "code": "6214",
+    "name": "精誠",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 24.93,
+    "rs1M": 25.93,
+    "close": 215.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 235.5,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "TWSE:6446": {
+    "tv": "TWSE:6446",
+    "code": "6446",
+    "name": "藥華藥",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 24.79,
+    "rs1M": 25.79,
+    "close": 1460.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 1440.0,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "TWSE:2379": {
+    "tv": "TWSE:2379",
+    "code": "2379",
+    "name": "瑞昱",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 24.66,
+    "rs1M": 25.66,
+    "close": 910.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 830.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2480": {
+    "tv": "TWSE:2480",
+    "code": "2480",
+    "name": "敦陽科",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [
+      "創新高",
+      "三線開花"
+    ],
+    "perf1M": 22.97,
+    "rs1M": 23.97,
+    "close": 211.5,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 203.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6533": {
+    "tv": "TWSE:6533",
+    "code": "6533",
+    "name": "晶心科",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 22.86,
+    "rs1M": 23.86,
+    "close": 258.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 242.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3023": {
+    "tv": "TWSE:3023",
+    "code": "3023",
+    "name": "信邦",
+    "sector": "Distribution Services",
+    "industry": "Electronics Distributors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 22.77,
+    "rs1M": 23.78,
+    "close": 323.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 309.5,
+    "initialTags": "強勢股, 三線開花"
+  },
+  "TWSE:1477": {
+    "tv": "TWSE:1477",
+    "code": "1477",
+    "name": "聚陽",
+    "sector": "Consumer Non-Durables",
+    "industry": "Apparel/Footwear",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 21.46,
+    "rs1M": 22.47,
+    "close": 283.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 292.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2851": {
+    "tv": "TWSE:2851",
+    "code": "2851",
+    "name": "中再保",
+    "sector": "Finance",
+    "industry": "Multi-Line Insurance",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 19.85,
+    "rs1M": 20.86,
+    "close": 49.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 46.1,
     "initialTags": "強勢股"
   },
   "TWSE:2548": {
@@ -1702,11 +2152,11 @@
     ],
     "brandNewTags": [],
     "perf1M": 17.65,
-    "rs1M": 20.96,
+    "rs1M": 18.65,
     "close": 110.0,
-    "statusText": "維持 2 天",
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -1714,88 +2164,9 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 117.5,
     "initialTags": "強勢股, 三線開花"
-  },
-  "TWSE:3023": {
-    "tv": "TWSE:3023",
-    "code": "3023",
-    "name": "信邦",
-    "sector": "Distribution Services",
-    "industry": "Electronics Distributors",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 17.27,
-    "rs1M": 20.58,
-    "close": 309.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 309.5,
-    "initialTags": "強勢股, 三線開花"
-  },
-  "TWSE:2480": {
-    "tv": "TWSE:2480",
-    "code": "2480",
-    "name": "敦陽科",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 16.86,
-    "rs1M": 20.17,
-    "close": 201.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 203.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:3443": {
-    "tv": "TWSE:3443",
-    "code": "3443",
-    "name": "創意",
-    "sector": "Electronic Technology",
-    "industry": "Semiconductors",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 15.87,
-    "rs1M": 19.18,
-    "close": 6025.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 6445.0,
-    "initialTags": "強勢股"
   },
   "TWSE:9939": {
     "tv": "TWSE:9939",
@@ -1804,18 +2175,15 @@
     "sector": "Process Industries",
     "industry": "Containers/Packaging",
     "tags": [
-      "強勢股",
-      "三線開花"
+      "強勢股"
     ],
-    "brandNewTags": [
-      "三線開花"
-    ],
-    "perf1M": 14.83,
-    "rs1M": 18.14,
-    "close": 135.5,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "brandNewTags": [],
+    "perf1M": 13.56,
+    "rs1M": 14.57,
+    "close": 134.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -1823,328 +2191,8 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 138.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6533": {
-    "tv": "TWSE:6533",
-    "code": "6533",
-    "name": "晶心科",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 14.52,
-    "rs1M": 17.84,
-    "close": 240.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 242.0,
-    "initialTags": "強勢股"
-  },
-  "TPEX:3105": {
-    "tv": "TPEX:3105",
-    "code": "3105",
-    "name": "穩懋",
-    "sector": "Electronic Technology",
-    "industry": "Semiconductors",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 14.01,
-    "rs1M": 17.32,
-    "close": 525.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 537.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6782": {
-    "tv": "TWSE:6782",
-    "code": "6782",
-    "name": "視陽",
-    "sector": "Electronic Technology",
-    "industry": "Electronic Components",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 10.95,
-    "rs1M": 14.27,
-    "close": 349.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 361.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:7799": {
-    "tv": "TWSE:7799",
-    "code": "7799",
-    "name": "禾榮科",
-    "sector": "Commercial Services",
-    "industry": "Miscellaneous Commercial Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 10.75,
-    "rs1M": 14.07,
-    "close": 479.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 499.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:6199": {
-    "tv": "TPEX:6199",
-    "code": "6199",
-    "name": "天品",
-    "sector": "Electronic Technology",
-    "industry": "Computer Peripherals",
-    "tags": [
-      "強勢股",
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [],
-    "perf1M": 10.43,
-    "rs1M": 13.75,
-    "close": 190.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 190.0,
-    "initialTags": "強勢股, 創新高, 三線開花"
-  },
-  "TWSE:2006": {
-    "tv": "TWSE:2006",
-    "code": "2006",
-    "name": "東和鋼鐵",
-    "sector": "Non-Energy Minerals",
-    "industry": "Steel",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 9.1,
-    "rs1M": 12.42,
-    "close": 89.9,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 88.9,
-    "initialTags": "強勢股"
-  },
-  "TPEX:7876": {
-    "tv": "TPEX:7876",
-    "code": "7876",
-    "name": "鼎晉生技",
-    "sector": "Health Technology",
-    "industry": "Biotechnology",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 8.8,
-    "rs1M": 12.12,
-    "close": 65.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 65.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:3227": {
-    "tv": "TPEX:3227",
-    "code": "3227",
-    "name": "原相",
-    "sector": "Electronic Technology",
-    "industry": "Semiconductors",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 7.98,
-    "rs1M": 11.29,
-    "close": 203.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 204.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:1229": {
-    "tv": "TWSE:1229",
-    "code": "1229",
-    "name": "聯華",
-    "sector": "Process Industries",
-    "industry": "Agricultural Commodities/Milling",
-    "tags": [
-      "強勢股",
-      "三線開花"
-    ],
-    "brandNewTags": [
-      "三線開花"
-    ],
-    "perf1M": 7.27,
-    "rs1M": 10.58,
-    "close": 42.8,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 41.9,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6957": {
-    "tv": "TWSE:6957",
-    "code": "6957",
-    "name": "裕慶-KY",
-    "sector": "Producer Manufacturing",
-    "industry": "Office Equipment/Supplies",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 7.25,
-    "rs1M": 10.56,
-    "close": 444.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 444.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:6108": {
-    "tv": "TWSE:6108",
-    "code": "6108",
-    "name": "競國",
-    "sector": "Electronic Technology",
-    "industry": "Electronic Components",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 6.77,
-    "rs1M": 10.09,
-    "close": 49.65,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 48.95,
-    "initialTags": "強勢股"
-  },
-  "TWSE:2609": {
-    "tv": "TWSE:2609",
-    "code": "2609",
-    "name": "陽明",
-    "sector": "Transportation",
-    "industry": "Marine Shipping",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 6.58,
-    "rs1M": 9.9,
-    "close": 59.9,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 60.4,
     "initialTags": "強勢股"
   },
   "TWSE:4938": {
@@ -2160,12 +2208,12 @@
     "brandNewTags": [
       "量大強漲"
     ],
-    "perf1M": 6.06,
-    "rs1M": 9.38,
-    "close": 89.2,
+    "perf1M": 10.82,
+    "rs1M": 11.83,
+    "close": 93.2,
     "statusText": "新增",
     "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -2173,9 +2221,65 @@
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 89.2,
     "initialTags": "強勢股, 量大強漲"
+  },
+  "TPEX:6199": {
+    "tv": "TPEX:6199",
+    "code": "6199",
+    "name": "天品",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [
+      "強勢股",
+      "創新高",
+      "三線開花"
+    ],
+    "brandNewTags": [],
+    "perf1M": 10.72,
+    "rs1M": 11.73,
+    "close": 191.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 190.0,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "TWSE:6782": {
+    "tv": "TWSE:6782",
+    "code": "6782",
+    "name": "視陽",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 10.0,
+    "rs1M": 11.01,
+    "close": 346.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 361.0,
+    "initialTags": "強勢股"
   },
   "TWSE:3715": {
     "tv": "TWSE:3715",
@@ -2187,46 +2291,124 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 6.05,
-    "rs1M": 9.36,
-    "close": 149.0,
-    "statusText": "維持 2 天",
+    "perf1M": 9.96,
+    "rs1M": 10.97,
+    "close": 154.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 159.5,
     "initialTags": "強勢股"
   },
-  "TPEX:3491": {
-    "tv": "TPEX:3491",
-    "code": "3491",
-    "name": "昇達科",
+  "TWSE:3653": {
+    "tv": "TWSE:3653",
+    "code": "3653",
+    "name": "健策",
     "sector": "Electronic Technology",
-    "industry": "Electronic Production Equipment",
+    "industry": "Computer Peripherals",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 5.99,
-    "rs1M": 9.3,
-    "close": 1505.0,
-    "statusText": "維持 2 天",
+    "perf1M": 9.42,
+    "rs1M": 10.43,
+    "close": 5515.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 1550.0,
+    "lastActiveDate": "20261229",
+    "entryPrice": 4925.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6108": {
+    "tv": "TWSE:6108",
+    "code": "6108",
+    "name": "競國",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 9.03,
+    "rs1M": 10.04,
+    "close": 50.7,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 48.95,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2609": {
+    "tv": "TWSE:2609",
+    "code": "2609",
+    "name": "陽明",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 8.54,
+    "rs1M": 9.55,
+    "close": 61.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 60.4,
+    "initialTags": "強勢股"
+  },
+  "TPEX:3227": {
+    "tv": "TPEX:3227",
+    "code": "3227",
+    "name": "原相",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 7.71,
+    "rs1M": 8.72,
+    "close": 202.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 204.0,
     "initialTags": "強勢股"
   },
   "TWSE:2027": {
@@ -2239,19 +2421,19 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 5.49,
-    "rs1M": 8.8,
-    "close": 46.15,
-    "statusText": "維持 2 天",
+    "perf1M": 6.63,
+    "rs1M": 7.63,
+    "close": 46.65,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 46.85,
     "initialTags": "強勢股"
   },
@@ -2265,124 +2447,20 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 4.92,
-    "rs1M": 8.23,
-    "close": 57.6,
-    "statusText": "維持 2 天",
+    "perf1M": 6.01,
+    "rs1M": 7.02,
+    "close": 58.2,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 58.4,
-    "initialTags": "強勢股"
-  },
-  "TWSE:1476": {
-    "tv": "TWSE:1476",
-    "code": "1476",
-    "name": "儒鴻",
-    "sector": "Consumer Non-Durables",
-    "industry": "Apparel/Footwear",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 2.85,
-    "rs1M": 6.16,
-    "close": 379.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 386.5,
-    "initialTags": "強勢股"
-  },
-  "TWSE:00632R": {
-    "tv": "TWSE:00632R",
-    "code": "00632R",
-    "name": "元大台灣50反1",
-    "sector": "Miscellaneous",
-    "industry": "Investment Trusts/Mutual Funds",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 2.59,
-    "rs1M": 5.91,
-    "close": 11.48,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 11.39,
-    "initialTags": "強勢股"
-  },
-  "TWSE:2615": {
-    "tv": "TWSE:2615",
-    "code": "2615",
-    "name": "萬海",
-    "sector": "Transportation",
-    "industry": "Marine Shipping",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 2.48,
-    "rs1M": 5.79,
-    "close": 103.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 103.0,
-    "initialTags": "強勢股"
-  },
-  "TPEX:3293": {
-    "tv": "TPEX:3293",
-    "code": "3293",
-    "name": "鈊象",
-    "sector": "Technology Services",
-    "industry": "Packaged Software",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 1.92,
-    "rs1M": 5.24,
-    "close": 795.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 803.0,
     "initialTags": "強勢股"
   },
   "TPEX:6696": {
@@ -2395,46 +2473,98 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 1.83,
-    "rs1M": 5.14,
-    "close": 111.5,
-    "statusText": "維持 2 天",
+    "perf1M": 5.02,
+    "rs1M": 6.03,
+    "close": 115.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 111.5,
     "initialTags": "強勢股"
   },
-  "TWSE:3653": {
-    "tv": "TWSE:3653",
-    "code": "3653",
-    "name": "健策",
+  "TPEX:3491": {
+    "tv": "TPEX:3491",
+    "code": "3491",
+    "name": "昇達科",
     "sector": "Electronic Technology",
-    "industry": "Computer Peripherals",
+    "industry": "Electronic Production Equipment",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 1.59,
-    "rs1M": 4.9,
-    "close": 5120.0,
-    "statusText": "維持 2 天",
+    "perf1M": 4.93,
+    "rs1M": 5.94,
+    "close": 1490.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 4925.0,
+    "lastActiveDate": "20261229",
+    "entryPrice": 1550.0,
+    "initialTags": "強勢股"
+  },
+  "TPEX:3293": {
+    "tv": "TPEX:3293",
+    "code": "3293",
+    "name": "鈊象",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 4.87,
+    "rs1M": 5.88,
+    "close": 818.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 803.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2615": {
+    "tv": "TWSE:2615",
+    "code": "2615",
+    "name": "萬海",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 4.46,
+    "rs1M": 5.46,
+    "close": 105.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 103.0,
     "initialTags": "強勢股"
   },
   "TWSE:2412": {
@@ -2447,20 +2577,72 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 1.5,
-    "rs1M": 4.82,
-    "close": 169.0,
-    "statusText": "維持 2 天",
+    "perf1M": 3.3,
+    "rs1M": 4.31,
+    "close": 172.0,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 170.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2603": {
+    "tv": "TWSE:2603",
+    "code": "2603",
+    "name": "長榮",
+    "sector": "Transportation",
+    "industry": "Marine Shipping",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 2.96,
+    "rs1M": 3.96,
+    "close": 261.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 256.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:1476": {
+    "tv": "TWSE:1476",
+    "code": "1476",
+    "name": "儒鴻",
+    "sector": "Consumer Non-Durables",
+    "industry": "Apparel/Footwear",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 2.04,
+    "rs1M": 3.04,
+    "close": 376.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 386.5,
     "initialTags": "強勢股"
   },
   "TWSE:2474": {
@@ -2474,19 +2656,97 @@
     ],
     "brandNewTags": [],
     "perf1M": 1.26,
-    "rs1M": 4.58,
+    "rs1M": 2.27,
     "close": 200.5,
-    "statusText": "維持 2 天",
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 200.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:3045": {
+    "tv": "TWSE:3045",
+    "code": "3045",
+    "name": "台灣大",
+    "sector": "Communications",
+    "industry": "Wireless Telecommunications",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 1.2,
+    "rs1M": 2.21,
+    "close": 126.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 125.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2618": {
+    "tv": "TWSE:2618",
+    "code": "2618",
+    "name": "長榮航",
+    "sector": "Transportation",
+    "industry": "Airlines",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 0.99,
+    "rs1M": 1.99,
+    "close": 46.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 45.6,
+    "initialTags": "強勢股"
+  },
+  "TWSE:5876": {
+    "tv": "TWSE:5876",
+    "code": "5876",
+    "name": "上海商銀",
+    "sector": "Finance",
+    "industry": "Regional Banks",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": 0.81,
+    "rs1M": 1.82,
+    "close": 49.8,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 49.55,
     "initialTags": "強勢股"
   },
   "TWSE:00865B": {
@@ -2501,12 +2761,12 @@
       "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 0.98,
-    "rs1M": 4.29,
-    "close": 51.5,
-    "statusText": "維持 2 天",
+    "perf1M": 0.78,
+    "rs1M": 1.79,
+    "close": 51.4,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -2515,138 +2775,34 @@
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 51.5,
     "initialTags": "強勢股, 創新高, 三線開花"
   },
-  "TWSE:2603": {
-    "tv": "TWSE:2603",
-    "code": "2603",
-    "name": "長榮",
-    "sector": "Transportation",
-    "industry": "Marine Shipping",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 0.79,
-    "rs1M": 4.1,
-    "close": 255.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 256.0,
-    "initialTags": "強勢股"
-  },
-  "TWSE:2618": {
-    "tv": "TWSE:2618",
-    "code": "2618",
-    "name": "長榮航",
-    "sector": "Transportation",
-    "industry": "Airlines",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": 0.77,
-    "rs1M": 4.08,
-    "close": 45.9,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 45.6,
-    "initialTags": "強勢股"
-  },
-  "TWSE:00953B": {
-    "tv": "TWSE:00953B",
-    "code": "00953B",
-    "name": "群益優選非投等債",
+  "TWSE:00632R": {
+    "tv": "TWSE:00632R",
+    "code": "00632R",
+    "name": "元大台灣50反1",
     "sector": "Miscellaneous",
     "industry": "Investment Trusts/Mutual Funds",
     "tags": [
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": 0.0,
-    "rs1M": 3.31,
-    "close": 9.64,
-    "statusText": "維持 2 天",
+    "perf1M": -0.63,
+    "rs1M": 0.38,
+    "close": 11.12,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 9.64,
-    "initialTags": "強勢股"
-  },
-  "TWSE:5876": {
-    "tv": "TWSE:5876",
-    "code": "5876",
-    "name": "上海商銀",
-    "sector": "Finance",
-    "industry": "Regional Banks",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": -0.3,
-    "rs1M": 3.01,
-    "close": 49.25,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 49.55,
-    "initialTags": "強勢股"
-  },
-  "TWSE:3045": {
-    "tv": "TWSE:3045",
-    "code": "3045",
-    "name": "台灣大",
-    "sector": "Communications",
-    "industry": "Wireless Telecommunications",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": -0.4,
-    "rs1M": 2.91,
-    "close": 124.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 125.5,
+    "lastActiveDate": "20261229",
+    "entryPrice": 11.39,
     "initialTags": "強勢股"
   },
   "TWSE:1216": {
@@ -2660,18 +2816,18 @@
     ],
     "brandNewTags": [],
     "perf1M": -1.66,
-    "rs1M": 1.65,
+    "rs1M": -0.66,
     "close": 76.9,
-    "statusText": "維持 2 天",
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 77.0,
     "initialTags": "強勢股"
   },
@@ -2685,19 +2841,19 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": -4.63,
-    "rs1M": -1.31,
-    "close": 59.8,
-    "statusText": "維持 2 天",
+    "perf1M": -2.23,
+    "rs1M": -1.23,
+    "close": 61.3,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 66.4,
     "initialTags": "強勢股"
   },
@@ -2711,20 +2867,46 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": -9.34,
-    "rs1M": -6.03,
-    "close": 55.3,
-    "statusText": "維持 2 天",
+    "perf1M": -6.23,
+    "rs1M": -5.22,
+    "close": 57.2,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 58.6,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6925": {
+    "tv": "TPEX:6925",
+    "code": "6925",
+    "name": "意藍",
+    "sector": "Technology Services",
+    "industry": "Data Processing Services",
+    "tags": [
+      "強勢股"
+    ],
+    "brandNewTags": [],
+    "perf1M": -8.97,
+    "rs1M": -7.97,
+    "close": 106.5,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 114.5,
     "initialTags": "強勢股"
   },
   "TPEX:3441": {
@@ -2738,71 +2920,19 @@
     ],
     "brandNewTags": [],
     "perf1M": -9.6,
-    "rs1M": -6.29,
+    "rs1M": -8.6,
     "close": 136.5,
-    "statusText": "維持 2 天",
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 136.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:6925": {
-    "tv": "TPEX:6925",
-    "code": "6925",
-    "name": "意藍",
-    "sector": "Technology Services",
-    "industry": "Data Processing Services",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": -10.68,
-    "rs1M": -7.37,
-    "close": 104.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 114.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:2221": {
-    "tv": "TPEX:2221",
-    "code": "2221",
-    "name": "大甲",
-    "sector": "Non-Energy Minerals",
-    "industry": "Steel",
-    "tags": [
-      "強勢股"
-    ],
-    "brandNewTags": [],
-    "perf1M": -12.92,
-    "rs1M": -9.6,
-    "close": 104.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 112.0,
     "initialTags": "強勢股"
   },
   "TPEX:6148": {
@@ -2815,49 +2945,47 @@
       "強勢股"
     ],
     "brandNewTags": [],
-    "perf1M": -17.2,
-    "rs1M": -13.89,
-    "close": 38.75,
-    "statusText": "維持 2 天",
+    "perf1M": -13.46,
+    "rs1M": -12.46,
+    "close": 40.5,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 42.7,
     "initialTags": "強勢股"
   },
-  "TPEX:6865": {
-    "tv": "TPEX:6865",
-    "code": "6865",
-    "name": "偉康科技",
-    "sector": "Technology Services",
-    "industry": "Data Processing Services",
+  "TWSE:7710": {
+    "tv": "TWSE:7710",
+    "code": "7710",
+    "name": "東擎科技",
+    "sector": "Retail Trade",
+    "industry": "Electronics/Appliance Stores",
     "tags": [
-      "創新高",
-      "三線開花"
+      "創新高"
     ],
     "brandNewTags": [],
-    "perf1M": 139.93,
-    "rs1M": 143.24,
-    "close": 65.5,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "perf1M": 49.17,
+    "rs1M": 50.17,
+    "close": 143.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
-      "三線開花",
       "創新高"
     ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 65.5,
-    "initialTags": "創新高, 三線開花"
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 143.5,
+    "initialTags": "創新高"
   },
   "TPEX:6470": {
     "tv": "TPEX:6470",
@@ -2867,46 +2995,17 @@
     "industry": "Telecommunications Equipment",
     "tags": [
       "創新高",
-      "量大強漲"
-    ],
-    "brandNewTags": [
-      "創新高",
-      "量大強漲"
-    ],
-    "perf1M": 40.38,
-    "rs1M": 43.7,
-    "close": 58.4,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "創新高",
-      "量大強漲"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 53.5,
-    "initialTags": "量大強漲"
-  },
-  "TWSE:2849": {
-    "tv": "TWSE:2849",
-    "code": "2849",
-    "name": "安泰銀",
-    "sector": "Finance",
-    "industry": "Regional Banks",
-    "tags": [
-      "創新高",
       "三線開花"
     ],
-    "brandNewTags": [],
-    "perf1M": 32.56,
-    "rs1M": 35.87,
-    "close": 19.95,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "brandNewTags": [
+      "三線開花"
+    ],
+    "perf1M": 36.3,
+    "rs1M": 37.3,
+    "close": 56.7,
+    "statusText": "新增",
+    "rawStatus": "NEW_TAG",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -2914,9 +3013,9 @@
       "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 19.95,
-    "initialTags": "創新高, 三線開花"
+    "lastActiveDate": "20261229",
+    "entryPrice": 53.5,
+    "initialTags": "量大強漲"
   },
   "TWSE:2397": {
     "tv": "TWSE:2397",
@@ -2926,85 +3025,25 @@
     "industry": "Electronic Components",
     "tags": [
       "創新高",
-      "三線開花",
-      "量大強漲"
+      "三線開花"
     ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
-    "perf1M": 32.08,
-    "rs1M": 35.4,
-    "close": 70.4,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "brandNewTags": [],
+    "perf1M": 33.96,
+    "rs1M": 34.96,
+    "close": 71.4,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "三線開花",
-      "創新高",
-      "量大強漲"
+      "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 70.4,
     "initialTags": "創新高, 三線開花, 量大強漲"
-  },
-  "TPEX:6884": {
-    "tv": "TPEX:6884",
-    "code": "6884",
-    "name": "海柏特",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [],
-    "perf1M": 26.67,
-    "rs1M": 29.98,
-    "close": 38.0,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 38.0,
-    "initialTags": "創新高, 三線開花"
-  },
-  "TPEX:4105": {
-    "tv": "TPEX:4105",
-    "code": "4105",
-    "name": "東洋",
-    "sector": "Health Technology",
-    "industry": "Pharmaceuticals: Major",
-    "tags": [
-      "創新高",
-      "三線開花"
-    ],
-    "brandNewTags": [],
-    "perf1M": 13.88,
-    "rs1M": 17.19,
-    "close": 91.9,
-    "statusText": "維持 2 天",
-    "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 92.0,
-    "initialTags": "創新高, 三線開花"
   },
   "TWSE:9935": {
     "tv": "TWSE:9935",
@@ -3014,47 +3053,15 @@
     "industry": "Home Furnishings",
     "tags": [
       "創新高",
-      "三線開花",
-      "量大強漲"
-    ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
-    "perf1M": 12.85,
-    "rs1M": 16.17,
-    "close": 21.95,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
-    "cycleSeenTags": [
-      "三線開花",
-      "創新高",
-      "量大強漲"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 21.95,
-    "initialTags": "創新高, 三線開花, 量大強漲"
-  },
-  "TWSE:4106": {
-    "tv": "TWSE:4106",
-    "code": "4106",
-    "name": "雃博",
-    "sector": "Health Technology",
-    "industry": "Medical Specialties",
-    "tags": [
-      "創新高",
       "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 7.41,
-    "rs1M": 10.73,
-    "close": 26.8,
-    "statusText": "維持 2 天",
+    "perf1M": 14.4,
+    "rs1M": 15.4,
+    "close": 22.25,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
@@ -3062,9 +3069,88 @@
       "創新高"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 26.8,
-    "initialTags": "創新高, 三線開花"
+    "lastActiveDate": "20261229",
+    "entryPrice": 21.95,
+    "initialTags": "創新高, 三線開花, 量大強漲"
+  },
+  "TPEX:8937": {
+    "tv": "TPEX:8937",
+    "code": "8937",
+    "name": "合騏*",
+    "sector": "Consumer Durables",
+    "industry": "Motor Vehicles",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [],
+    "perf1M": 61.96,
+    "rs1M": 62.97,
+    "close": 33.85,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 33.85,
+    "initialTags": "三線開花"
+  },
+  "TPEX:4744": {
+    "tv": "TPEX:4744",
+    "code": "4744",
+    "name": "皇將",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [],
+    "perf1M": 45.17,
+    "rs1M": 46.17,
+    "close": 34.55,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 34.55,
+    "initialTags": "三線開花"
+  },
+  "TWSE:1229": {
+    "tv": "TWSE:1229",
+    "code": "1229",
+    "name": "聯華",
+    "sector": "Process Industries",
+    "industry": "Agricultural Commodities/Milling",
+    "tags": [
+      "三線開花"
+    ],
+    "brandNewTags": [],
+    "perf1M": 7.77,
+    "rs1M": 8.78,
+    "close": 43.0,
+    "statusText": "維持 3 天",
+    "rawStatus": "MAINTAIN",
+    "maintainDays": 3,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "三線開花",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261229",
+    "entryPrice": 41.9,
+    "initialTags": "強勢股"
   },
   "TWSE:00882": {
     "tv": "TWSE:00882",
@@ -3076,104 +3162,228 @@
       "三線開花"
     ],
     "brandNewTags": [],
-    "perf1M": 4.17,
-    "rs1M": 7.49,
-    "close": 15.73,
-    "statusText": "維持 2 天",
+    "perf1M": 4.9,
+    "rs1M": 5.91,
+    "close": 15.84,
+    "statusText": "維持 3 天",
     "rawStatus": "MAINTAIN",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "三線開花"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 15.73,
     "initialTags": "三線開花"
   },
-  "TWSE:1536": {
-    "tv": "TWSE:1536",
-    "code": "1536",
-    "name": "和大",
-    "sector": "Consumer Durables",
-    "industry": "Motor Vehicles",
+  "TPEX:6733": {
+    "tv": "TPEX:6733",
+    "code": "6733",
+    "name": "博晟生醫",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
-    "perf1M": 47.85,
-    "rs1M": 51.16,
-    "close": 46.35,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "brandNewTags": [],
+    "perf1M": 55.85,
+    "rs1M": 56.86,
+    "close": 29.3,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 46.35,
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 29.3,
     "initialTags": "量大強漲"
   },
-  "TPEX:6907": {
-    "tv": "TPEX:6907",
-    "code": "6907",
-    "name": "雅特力-KY",
+  "TPEX:4721": {
+    "tv": "TPEX:4721",
+    "code": "4721",
+    "name": "美琪瑪",
+    "sector": "Process Industries",
+    "industry": "Chemicals: Specialty",
+    "tags": [
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 18.33,
+    "rs1M": 19.33,
+    "close": 66.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 66.5,
+    "initialTags": "量大強漲"
+  },
+  "TPEX:5483": {
+    "tv": "TPEX:5483",
+    "code": "5483",
+    "name": "中美晶",
     "sector": "Electronic Technology",
     "industry": "Semiconductors",
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
-    "perf1M": 44.75,
-    "rs1M": 48.06,
-    "close": 142.0,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "brandNewTags": [],
+    "perf1M": 16.01,
+    "rs1M": 17.02,
+    "close": 163.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 142.0,
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 163.0,
     "initialTags": "量大強漲"
   },
-  "TPEX:1784": {
-    "tv": "TPEX:1784",
-    "code": "1784",
-    "name": "訊聯",
-    "sector": "Health Technology",
-    "industry": "Biotechnology",
+  "TWSE:2353": {
+    "tv": "TWSE:2353",
+    "code": "2353",
+    "name": "宏碁",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
     "tags": [
       "量大強漲"
     ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
-    "perf1M": 41.27,
-    "rs1M": 44.59,
-    "close": 59.9,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "brandNewTags": [],
+    "perf1M": 12.27,
+    "rs1M": 13.28,
+    "close": 31.1,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261228",
-    "entryPrice": 59.9,
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 31.1,
+    "initialTags": "量大強漲"
+  },
+  "TWSE:3013": {
+    "tv": "TWSE:3013",
+    "code": "3013",
+    "name": "晟銘電",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "tags": [
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 11.53,
+    "rs1M": 12.53,
+    "close": 68.7,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 68.7,
+    "initialTags": "量大強漲"
+  },
+  "TWSE:3014": {
+    "tv": "TWSE:3014",
+    "code": "3014",
+    "name": "聯陽",
+    "sector": "Electronic Technology",
+    "industry": "Semiconductors",
+    "tags": [
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 10.66,
+    "rs1M": 11.66,
+    "close": 135.0,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 135.0,
+    "initialTags": "量大強漲"
+  },
+  "TWSE:2023": {
+    "tv": "TWSE:2023",
+    "code": "2023",
+    "name": "燁輝",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
+    "tags": [
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 5.07,
+    "rs1M": 6.08,
+    "close": 14.5,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 14.5,
+    "initialTags": "量大強漲"
+  },
+  "TWSE:9934": {
+    "tv": "TWSE:9934",
+    "code": "9934",
+    "name": "成霖",
+    "sector": "Producer Manufacturing",
+    "industry": "Building Products",
+    "tags": [
+      "量大強漲"
+    ],
+    "brandNewTags": [],
+    "perf1M": 1.68,
+    "rs1M": 2.68,
+    "close": 9.1,
+    "statusText": "全新",
+    "rawStatus": "NEW",
+    "maintainDays": 1,
+    "breakDays": 0,
+    "inCycle": true,
+    "cycleSeenTags": [
+      "量大強漲"
+    ],
+    "startDate": "20261229",
+    "lastActiveDate": "20261229",
+    "entryPrice": 9.1,
     "initialTags": "量大強漲"
   },
   "TPEX:8431": {
@@ -3188,20 +3398,504 @@
     "brandNewTags": [
       "量大強漲"
     ],
-    "perf1M": 25.84,
-    "rs1M": 29.15,
-    "close": 47.0,
+    "perf1M": 38.42,
+    "rs1M": 39.43,
+    "close": 51.7,
     "statusText": "新增",
     "rawStatus": "NEW_TAG",
-    "maintainDays": 2,
+    "maintainDays": 3,
     "breakDays": 0,
     "inCycle": true,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
-    "lastActiveDate": "20261228",
+    "lastActiveDate": "20261229",
     "entryPrice": 47.0,
+    "initialTags": "量大強漲"
+  },
+  "TPEX:5212": {
+    "tv": "TPEX:5212",
+    "code": "5212",
+    "name": "凌網",
+    "sector": "Electronic Technology",
+    "industry": "Computer Processing Hardware",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 68.59,
+    "rs1M": 71.9,
+    "close": 78.9,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 78.9,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "TWSE:2316": {
+    "tv": "TWSE:2316",
+    "code": "2316",
+    "name": "楠梓電",
+    "sector": "Electronic Technology",
+    "industry": "Electronic Components",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 43.18,
+    "rs1M": 46.5,
+    "close": 157.5,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 157.0,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6752": {
+    "tv": "TPEX:6752",
+    "code": "6752",
+    "name": "叡揚",
+    "sector": "Technology Services",
+    "industry": "Packaged Software",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 39.81,
+    "rs1M": 43.12,
+    "close": 118.0,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高",
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 131.0,
+    "initialTags": "強勢股, 創新高, 三線開花"
+  },
+  "TWSE:4590": {
+    "tv": "TWSE:4590",
+    "code": "4590",
+    "name": "富田-創",
+    "sector": "Producer Manufacturing",
+    "industry": "Electrical Products",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 33.33,
+    "rs1M": 36.65,
+    "close": 83.2,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股",
+      "量大強漲"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 83.2,
+    "initialTags": "強勢股, 量大強漲"
+  },
+  "TWSE:4571": {
+    "tv": "TWSE:4571",
+    "code": "4571",
+    "name": "鈞興-KY",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 27.45,
+    "rs1M": 30.77,
+    "close": 195.0,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 196.0,
+    "initialTags": "強勢股"
+  },
+  "TPEX:4561": {
+    "tv": "TPEX:4561",
+    "code": "4561",
+    "name": "健椿",
+    "sector": "Producer Manufacturing",
+    "industry": "Industrial Machinery",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 26.28,
+    "rs1M": 29.59,
+    "close": 49.5,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 49.75,
+    "initialTags": "強勢股"
+  },
+  "TPEX:4147": {
+    "tv": "TPEX:4147",
+    "code": "4147",
+    "name": "中裕",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 23.22,
+    "rs1M": 26.53,
+    "close": 67.4,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 73.0,
+    "initialTags": "強勢股"
+  },
+  "TPEX:6150": {
+    "tv": "TPEX:6150",
+    "code": "6150",
+    "name": "撼訊",
+    "sector": "Electronic Technology",
+    "industry": "Computer Peripherals",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 19.55,
+    "rs1M": 22.86,
+    "close": 78.9,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 78.3,
+    "initialTags": "強勢股"
+  },
+  "TWSE:7799": {
+    "tv": "TWSE:7799",
+    "code": "7799",
+    "name": "禾榮科",
+    "sector": "Commercial Services",
+    "industry": "Miscellaneous Commercial Services",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 10.75,
+    "rs1M": 14.07,
+    "close": 479.0,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 499.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2006": {
+    "tv": "TWSE:2006",
+    "code": "2006",
+    "name": "東和鋼鐵",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 9.1,
+    "rs1M": 12.42,
+    "close": 89.9,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 88.9,
+    "initialTags": "強勢股"
+  },
+  "TPEX:7876": {
+    "tv": "TPEX:7876",
+    "code": "7876",
+    "name": "鼎晉生技",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 8.8,
+    "rs1M": 12.12,
+    "close": 65.5,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 65.5,
+    "initialTags": "強勢股"
+  },
+  "TWSE:6957": {
+    "tv": "TWSE:6957",
+    "code": "6957",
+    "name": "裕慶-KY",
+    "sector": "Producer Manufacturing",
+    "industry": "Office Equipment/Supplies",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 7.25,
+    "rs1M": 10.56,
+    "close": 444.0,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 444.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:00953B": {
+    "tv": "TWSE:00953B",
+    "code": "00953B",
+    "name": "群益優選非投等債",
+    "sector": "Miscellaneous",
+    "industry": "Investment Trusts/Mutual Funds",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 0.0,
+    "rs1M": 3.31,
+    "close": 9.64,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 9.64,
+    "initialTags": "強勢股"
+  },
+  "TPEX:2221": {
+    "tv": "TPEX:2221",
+    "code": "2221",
+    "name": "大甲",
+    "sector": "Non-Energy Minerals",
+    "industry": "Steel",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": -12.92,
+    "rs1M": -9.6,
+    "close": 104.5,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "強勢股"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 112.0,
+    "initialTags": "強勢股"
+  },
+  "TWSE:2849": {
+    "tv": "TWSE:2849",
+    "code": "2849",
+    "name": "安泰銀",
+    "sector": "Finance",
+    "industry": "Regional Banks",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 32.56,
+    "rs1M": 35.87,
+    "close": 19.95,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 19.95,
+    "initialTags": "創新高, 三線開花"
+  },
+  "TPEX:6884": {
+    "tv": "TPEX:6884",
+    "code": "6884",
+    "name": "海柏特",
+    "sector": "Technology Services",
+    "industry": "Information Technology Services",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 26.67,
+    "rs1M": 29.98,
+    "close": 38.0,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 38.0,
+    "initialTags": "創新高, 三線開花"
+  },
+  "TPEX:4105": {
+    "tv": "TPEX:4105",
+    "code": "4105",
+    "name": "東洋",
+    "sector": "Health Technology",
+    "industry": "Pharmaceuticals: Major",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 13.88,
+    "rs1M": 17.19,
+    "close": 91.9,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 92.0,
+    "initialTags": "創新高, 三線開花"
+  },
+  "TWSE:4106": {
+    "tv": "TWSE:4106",
+    "code": "4106",
+    "name": "雃博",
+    "sector": "Health Technology",
+    "industry": "Medical Specialties",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 7.41,
+    "rs1M": 10.73,
+    "close": 26.8,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "三線開花",
+      "創新高"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 26.8,
+    "initialTags": "創新高, 三線開花"
+  },
+  "TPEX:1784": {
+    "tv": "TPEX:1784",
+    "code": "1784",
+    "name": "訊聯",
+    "sector": "Health Technology",
+    "industry": "Biotechnology",
+    "tags": [],
+    "brandNewTags": [],
+    "perf1M": 41.27,
+    "rs1M": 44.59,
+    "close": 59.9,
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
+    "maintainDays": 2,
+    "breakDays": 1,
+    "inCycle": false,
+    "cycleSeenTags": [
+      "量大強漲"
+    ],
+    "startDate": "20261224",
+    "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
+    "entryPrice": 59.9,
     "initialTags": "量大強漲"
   },
   "TWSE:4108": {
@@ -3210,25 +3904,22 @@
     "name": "懷特",
     "sector": "Health Technology",
     "industry": "Pharmaceuticals: Major",
-    "tags": [
-      "量大強漲"
-    ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
+    "tags": [],
+    "brandNewTags": [],
     "perf1M": 25.77,
     "rs1M": 29.08,
     "close": 12.25,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
     "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
+    "breakDays": 1,
+    "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 12.25,
     "initialTags": "量大強漲"
   },
@@ -3238,52 +3929,24 @@
     "name": "家登",
     "sector": "Producer Manufacturing",
     "industry": "Industrial Machinery",
-    "tags": [
-      "量大強漲"
-    ],
-    "brandNewTags": [
-      "量大強漲"
-    ],
+    "tags": [],
+    "brandNewTags": [],
     "perf1M": 16.76,
     "rs1M": 20.07,
     "close": 418.0,
-    "statusText": "新增",
-    "rawStatus": "NEW_TAG",
+    "statusText": "中斷 1 天",
+    "rawStatus": "BREAK",
     "maintainDays": 2,
-    "breakDays": 0,
-    "inCycle": true,
+    "breakDays": 1,
+    "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 418.0,
     "initialTags": "量大強漲"
-  },
-  "TWSE:6614": {
-    "tv": "TWSE:6614",
-    "code": "6614",
-    "name": "資拓宏宇",
-    "sector": "Technology Services",
-    "industry": "Data Processing Services",
-    "tags": [],
-    "brandNewTags": [],
-    "perf1M": 71.31,
-    "rs1M": 74.14,
-    "close": 81.2,
-    "statusText": "中斷 2 天",
-    "rawStatus": "BREAK",
-    "maintainDays": 1,
-    "breakDays": 2,
-    "inCycle": false,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
-    "entryPrice": 81.2,
-    "initialTags": "強勢股"
   },
   "TPEX:6423": {
     "tv": "TPEX:6423",
@@ -3296,10 +3959,10 @@
     "perf1M": 47.7,
     "rs1M": 50.53,
     "close": 115.5,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股",
@@ -3307,7 +3970,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 115.5,
     "initialTags": "強勢股, 三線開花"
   },
@@ -3322,10 +3985,10 @@
     "perf1M": 46.73,
     "rs1M": 49.57,
     "close": 73.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股",
@@ -3333,59 +3996,9 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 73.0,
     "initialTags": "強勢股, 三線開花"
-  },
-  "TPEX:3558": {
-    "tv": "TPEX:3558",
-    "code": "3558",
-    "name": "神準",
-    "sector": "Electronic Technology",
-    "industry": "Telecommunications Equipment",
-    "tags": [],
-    "brandNewTags": [],
-    "perf1M": 42.93,
-    "rs1M": 45.77,
-    "close": 131.5,
-    "statusText": "中斷 2 天",
-    "rawStatus": "BREAK",
-    "maintainDays": 1,
-    "breakDays": 2,
-    "inCycle": false,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
-    "entryPrice": 131.5,
-    "initialTags": "強勢股"
-  },
-  "TPEX:6870": {
-    "tv": "TPEX:6870",
-    "code": "6870",
-    "name": "騰雲",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [],
-    "brandNewTags": [],
-    "perf1M": 34.77,
-    "rs1M": 37.6,
-    "close": 531.0,
-    "statusText": "中斷 2 天",
-    "rawStatus": "BREAK",
-    "maintainDays": 1,
-    "breakDays": 2,
-    "inCycle": false,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
-    "entryPrice": 531.0,
-    "initialTags": "強勢股"
   },
   "TPEX:3594": {
     "tv": "TPEX:3594",
@@ -3398,68 +4011,18 @@
     "perf1M": 29.2,
     "rs1M": 32.03,
     "close": 50.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 50.0,
-    "initialTags": "強勢股"
-  },
-  "TPEX:6221": {
-    "tv": "TPEX:6221",
-    "code": "6221",
-    "name": "晉泰",
-    "sector": "Technology Services",
-    "industry": "Information Technology Services",
-    "tags": [],
-    "brandNewTags": [],
-    "perf1M": 27.33,
-    "rs1M": 30.16,
-    "close": 41.7,
-    "statusText": "中斷 2 天",
-    "rawStatus": "BREAK",
-    "maintainDays": 1,
-    "breakDays": 2,
-    "inCycle": false,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
-    "entryPrice": 41.7,
-    "initialTags": "強勢股"
-  },
-  "TWSE:2332": {
-    "tv": "TWSE:2332",
-    "code": "2332",
-    "name": "友訊",
-    "sector": "Electronic Technology",
-    "industry": "Computer Peripherals",
-    "tags": [],
-    "brandNewTags": [],
-    "perf1M": 24.68,
-    "rs1M": 27.52,
-    "close": 19.7,
-    "statusText": "中斷 2 天",
-    "rawStatus": "BREAK",
-    "maintainDays": 1,
-    "breakDays": 2,
-    "inCycle": false,
-    "cycleSeenTags": [
-      "強勢股"
-    ],
-    "startDate": "20261224",
-    "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
-    "entryPrice": 19.7,
     "initialTags": "強勢股"
   },
   "TWSE:5203": {
@@ -3473,17 +4036,17 @@
     "perf1M": 24.62,
     "rs1M": 27.45,
     "close": 64.8,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 64.8,
     "initialTags": "強勢股"
   },
@@ -3498,17 +4061,17 @@
     "perf1M": 23.7,
     "rs1M": 26.53,
     "close": 73.6,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 73.6,
     "initialTags": "強勢股"
   },
@@ -3523,17 +4086,17 @@
     "perf1M": 17.0,
     "rs1M": 19.83,
     "close": 32.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 32.0,
     "initialTags": "強勢股"
   },
@@ -3548,17 +4111,17 @@
     "perf1M": 15.6,
     "rs1M": 18.43,
     "close": 104.5,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 104.5,
     "initialTags": "強勢股"
   },
@@ -3573,17 +4136,17 @@
     "perf1M": 12.22,
     "rs1M": 15.05,
     "close": 202.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 202.0,
     "initialTags": "強勢股"
   },
@@ -3598,17 +4161,17 @@
     "perf1M": 9.88,
     "rs1M": 12.71,
     "close": 46.15,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 46.15,
     "initialTags": "強勢股"
   },
@@ -3623,17 +4186,17 @@
     "perf1M": 7.45,
     "rs1M": 10.28,
     "close": 62.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 62.0,
     "initialTags": "強勢股"
   },
@@ -3648,17 +4211,17 @@
     "perf1M": 5.76,
     "rs1M": 8.59,
     "close": 82.6,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 82.6,
     "initialTags": "強勢股"
   },
@@ -3673,17 +4236,17 @@
     "perf1M": 5.36,
     "rs1M": 8.2,
     "close": 4125.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "強勢股"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 4125.0,
     "initialTags": "強勢股"
   },
@@ -3698,10 +4261,10 @@
     "perf1M": 85.71,
     "rs1M": 88.55,
     "close": 78.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "創新高",
@@ -3709,7 +4272,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 78.0,
     "initialTags": "創新高, 三線開花"
   },
@@ -3724,10 +4287,10 @@
     "perf1M": 37.78,
     "rs1M": 40.61,
     "close": 31.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "創新高",
@@ -3735,7 +4298,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 31.0,
     "initialTags": "創新高, 三線開花"
   },
@@ -3750,10 +4313,10 @@
     "perf1M": 23.12,
     "rs1M": 25.96,
     "close": 19.7,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "創新高",
@@ -3761,7 +4324,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 19.7,
     "initialTags": "創新高, 三線開花"
   },
@@ -3776,10 +4339,10 @@
     "perf1M": 134.04,
     "rs1M": 136.88,
     "close": 33.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "三線開花",
@@ -3787,7 +4350,7 @@
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 33.0,
     "initialTags": "三線開花, 量大強漲"
   },
@@ -3802,17 +4365,17 @@
     "perf1M": 86.11,
     "rs1M": 88.94,
     "close": 60.3,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "三線開花"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 60.3,
     "initialTags": "三線開花"
   },
@@ -3827,17 +4390,17 @@
     "perf1M": 36.08,
     "rs1M": 38.91,
     "close": 28.1,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "三線開花"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 28.1,
     "initialTags": "三線開花"
   },
@@ -3852,17 +4415,17 @@
     "perf1M": 57.03,
     "rs1M": 59.86,
     "close": 99.4,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 99.4,
     "initialTags": "量大強漲"
   },
@@ -3877,17 +4440,17 @@
     "perf1M": 27.2,
     "rs1M": 30.04,
     "close": 16.6,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 16.6,
     "initialTags": "量大強漲"
   },
@@ -3902,17 +4465,17 @@
     "perf1M": 26.29,
     "rs1M": 29.12,
     "close": 24.5,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 24.5,
     "initialTags": "量大強漲"
   },
@@ -3927,17 +4490,17 @@
     "perf1M": 21.27,
     "rs1M": 24.1,
     "close": 69.0,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 69.0,
     "initialTags": "量大強漲"
   },
@@ -3952,17 +4515,17 @@
     "perf1M": 14.9,
     "rs1M": 17.73,
     "close": 28.15,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 28.15,
     "initialTags": "量大強漲"
   },
@@ -3977,17 +4540,17 @@
     "perf1M": 12.55,
     "rs1M": 15.39,
     "close": 5.29,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 5.29,
     "initialTags": "量大強漲"
   },
@@ -4002,17 +4565,17 @@
     "perf1M": 11.93,
     "rs1M": 14.76,
     "close": 12.2,
-    "statusText": "中斷 2 天",
+    "statusText": "中斷 3 天",
     "rawStatus": "BREAK",
     "maintainDays": 1,
-    "breakDays": 2,
+    "breakDays": 3,
     "inCycle": false,
     "cycleSeenTags": [
       "量大強漲"
     ],
     "startDate": "20261224",
     "lastActiveDate": "20261224",
-    "lastProcessedDate": "20261228",
+    "lastProcessedDate": "20261229",
     "entryPrice": 12.2,
     "initialTags": "量大強漲"
   }

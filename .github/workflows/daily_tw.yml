@@ -1,15 +1,13 @@
 name: Daily Taiwan Stock Fetch
 
 on:
-  schedule:
-    - cron: '30 8 * * 1-5'
   workflow_dispatch:
     inputs:
       force_run:
         description: '週末/非交易日強制測試抓取最新收盤資料'
         required: false
         type: boolean
-        default: true
+        default: false
 
 permissions:
   contents: write

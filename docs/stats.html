@@ -17,12 +17,17 @@
     box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 14px;
     display: flex; flex-wrap: wrap; align-items: center; gap: 16px;
   }
-  .filter-group { display: flex; align-items: center; gap: 8px; position: relative; }
+  .filter-group { display: flex; align-items: center; gap: 8px; position: relative; flex-wrap: wrap; }
   .filter-label { font-size: 13px; color: #5f6368; font-weight: 700; white-space: nowrap; }
   .filter-select {
     padding: 8px 12px; border: 1px solid #dadce0; border-radius: 8px;
     font-size: 13.5px; font-weight: 600; background: #fff; color: #202124; cursor: pointer; min-width: 170px;
   }
+  .btn-clear-date {
+    padding: 7px 11px; border: 1px solid #dadce0; border-radius: 8px;
+    background: #f8f9fa; color: #3c4043; font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }
+  .btn-clear-date:hover { background: #e8f0fe; border-color: #1a73e8; color: #1a73e8; }
 
   /* 多選下拉選單 (部門別) */
   .multi-select { position: relative; min-width: 200px; }
@@ -82,10 +87,10 @@
   <!-- 第一層：標題與更新時間 -->
   <div class="header-card">
     <h1 class="header-title">📊 股價生命週期數據統計中心</h1>
-    <div class="meta-line">彙整各市場「中斷滿 20 天」歸檔之波段紀錄 ｜ 以「中位數報酬」為基準、搭配「平均數」與「標準差 (σ)」評估爆發力與波動性 ｜ 系統更新：2026-12-30 09:22</div>
+    <div class="meta-line">彙整各市場「中斷滿 20 天」歸檔之波段紀錄 ｜ 以「中位數報酬」為基準、搭配「平均數」與「標準差 (σ)」評估爆發力與波動性 ｜ 系統更新：2026-12-30 09:27</div>
   </div>
 
-  <!-- 第二層：市場別 / 歸檔日 / 部門別(多選) 全域篩選列 -->
+  <!-- 第二層：市場別 / 歸檔日區間 / 部門別(多選) 全域篩選列 -->
   <div class="filter-bar">
     <div class="filter-group">
       <span class="filter-label">市場別：</span>
@@ -94,9 +99,10 @@
 
     <div class="filter-group">
       <span class="filter-label">歸檔日：</span>
-      <select id="archiveDateSelect" class="filter-select" onchange="renderAll()">
-        <option value="ALL">全部歸檔日</option>
-      </select>
+      <input type="date" id="archiveStartDate" class="filter-select" style="min-width:145px;" onchange="renderAll()" />
+      <span style="font-size:13px; color:#5f6368;">～</span>
+      <input type="date" id="archiveEndDate" class="filter-select" style="min-width:145px;" onchange="renderAll()" />
+      <button type="button" class="btn-clear-date" onclick="clearArchiveDates()">清除</button>
     </div>
 
     <div class="filter-group">
@@ -206,6 +212,12 @@ function toggleSectorPanel(e) {
   document.getElementById('sectorPanel').classList.toggle('open');
 }
 
+function clearArchiveDates() {
+  document.getElementById('archiveStartDate').value = '';
+  document.getElementById('archiveEndDate').value = '';
+  renderAll();
+}
+
 function onMarketChange() {
   selectedSectors.clear();
   populateGlobalFilters();
@@ -216,11 +228,9 @@ function populateGlobalFilters() {
   const key = marketSelect.value;
   const rows = MARKET_DATA[key]?.archive || [];
 
-  // 歸檔日下拉選單
-  const dateSel = document.getElementById('archiveDateSelect');
-  const dates = Array.from(new Set(rows.map(r => r.archiveDate).filter(d => d && d !== '-'))).sort().reverse();
-  dateSel.innerHTML = `<option value="ALL">全部歸檔日 (${dates.length})</option>` +
-    dates.map(d => `<option value="${d}">${d}</option>`).join('');
+  // 切換市場時清空日期區間
+  document.getElementById('archiveStartDate').value = '';
+  document.getElementById('archiveEndDate').value = '';
 
   // 部門別多選清單
   const secBox = document.getElementById('sectorOptions');
@@ -273,10 +283,15 @@ function updateSectorBtnText(totalCount) {
 function getGlobalFilteredArchive() {
   const key = marketSelect.value;
   const rows = MARKET_DATA[key]?.archive || [];
-  const archDate = document.getElementById('archiveDateSelect').value;
+  const startRaw = document.getElementById('archiveStartDate').value; // 格式 YYYY-MM-DD
+  const endRaw = document.getElementById('archiveEndDate').value;
+  const startDate = startRaw ? startRaw.replace(/-/g, '') : '';
+  const endDate = endRaw ? endRaw.replace(/-/g, '') : '';
 
   return rows.filter(r => {
-    if (archDate !== 'ALL' && r.archiveDate !== archDate) return false;
+    const d = String(r.archiveDate || '');
+    if (startDate && (!d || d === '-' || d < startDate)) return false;
+    if (endDate && (!d || d === '-' || d > endDate)) return false;
     if (selectedSectors.size > 0 && !selectedSectors.has(r.sector)) return false;
     return true;
   });

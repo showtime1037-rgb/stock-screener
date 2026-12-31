@@ -119,12 +119,17 @@ def generate_stats_html(market_data, updated_at):
     box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 14px;
     display: flex; flex-wrap: wrap; align-items: center; gap: 16px;
   }}
-  .filter-group {{ display: flex; align-items: center; gap: 8px; position: relative; }}
+  .filter-group {{ display: flex; align-items: center; gap: 8px; position: relative; flex-wrap: wrap; }}
   .filter-label {{ font-size: 13px; color: #5f6368; font-weight: 700; white-space: nowrap; }}
   .filter-select {{
     padding: 8px 12px; border: 1px solid #dadce0; border-radius: 8px;
     font-size: 13.5px; font-weight: 600; background: #fff; color: #202124; cursor: pointer; min-width: 170px;
   }}
+  .btn-clear-date {{
+    padding: 7px 11px; border: 1px solid #dadce0; border-radius: 8px;
+    background: #f8f9fa; color: #3c4043; font-size: 12.5px; font-weight: 600; cursor: pointer;
+  }}
+  .btn-clear-date:hover {{ background: #e8f0fe; border-color: #1a73e8; color: #1a73e8; }}
 
   /* 多選下拉選單 (部門別) */
   .multi-select {{ position: relative; min-width: 200px; }}
@@ -158,10 +163,11 @@ def generate_stats_html(market_data, updated_at):
   .multi-item input {{ cursor: pointer; }}
   .multi-empty {{ font-size: 12.5px; color: #80868b; text-align: center; padding: 10px 4px; }}
 
-  .kpi-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin-bottom: 14px; }}
+  .kpi-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(175px, 1fr)); gap: 12px; margin-bottom: 14px; }}
   .kpi-card {{ background: #fff; border-radius: 10px; padding: 14px 16px; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }}
   .kpi-label {{ font-size: 12.5px; color: #5f6368; font-weight: 600; }}
   .kpi-val {{ font-size: 24px; font-weight: 800; margin-top: 6px; color: #202124; }}
+  .kpi-sub {{ font-size: 12px; color: #6b7280; margin-top: 4px; font-weight: 600; }}
   .section-card {{ background: #fff; border-radius: 12px; padding: 16px 20px; box-shadow: 0 2px 6px rgba(0,0,0,0.05); margin-bottom: 14px; }}
   .section-title {{ font-size: 16px; font-weight: 800; margin: 0 0 10px 0; }}
   .toolbar {{ display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; align-items: center; }}
@@ -183,10 +189,10 @@ def generate_stats_html(market_data, updated_at):
   <!-- 第一層：標題與更新時間 -->
   <div class="header-card">
     <h1 class="header-title">📊 股價生命週期數據統計中心</h1>
-    <div class="meta-line">彙整各市場「中斷滿 20 天」歸檔之波段紀錄 ｜ 系統更新：{updated_at}</div>
+    <div class="meta-line">彙整各市場「中斷滿 20 天」歸檔之波段紀錄 ｜ 以「中位數」為基準、搭配「平均數」與「標準差 (σ)」評估爆發力與波動性 ｜ 系統更新：{updated_at}</div>
   </div>
 
-  <!-- 第二層：市場別 / 歸檔日 / 部門別(多選) 全域篩選列 -->
+  <!-- 第二層：市場別 / 歸檔日區間 / 部門別(多選) 全域篩選列 -->
   <div class="filter-bar">
     <div class="filter-group">
       <span class="filter-label">市場別：</span>
@@ -195,9 +201,10 @@ def generate_stats_html(market_data, updated_at):
 
     <div class="filter-group">
       <span class="filter-label">歸檔日：</span>
-      <select id="archiveDateSelect" class="filter-select" onchange="renderAll()">
-        <option value="ALL">全部歸檔日</option>
-      </select>
+      <input type="date" id="archiveStartDate" class="filter-select" style="min-width:145px;" onchange="renderAll()" />
+      <span style="font-size:13px; color:#5f6368;">～</span>
+      <input type="date" id="archiveEndDate" class="filter-select" style="min-width:145px;" onchange="renderAll()" />
+      <button type="button" class="btn-clear-date" onclick="clearArchiveDates()">清除</button>
     </div>
 
     <div class="filter-group">
@@ -221,7 +228,11 @@ def generate_stats_html(market_data, updated_at):
   <div class="kpi-grid">
     <div class="kpi-card"><div class="kpi-label">已歸檔波段總筆數</div><div class="kpi-val" id="kpiTotal">0</div></div>
     <div class="kpi-card"><div class="kpi-label">整體波段勝率</div><div class="kpi-val" id="kpiWinRate">-</div></div>
-    <div class="kpi-card"><div class="kpi-label">平均波段報酬率</div><div class="kpi-val" id="kpiAvgRoi">-</div></div>
+    <div class="kpi-card">
+      <div class="kpi-label">中位數波段報酬率</div>
+      <div class="kpi-val" id="kpiMedianRoi">-</div>
+      <div class="kpi-sub" id="kpiAvgStdSub">平均：- ｜ 標準差：-</div>
+    </div>
     <div class="kpi-card"><div class="kpi-label">中位數維持天數</div><div class="kpi-val" id="kpiMedianDays">-</div></div>
     <div class="kpi-card"><div class="kpi-label">目前在榜中（未歸檔）</div><div class="kpi-val" id="kpiActive">0</div></div>
     <div class="kpi-card"><div class="kpi-label">中斷觀察中（1~20天）</div><div class="kpi-val" id="kpiBreak">0</div></div>
@@ -233,7 +244,14 @@ def generate_stats_html(market_data, updated_at):
       <table>
         <thead>
           <tr>
-            <th>策略標籤</th><th>歸檔筆數</th><th>獲利筆數</th><th>勝率 (%)</th><th>平均報酬 (%)</th><th>中位數維持天數</th>
+            <th>策略標籤</th>
+            <th>歸檔筆數</th>
+            <th>獲利筆數</th>
+            <th>勝率 (%)</th>
+            <th>中位數報酬 (%)</th>
+            <th>平均報酬 (%)</th>
+            <th>標準差 (%)</th>
+            <th>中位數維持天數</th>
           </tr>
         </thead>
         <tbody id="strategyBody"></tbody>
@@ -286,17 +304,6 @@ Object.keys(MARKET_DATA).forEach(k => {{
   marketSelect.appendChild(opt);
 }});
 
-// 計算中位數輔助函式
-function calcMedian(arr) {{
-  if (!arr || arr.length === 0) return 0;
-  const sorted = arr.slice().sort((a, b) => a - b);
-  const mid = Math.floor(sorted.length / 2);
-  if (sorted.length % 2 === 0) {{
-    return (sorted[mid - 1] + sorted[mid]) / 2;
-  }}
-  return sorted[mid];
-}}
-
 // 點擊頁面其他地方自動關閉部門多選面板
 document.addEventListener('click', () => {{
   document.getElementById('sectorPanel').classList.remove('open');
@@ -305,6 +312,12 @@ document.addEventListener('click', () => {{
 function toggleSectorPanel(e) {{
   e.stopPropagation();
   document.getElementById('sectorPanel').classList.toggle('open');
+}}
+
+function clearArchiveDates() {{
+  document.getElementById('archiveStartDate').value = '';
+  document.getElementById('archiveEndDate').value = '';
+  renderAll();
 }}
 
 function onMarketChange() {{
@@ -317,11 +330,9 @@ function populateGlobalFilters() {{
   const key = marketSelect.value;
   const rows = MARKET_DATA[key]?.archive || [];
 
-  // 歸檔日下拉選單
-  const dateSel = document.getElementById('archiveDateSelect');
-  const dates = Array.from(new Set(rows.map(r => r.archiveDate).filter(d => d && d !== '-'))).sort().reverse();
-  dateSel.innerHTML = `<option value="ALL">全部歸檔日 (${{dates.length}})</option>` +
-    dates.map(d => `<option value="${{d}}">${{d}}</option>`).join('');
+  // 切換市場時清空日期區間
+  document.getElementById('archiveStartDate').value = '';
+  document.getElementById('archiveEndDate').value = '';
 
   // 部門別多選清單
   const secBox = document.getElementById('sectorOptions');
@@ -374,10 +385,15 @@ function updateSectorBtnText(totalCount) {{
 function getGlobalFilteredArchive() {{
   const key = marketSelect.value;
   const rows = MARKET_DATA[key]?.archive || [];
-  const archDate = document.getElementById('archiveDateSelect').value;
+  const startRaw = document.getElementById('archiveStartDate').value; // 格式 YYYY-MM-DD
+  const endRaw = document.getElementById('archiveEndDate').value;
+  const startDate = startRaw ? startRaw.replace(/-/g, '') : '';
+  const endDate = endRaw ? endRaw.replace(/-/g, '') : '';
 
   return rows.filter(r => {{
-    if (archDate !== 'ALL' && r.archiveDate !== archDate) return false;
+    const d = String(r.archiveDate || '');
+    if (startDate && (!d || d === '-' || d < startDate)) return false;
+    if (endDate && (!d || d === '-' || d > endDate)) return false;
     if (selectedSectors.size > 0 && !selectedSectors.has(r.sector)) return false;
     return true;
   }});
@@ -415,6 +431,24 @@ function fmtPct(v) {{
   return `${{n >= 0 ? '+' : ''}}${{n.toFixed(2)}}%`;
 }}
 
+function calcMedian(arr) {{
+  if (!arr || arr.length === 0) return 0;
+  const sorted = arr.map(Number).sort((a, b) => a - b);
+  const mid = Math.floor(sorted.length / 2);
+  return sorted.length % 2 !== 0
+    ? sorted[mid]
+    : (sorted[mid - 1] + sorted[mid]) / 2;
+}}
+
+function calcStdDev(arr) {{
+  // 樣本標準差 (n - 1)；若筆數小於 2 則回傳 null
+  if (!arr || arr.length < 2) return null;
+  const nums = arr.map(Number);
+  const mean = nums.reduce((s, v) => s + v, 0) / nums.length;
+  const variance = nums.reduce((s, v) => s + Math.pow(v - mean, 2), 0) / (nums.length - 1);
+  return Math.sqrt(variance);
+}}
+
 function renderAll() {{
   const key = marketSelect.value;
   const m = MARKET_DATA[key] || {{ archive: [], activeCount: 0, breakCount: 0 }};
@@ -426,34 +460,46 @@ function renderAll() {{
 
   if (rows.length === 0) {{
     document.getElementById('kpiWinRate').textContent = '-';
-    document.getElementById('kpiAvgRoi').textContent = '-';
+    document.getElementById('kpiMedianRoi').textContent = '-';
+    document.getElementById('kpiAvgStdSub').textContent = '平均：- ｜ 標準差：-';
     document.getElementById('kpiMedianDays').textContent = '-';
   }} else {{
     const wins = rows.filter(r => Number(r.roiPct || 0) > 0).length;
-    const avgRoi = rows.reduce((s, r) => s + Number(r.roiPct || 0), 0) / rows.length;
-    const medianDays = calcMedian(rows.map(r => Number(r.maintainDays || 0)));
+    const rois = rows.map(r => Number(r.roiPct || 0));
+    const medRoi = calcMedian(rois);
+    const avgRoi = rois.reduce((s, v) => s + v, 0) / rows.length;
+    const stdRoi = calcStdDev(rois);
+    const medDays = calcMedian(rows.map(r => Number(r.maintainDays || 0)));
+    const stdText = stdRoi !== null ? `${{stdRoi.toFixed(2)}}%` : '-';
+
     document.getElementById('kpiWinRate').textContent = `${{(wins / rows.length * 100).toFixed(1)}}%`;
-    document.getElementById('kpiAvgRoi').innerHTML = `<span class="${{avgRoi >= 0 ? 'pos' : 'neg'}}">${{fmtPct(avgRoi)}}</span>`;
-    document.getElementById('kpiMedianDays').textContent = `${{medianDays.toFixed(1)}} 天`;
+    document.getElementById('kpiMedianRoi').innerHTML = `<span class="${{medRoi >= 0 ? 'pos' : 'neg'}}">${{fmtPct(medRoi)}}</span>`;
+    document.getElementById('kpiAvgStdSub').innerHTML = `平均：<span class="${{avgRoi >= 0 ? 'pos' : 'neg'}}">${{fmtPct(avgRoi)}}</span> ｜ 標準差：${{stdText}}`;
+    document.getElementById('kpiMedianDays').textContent = `${{medDays.toFixed(1)}} 天`;
   }}
 
-  // 策略拆解統計（連動上方市場別 / 歸檔日 / 部門別篩選）
+  // 策略拆解統計（中位數報酬、平均數、標準差、中位數維持天數）
   const sBody = document.getElementById('strategyBody');
   const strats = ['強勢股', '創新高', '三線開花', '量大強漲'];
   sBody.innerHTML = strats.map(st => {{
     const hit = rows.filter(r => String(r.initialTags || r.allTags || '').includes(st));
     if (hit.length === 0) {{
-      return `<tr><td><b>${{st}}</b></td><td>0</td><td>0</td><td>-</td><td>-</td><td>-</td></tr>`;
+      return `<tr><td><b>${{st}}</b></td><td>0</td><td>0</td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td></tr>`;
     }}
     const w = hit.filter(r => Number(r.roiPct || 0) > 0).length;
-    const ar = hit.reduce((s, r) => s + Number(r.roiPct || 0), 0) / hit.length;
+    const hitRois = hit.map(r => Number(r.roiPct || 0));
+    const med = calcMedian(hitRois);
+    const ar = hitRois.reduce((s, v) => s + v, 0) / hit.length;
+    const sd = calcStdDev(hitRois);
     const md = calcMedian(hit.map(r => Number(r.maintainDays || 0)));
     return `<tr>
       <td><b>${{st}}</b></td>
       <td>${{hit.length}}</td>
       <td>${{w}}</td>
       <td>${{(w / hit.length * 100).toFixed(1)}}%</td>
+      <td class="${{med >= 0 ? 'pos' : 'neg'}}">${{fmtPct(med)}}</td>
       <td class="${{ar >= 0 ? 'pos' : 'neg'}}">${{fmtPct(ar)}}</td>
+      <td>${{sd !== null ? sd.toFixed(2) + '%' : '-'}}</td>
       <td>${{md.toFixed(1)}} 天</td>
     </tr>`;
   }}).join('');
